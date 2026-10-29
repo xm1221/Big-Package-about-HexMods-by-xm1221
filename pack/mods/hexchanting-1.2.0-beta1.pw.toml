@@ -1,0 +1,13 @@
+name = "hexchanting-1.2.0-beta1"
+filename = "hexchanting-1.2.0-beta1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UlOmzEJF/versions/DAbuepJX/hexchanting-1.2.0-beta1.jar"
+hash-format = "sha512"
+hash = "7a27d132545fcd35f6dea7b5a0c56dbb67ffd7ce593e2ef38269815420f72047f3b60219a2beb3d54c48d8ca13e4df769059b2087cdf412bb792dd7334188baa"
+
+[update]
+[update.modrinth]
+mod-id = "UlOmzEJF"
+version = "DAbuepJX"

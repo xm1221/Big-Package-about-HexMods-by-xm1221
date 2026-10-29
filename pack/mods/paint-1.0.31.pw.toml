@@ -1,0 +1,13 @@
+name = "paint-1.0.31"
+filename = "paint-1.0.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bGZucUcH/versions/4GM7wVx0/paint-1.0.31.jar"
+hash-format = "sha512"
+hash = "8783b98478be5c17e2fd9fb1f38520cb92af347469ef3126b65210252576d2551acd4ae2d07abdaf8f2ccac45aa21153663cae69584b9475663560d1bed6df1c"
+
+[update]
+[update.modrinth]
+mod-id = "bGZucUcH"
+version = "4GM7wVx0"

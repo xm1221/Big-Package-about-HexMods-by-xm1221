@@ -1,0 +1,13 @@
+name = "MagicLib-mc1.20.1-fabric-0.8.784-stable"
+filename = "MagicLib-mc1.20.1-fabric-0.8.784-stable.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mv1zH6ln/versions/3T2DRIfp/MagicLib-mc1.20.1-fabric-0.8.784-stable.jar"
+hash-format = "sha512"
+hash = "31c7668c29f9e557cb3913a30436ce88767810c739d78beda80321d9672ce3d532b179569040ed7427f68d79a62f4b4a2a6e12db1b6d8e23c8604244b88eef7d"
+
+[update]
+[update.modrinth]
+mod-id = "mv1zH6ln"
+version = "3T2DRIfp"

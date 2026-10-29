@@ -1,0 +1,13 @@
+name = "starterkit-1.20.1-7.4"
+filename = "starterkit-1.20.1-7.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6L3ydNi8/versions/8vUVrBt5/starterkit-1.20.1-7.4.jar"
+hash-format = "sha512"
+hash = "bb4d83fe928171bacd44d3c025f0dfbe6f42abb613f2b8d6a185cdd131a9856a9cec6cdc47c9130b4f417eab90bcc333e49453283a86f8bb28d478dc954eb3db"
+
+[update]
+[update.modrinth]
+mod-id = "6L3ydNi8"
+version = "8vUVrBt5"

@@ -1,0 +1,13 @@
+name = "hexecuteif-fabric-1.0.0+1.20.1"
+filename = "hexecuteif-fabric-1.0.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Uj82AMD7/versions/VMWPxyN1/hexecuteif-fabric-1.0.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "cdac54dd1a6d1c18b3a347e7d0b086d80dc89d0d30327ff8ad20687b8daa87434f980c7345da978810f857f363811d4ed7e4eba3a80112b378dc4606fb95b144"
+
+[update]
+[update.modrinth]
+mod-id = "Uj82AMD7"
+version = "VMWPxyN1"

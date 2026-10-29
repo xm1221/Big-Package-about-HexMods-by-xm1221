@@ -1,0 +1,1709 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/accessories-fabric-1.0.0-beta.48+1.20.1.pw.toml"
+hash = "2c98e14c52172f7e2fd35d61397e4e2c473cf0eceb94369afee99ea497b067b7"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-fabric-mc1.20.1-2.5.2.pw.toml"
+hash = "29f16efc7cf54c7ff1f7388c88ae7906cddf7eefe8769cc3b0b67a42b2242918"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-fabric.pw.toml"
+hash = "f763f55884b5f347ad1364cd87c01506e830e7279e1c4b14d91edbd9e21301c7"
+metafile = true
+
+[[files]]
+file = "mods/backpackdisplay-2.0.1.pw.toml"
+hash = "e5a46f8e48a85de6ce01cb6626b770e7451d3dfb5ec53917a47957423769ce88"
+metafile = true
+
+[[files]]
+file = "mods/caduceus-fabric-0.2.1+1.20.1.pw.toml"
+hash = "f704bf0efa86515f64a738c915d591040069f74fdcdc557a06f78ce954caa0bc"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api-5.2.3.pw.toml"
+hash = "d94c1c8006ff12577233cf080dedb36dc2b94076ca8cf354b3d32f0a5e71e911"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11.1.136-fabric.pw.toml"
+hash = "b5ab8e7c729a14dd67d5be550bb6d0a56879e64684b4a8610bff5e1c1998699c"
+metafile = true
+
+[[files]]
+file = "mods/collective-1.20.1-8.13.pw.toml"
+hash = "f2430e92e329603a749245bc7e53c8c956cf07ca6dcc55c07064fa24a65b9508"
+metafile = true
+
+[[files]]
+file = "mods/complexhex-fabric-1.20.1-0.1.3-beta.pw.toml"
+hash = "0709992673121beecaee522a2eea39bbcf7b38115f76f66499c9e80a8f4e0764"
+metafile = true
+
+[[files]]
+file = "mods/customskinloader_fabric-14.27.pw.toml"
+hash = "b4cb1a88291f93adfb9ceaf8f7836700d33fa510f6e8f77eedb83cb5acf9db00"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-fabric-1.9.5-mc1.20.1.pw.toml"
+hash = "8e6b62230371813b03f8ae0d1793bc8e9f07a9db1dee467cffd906c36ce835c8"
+metafile = true
+
+[[files]]
+file = "mods/ephemera-fabric-1.20.1-0.3.1.pw.toml"
+hash = "66d2411d99724525d739df802db38d6902f418e99c8fd44796dedfa3d5436b0f"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.92.7+1.20.1.pw.toml"
+hash = "974fd2a51a2d87495d5b6bec54ff181c66eec7c50ecfc6159f6d8b5604bbb77a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-carpet-1.20-1.4.112+v230608.pw.toml"
+hash = "a4cbd251a7606729841ecf17ee9ea4926a359b6fd10b351598ab1b21f60d2daa"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.13.9+kotlin.2.3.10.pw.toml"
+hash = "42d49907cad03235e415cde749ffe8e8fb987aae89227bfedb7c41adf5b43ae3"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-fabric-1.4.3.pw.toml"
+hash = "4c156a440acb1a85b0f42cab93644c5fa5367c3abfd2465a101cfef90792d93f"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6.0.1-fabric.pw.toml"
+hash = "06bc0fc38d36fc3cc3bac634a1e7416f9b101343331642120fab1b789002ea36"
+metafile = true
+
+[[files]]
+file = "mods/focalworks-1.1.1.pw.toml"
+hash = "98859dcb00af1a1b416e04aa2690e5a330fb3055b5c2512bbdb616513fdb275e"
+metafile = true
+
+[[files]]
+file = "mods/forgeconfigapiport-v8.0.3-1.20.1-fabric.pw.toml"
+hash = "7522ef6d0673c1c3ab274915c1f0b515999af33f105c0319cfba5a18404f74d9"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-1.20.1-4.8.3.pw.toml"
+hash = "69d97b20f8bedc80868f632555a2ced24957c92d35927f14b59ce417622acf18"
+metafile = true
+
+[[files]]
+file = "mods/hex-spellwheel-fabric-1.1.1.pw.toml"
+hash = "f9e6899c0f80e835c17292591ae2da8aaa5272e4db9af50d6905d6af0cb8b758"
+metafile = true
+
+[[files]]
+file = "mods/hex_machina-1.0.1.pw.toml"
+hash = "8a2e6c17ba2c5db7cbe587079f621363ce14139d35eb47bc163f33ebe306643a"
+metafile = true
+
+[[files]]
+file = "mods/hexautomata-fabric-1.20.1-0.3.3.pw.toml"
+hash = "ddbab0e863410cbbdf583a549df19b94d5a5f10cf91803e3cd473100ecaea8d5"
+metafile = true
+
+[[files]]
+file = "mods/hexboard-fabric-0.1.1.pw.toml"
+hash = "da5261eba94bc3fb3e5044c9220089ea6c01fdb2bb315fb06a493c603e673ea9"
+metafile = true
+
+[[files]]
+file = "mods/hexcasting-fabric-1.20.1-0.11.3.pw.toml"
+hash = "439f72b22c806a991e972152ba9ede8d2389b5dea519e138d8e1f543a9a25307"
+metafile = true
+
+[[files]]
+file = "mods/hexcellular-1.1.1.pw.toml"
+hash = "93d97664fc019266c347393baa9c2a97df5e646eb45c20290026803019c49a84"
+metafile = true
+
+[[files]]
+file = "mods/hexcessible-0.3.1.pw.toml"
+hash = "39364fbf948cd374ff091f8d19d64d112ef958668aefe9ade397cf540bb93e36"
+metafile = true
+
+[[files]]
+file = "mods/hexchanting-1.2.0-beta1.pw.toml"
+hash = "8a0d3b46e8423ef937f48a753f57ff3d676ab0efeab757a792583f8940dffd44"
+metafile = true
+
+[[files]]
+file = "mods/hexdebug-fabric-0.8.0+1.20.1.pw.toml"
+hash = "6a66def4b407e3f2f700d896be5c085f2439cab88f36c29f1c270b0c2ad193fd"
+metafile = true
+
+[[files]]
+file = "mods/hexecuteif-fabric-1.0.0+1.20.1.pw.toml"
+hash = "7f3bb4fdb7f5a42f951add014e796a9860c906f8c63233893301fd2397fdd811"
+metafile = true
+
+[[files]]
+file = "mods/hexflow-fabric-1.20.1-0.5.pw.toml"
+hash = "40f85420ad470e1d540b0674c86d62d57291883a46cdceaf7d6c2a5565af7cca"
+metafile = true
+
+[[files]]
+file = "mods/hexoverpowered-fabric-1.20.1-0.11.5.1.pw.toml"
+hash = "974f71c2da53724ed6885e1f403245eae37d4b4b9fdc8048c01f85572e472bc9"
+metafile = true
+
+[[files]]
+file = "mods/hexparse-fabric-1.20.1-1.10.1.pw.toml"
+hash = "17b7b00b9590481acdc89bf91a12914eacbca955fadcc6ae6bdd58e564a8838f"
+metafile = true
+
+[[files]]
+file = "mods/hexpats-0.1.1-1.20.1.pw.toml"
+hash = "1f9dedf3274ae89721fc3381acb579fe5391087ecac56c244c3c731bccedab21"
+metafile = true
+
+[[files]]
+file = "mods/hexpigmentplus-1.7.2.pw.toml"
+hash = "a56a0abe03e605d3918cbb194ee3985eaa10f27058a85438a0bd2a8c9b23ccf6"
+metafile = true
+
+[[files]]
+file = "mods/hexportation-fabric-1.20.1-0.0.3.pw.toml"
+hash = "c386476daf3d90f0fa89ecf301c71a42662aec30ba4ace027bb280bc4dd44a7e"
+metafile = true
+
+[[files]]
+file = "mods/hexpose-1.0.0.pw.toml"
+hash = "2b1f7766877df96ca89a9c87a3b0f197f4a3b5b11a75fb05ad2c615f4c2c2018"
+metafile = true
+
+[[files]]
+file = "mods/hexsbm-0.2.2.pw.toml"
+hash = "3fcd337e12d532f67c19dc92de736ad1b1ba3be25ab4b0057ae159d9ff0d9dc7"
+metafile = true
+
+[[files]]
+file = "mods/hexstruction-fabric-1.3.1+1.20.1.pw.toml"
+hash = "4ec81fec924d8924cabbd281ccb644b8db152fc2d72953ed62b616b3cc39e4ea"
+metafile = true
+
+[[files]]
+file = "mods/hextended-fabric-1.20.1-2.0.1.pw.toml"
+hash = "b232fd79964fddd9a5459fc238eddbc4fa2cb0491fade759f40fa5e078db6682"
+metafile = true
+
+[[files]]
+file = "mods/hexthings-fabric-0.1.6.1+1.20.1.pw.toml"
+hash = "79459da8785e9f10ae1836fa65e8d1fc36bf8e373233d9f9f2324ae9c60efc06"
+metafile = true
+
+[[files]]
+file = "mods/hexthingy-1.0.1.pw.toml"
+hash = "b6729f1f3d6776a691382b9f9e0d06636075b22dc942d4330a123a1526e01325"
+metafile = true
+
+[[files]]
+file = "mods/hextra-1.2.0.pw.toml"
+hash = "8b15a8e75b8c9da44ee251b0e6774ef130c2d9451bb59c69bd770da3a21a8251"
+metafile = true
+
+[[files]]
+file = "mods/hexweb-fabric-1.1.0.pw.toml"
+hash = "9fab97c643fe3eccf954d40ceca56eb7704a00a4761042d8742797274a460aa9"
+metafile = true
+
+[[files]]
+file = "mods/hexxy-dimensions-1.3.0.pw.toml"
+hash = "75e7faa0f3f12c78ad6adadc03e10b88c5524a69f54ac228e2b164c394caa047"
+metafile = true
+
+[[files]]
+file = "mods/hexxyplanes-fabric-0.2.1+1.20.1.pw.toml"
+hash = "6adf9b5a8b6a1e0aed5f897b3782612cfeca84bacd72ad646be53d57b5d4bd36"
+metafile = true
+
+[[files]]
+file = "mods/hierophantics-fabric-1.3.7.pw.toml"
+hash = "98f6e7f4bb12934c35533b6ab3661ad8c8f5fbbdc8bf8ed961a611799269756e"
+metafile = true
+
+[[files]]
+file = "mods/illagerinvasion-v8.0.7-1.20.1-fabric.pw.toml"
+hash = "116259eeca7fd655ef81c76132bd8d09990d99d46c84fa98f1ba7cd562f4d14d"
+metafile = true
+
+[[files]]
+file = "mods/inline-fabric-1.20.1-1.2.2.pw.toml"
+hash = "816efcdca895c3ab0aa7adc8f79d19713c4bb23125db1f46cf9adeee4cb18b4d"
+metafile = true
+
+[[files]]
+file = "mods/ioticblocks-fabric-1.0.2+1.20.1.pw.toml"
+hash = "604c177a5e405903730fd339085f73b7c0f9190a4b40115d47d9a1d84ebdefb1"
+metafile = true
+
+[[files]]
+file = "mods/iris-1.7.6+mc1.20.1.pw.toml"
+hash = "5b891774874791e402b9533d74459fd7969772c3c31bd4fb2e9acb6cf6f0178c"
+metafile = true
+
+[[files]]
+file = "mods/jade-1.20-fabric-11.13.1.pw.toml"
+hash = "c671eab364f8896040f3665aa858e9665a4321c4ad98a972760049bea3ca937d"
+metafile = true
+
+[[files]]
+file = "mods/jecharacters-1.20.1-fabric-4.6.3.pw.toml"
+hash = "de639d553c385b77bdd08ef38936038c751117a07da473c6cd99522f20f0fe06"
+metafile = true
+
+[[files]]
+file = "mods/jei-1.20.1-fabric-15.20.0.129.pw.toml"
+hash = "d9c5477fd523cb2e0e8794ee3080d38969030e8bda195d70801325e6a2b91c75"
+metafile = true
+
+[[files]]
+file = "mods/jsonpatcher-1.0.0-beta.4+mc.1.20.1.pw.toml"
+hash = "2b01872ee4b4417674b6a1be71e795fdaef68831e6825faae490c55bf1806c0a"
+metafile = true
+
+[[files]]
+file = "mods/krysztal-language-scala-3.3.0+scala.3.3.0.pw.toml"
+hash = "2d6e503a4329d0b299a92a869e5f28b9b9fe1191e8ac25cd16ba5c4a2e07d595"
+metafile = true
+
+[[files]]
+file = "mods/lapisworks-1.5.7.pw.toml"
+hash = "07612c401d5114b46765ba9f1e4f6f75c17a643d1fd2a83b1a92fa584a45d4c2"
+metafile = true
+
+[[files]]
+file = "mods/lessertp-1.2.5.pw.toml"
+hash = "514f75c640be3ee6d54d1226006a58f8f11bb9a2d41c2887764fe3e77df02639"
+metafile = true
+
+[[files]]
+file = "mods/lmft-1.1.1+1.21.9-fabric.pw.toml"
+hash = "6f3fb47279c6741c148495b7b8372006c78429e394c7420f6cfbb6754dff7a1e"
+metafile = true
+
+[[files]]
+file = "mods/magiclib-mc1.20.1-fabric-0.8.784-stable.pw.toml"
+hash = "d713d96960158c5636f86b3098146c1b40f1cd3014f50ea2d1390bbc81d3aaab"
+metafile = true
+
+[[files]]
+file = "mods/majrusz-library-fabric-1.20.1-7.0.8.pw.toml"
+hash = "f14136cb4128d2b715edc3a8cf8d131e370699de66d5e8acef1422e574992e0d"
+metafile = true
+
+[[files]]
+file = "mods/malilib-fabric-1.20.1-0.16.3.pw.toml"
+hash = "b5709d5cf99196beb4ccd03052738a48841b506c9d41f5d43b22190448427792"
+metafile = true
+
+[[files]]
+file = "mods/mcwifipnp-1.7.6-1.20.1-fabric.pw.toml"
+hash = "1eba8287a3f66ea01495c2d6b18441544abf91d23e40f7b689aafbb5c242c9d5"
+metafile = true
+
+[[files]]
+file = "mods/minihud-fabric-1.20.1-0.27.1.pw.toml"
+hash = "b04ce1273a3887a08765d51b620b61906d7750df87709b63328894e3f6d3e424"
+metafile = true
+
+[[files]]
+file = "mods/modernkeybinding-fabric-1.20-1.2.0.pw.toml"
+hash = "7e61c3bc5881b3527e93e8d20d5e7d8eeadc189aded7a8dd93c0a0eb16e8ab25"
+metafile = true
+
+[[files]]
+file = "mods/modmenu-7.2.2.pw.toml"
+hash = "db5cf8865054d149a3761bf86b188ab755deabb513a9e7402712f255e259a2a9"
+metafile = true
+
+[[files]]
+file = "mods/moreiotas-fabric-1.20.1-0.1.1.pw.toml"
+hash = "6069b2729c7c226ee08985db657389478a6b38141d8a78b40379bd19aa48590d"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib-0.11.2+1.20.pw.toml"
+hash = "02f1dd6f944afc1a8d261392b5fd9d7fbd6d2f52686f85bb393f197f22f2da4e"
+metafile = true
+
+[[files]]
+file = "mods/paint-1.0.31.pw.toml"
+hash = "3cdad059ab894d702852cf4cc47e1692f28df1b3496b8e64b545634510468ea0"
+metafile = true
+
+[[files]]
+file = "mods/patchouli-1.20.1-85-fabric.pw.toml"
+hash = "6234145d1d9dd3b3cee275d69e0f529dadf849677faea8717ad50ea7fbab4045"
+metafile = true
+
+[[files]]
+file = "mods/paucal-0.6.0+1.20.1-fabric.pw.toml"
+hash = "35e1c8242e4cb34b343f303951037a326563f743a1db0f5d4e0b1638be15d540"
+metafile = true
+
+[[files]]
+file = "mods/pehkui-3.8.3+1.14.4-1.21.pw.toml"
+hash = "ea34dff686f3742aed09ec31f731af785c78dcbfcb73bf7b3c47981a55660139"
+metafile = true
+
+[[files]]
+file = "mods/phlexiful-fabric-1.0.0.pw.toml"
+hash = "69529c2f4f2243a06bf43686d5b3ec2bcae46be2d6fd607ca9d294ed4e2998c0"
+metafile = true
+
+[[files]]
+file = "mods/pregxxy-fabric-0.4.67+1.20.1-snapshot.pw.toml"
+hash = "2f7623eff08fedec5e04aecae0529b3b57e30b89fc7908c643a97725df7ce30d"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v8.1.33-1.20.1-fabric.pw.toml"
+hash = "4c7b1a61d8ba20d96cb1e00f4a82524c84a58488868b44dbc4cc6a87e1d03384"
+metafile = true
+
+[[files]]
+file = "mods/reeses_sodium_options-1.7.2+mc1.20.1-build.101.pw.toml"
+hash = "bb906efcc02ac42c61e802a3c13b1cc215b07442f5bab96545860ca8bb2426a9"
+metafile = true
+
+[[files]]
+file = "mods/sclp-fabric-3.0.3.pw.toml"
+hash = "db7f300d9d35bb0c7da365bd20a9cd9f365434ffd8902795bc9028515a6b311d"
+metafile = true
+
+[[files]]
+file = "mods/slate_work-2.1.0.pw.toml"
+hash = "e7164238ddb55470abcad794381d38a50c80ee9b96582e8e13c42dc560f46f36"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra-0.5.9+mc1.20.1.pw.toml"
+hash = "61d37de47d2b51acc2ad4952dc630cf00058411f67972996b7453648b55f9959"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0.5.13+mc1.20.1.pw.toml"
+hash = "44862c98e61e5d6a041a8b8837a834db00d34fbf2a4001c1c3c062063069b742"
+metafile = true
+
+[[files]]
+file = "mods/sodiumdynamiclights-fabric-1.0.10-1.20.1.pw.toml"
+hash = "06a69bb7e4cbf90130c305f1a1baf2a74436281b42fecdd88ff35d71af3a4dbc"
+metafile = true
+
+[[files]]
+file = "mods/sodiumoptionsapi-fabric-1.0.10-1.20.1.pw.toml"
+hash = "09a3f15184f324995a756211783271794e806e25e392692be92a51b3619e61e6"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.23.4.5.110.pw.toml"
+hash = "3afd4ddd61679b59a22621b0b03ae652feb269372c59290f6e6ba74f1657c89e"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.2.7.15.166.pw.toml"
+hash = "730f2b8b877e0a2db49939dbe09ee102fa2f4592c8cf7616b7dee83727a2a854"
+metafile = true
+
+[[files]]
+file = "mods/spasm-0.2.2.pw.toml"
+hash = "bf70ae8050c8f975f6828ae4a238a3f9215457070876c45c93a996dd427cbee9"
+metafile = true
+
+[[files]]
+file = "mods/starterkit-1.20.1-7.4.pw.toml"
+hash = "241784de6b3183fa5e12ed58cd4fd59fc215e5254730c09fa33549968d7d15d2"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers-fabric-1.20.1-12.14.3.pw.toml"
+hash = "5ca2bc8374ed629593ab50df8cd58c6f5e4dd6909fac1e28c9e18138bb447eac"
+metafile = true
+
+[[files]]
+file = "mods/trinkets-3.7.2.pw.toml"
+hash = "c5944e9e3b13c99317a327b5f6ab87c3fce296567415f0d48f24484881198435"
+metafile = true
+
+[[files]]
+file = "mods/tru.e-ending-v1.1.0c.pw.toml"
+hash = "eb286af81b1fe9401c57fa0ede0513b7c8d92c6e7b935cc990647e5c0bed0569"
+metafile = true
+
+[[files]]
+file = "mods/wither_spawn_fix-mc1.20.1-1.0.0_1_.pw.toml"
+hash = "a610f4dc6946c06a63505ece882a5861df57d76b5f79cde4bdd7f044408ee1b3"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-fabric-1.20.1-25.3.10.pw.toml"
+hash = "aec19782e170db571e3e3f523242521f8d5f8c9d86bfe472f02ec16b68d2cac5"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-1.20.1-1.40.11.pw.toml"
+hash = "066ade31f2838efec21206e5b10d1293a1c74c73be26ef00a2a91484fbd02899"
+metafile = true
+
+[[files]]
+file = "mods/yaha-0.3.1.pw.toml"
+hash = "660cd13b3a7ec9750fdc90577f30e89476a65786b559e8849f8560fbe4401349"
+metafile = true
+
+[[files]]
+file = "mods/yungsapi-1.20-fabric-4.0.6.pw.toml"
+hash = "18dc4b0d522b7460b34094fca586112d8126ad1e6ffc1c7a297310e0252a289e"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterendisland-1.20-fabric-2.0.6.pw.toml"
+hash = "0e8554b5920b84334dd38ea24c742a596ccfc6569806887fc9f0eb419e1ccc54"
+metafile = true
+
+[[files]]
+file = "mods/yungsmenutweaks-1.20.1-fabric-1.0.2.pw.toml"
+hash = "8873da85ab5068fcb901e0250890ab444396737114759c68ea49ae6b903dcd81"
+metafile = true
+
+[[files]]
+file = "overrides/CustomSkinLoader/CustomSkinLoader.json"
+hash = "0b304af24a7c27352f3d887cb9af4924c9d1ea8e0ef775802200ebfbceba5434"
+
+[[files]]
+file = "overrides/PCL/Setup.ini"
+hash = "14e98daaf0d9a35114d6b92877335fa78be5fb165af9ce604c8cf52acaa7d5ee"
+
+[[files]]
+file = "overrides/config/HexAutomata.json5"
+hash = "ce28b7774cf6c0906417b46b54ec34e4b9c476a474549718968919f8610dee9e"
+
+[[files]]
+file = "overrides/config/HexOverpowered.json5"
+hash = "e7898cd7dcc30caae70020c4f17c0b8200ffe37bf7f39d431ad8b924c622f2b5"
+
+[[files]]
+file = "overrides/config/ModernKeyBinding-Config.properties"
+hash = "c58cbfdf304e06569b1cc6afd3d05c7c933b4776bc27dc2ad7484d2921fdb4f2"
+
+[[files]]
+file = "overrides/config/ModernUI/bootstrap.properties"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/ModernUI/client.toml"
+hash = "728930d6f987eed4700f1ee3d48b5b7d36438fe77e02ec65f5d72d07f89d6ce8"
+
+[[files]]
+file = "overrides/config/ModernUI/common.toml"
+hash = "f945d275a66ddec08c1cc3aa5d800675bea43ec270416a70a03fe32e9db7c7b5"
+
+[[files]]
+file = "overrides/config/ModernUI/text.toml"
+hash = "1ea2fbc98e5f89fe8a655bea40237bf8a8a7b51f50381dfca1cc6900565c43a6"
+
+[[files]]
+file = "overrides/config/accessories.json5"
+hash = "d459b76d2a92b8770584a407f8bfc6570cc17923e95c32e23d083fe14505e60d"
+
+[[files]]
+file = "overrides/config/aether-client.toml"
+hash = "af8e3af4abe7f842d868ed37eca229483adade23b792f8758be240a3d438f9c6"
+
+[[files]]
+file = "overrides/config/aether-common.toml"
+hash = "c48fcf909782f15a5e7da5b1adf223bb23b19d335b03dbc20eafaf6fdc33e763"
+
+[[files]]
+file = "overrides/config/aether/aether_customizations.txt"
+hash = "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1"
+
+[[files]]
+file = "overrides/config/aether/sun_altar_whitelist.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "overrides/config/appleskin-client.toml"
+hash = "e6609ffbea927ee6390b1317bb6f3abb3f31ee591ca5c1d5e748f5e625fefea1"
+
+[[files]]
+file = "overrides/config/appleskin.json5"
+hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
+
+[[files]]
+file = "overrides/config/asynclocator.properties"
+hash = "f56658da63eb08f079675c272081751b14e744566521e0269e2253c9e41a8994"
+
+[[files]]
+file = "overrides/config/backpackdisplay.toml"
+hash = "c4de97606a1e79decc71cece50419f0889dab8d3869cc7c60fcde4d2f9351918"
+
+[[files]]
+file = "overrides/config/betterendisland-fabric-1_20.toml"
+hash = "8dc553b84ad47cefbfbe3706d2172a06caa2549ad8e6f151a3b2763ddf08936f"
+
+[[files]]
+file = "overrides/config/betterstrongholds-fabric-1_20.toml"
+hash = "2dae469f9196a363cb5e9fb614788224a713378f22300a1afd6486f1d43766a2"
+
+[[files]]
+file = "overrides/config/betterstrongholds/README.txt"
+hash = "70aadca974d0adfe90f98930e23c15076b3d2e625c88e8c2aa6721d91a8c035f"
+
+[[files]]
+file = "overrides/config/betterstrongholds/fabric-1_20/README.txt"
+hash = "c857bda54ab01ca5db21cfe085dc75dcbb13d26054463cf301c74023783612fc"
+
+[[files]]
+file = "overrides/config/betterstrongholds/fabric-1_20/armorstands.json"
+hash = "74663c8e9fa3ab06c5d2ffc53874bc126c3c3d723e2ff49bf3a742e885402218"
+
+[[files]]
+file = "overrides/config/betterstrongholds/fabric-1_20/itemframes.json"
+hash = "94ed7a9a3a1ec756a73cab3b3b4cef0b14a4d967845f772b9b12970d06fa2f1d"
+
+[[files]]
+file = "overrides/config/betterstrongholds/fabric-1_20/ores.json"
+hash = "35c0d76d30dae5fec0e71fcfb943fc9b741ef5276cefa987f5f3b6e1896a136a"
+
+[[files]]
+file = "overrides/config/betterstrongholds/fabric-1_20/rareblocks.json"
+hash = "3b2b230300813cf0e429f12a8bd8f707d9882c0105db0dd9e6ed8155c3a3064c"
+
+[[files]]
+file = "overrides/config/cardinal-components-api.properties"
+hash = "f7e7f346e0724cf9cfb77f44dec2e7d202ea2507729ec7b95ee6a8f089c82982"
+
+[[files]]
+file = "overrides/config/carpet/default_carpet.conf"
+hash = "dd95721929538c1db8a851cbaf1fe1b8b2327e5e03f382957814b2c5dc05bbf7"
+
+[[files]]
+file = "overrides/config/carpet/default_magiclib.conf"
+hash = "410bf4463a5e138601ff646fda7ffe7a5ea30072fbda051e31205e6f6359d138"
+
+[[files]]
+file = "overrides/config/collective.json5"
+hash = "b6243b955bf123f86c947510d9f8f3a4b5f7b8fe3775d834f458d60a3223847f"
+
+[[files]]
+file = "overrides/config/complexhex/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/complexhex/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/complexhex/server.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/connector.json"
+hash = "060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22"
+
+[[files]]
+file = "overrides/config/connectorextras_energy_bridge-common.toml"
+hash = "4075f057d848f2a33f0bff9f44cce49f8d8340001d7b2afe3431ba1d999c4400"
+
+[[files]]
+file = "overrides/config/cumulus_menus-client.toml"
+hash = "ccd9f7f7a0539175dbdba77592e96667977a569c3ec506ac6a457bfad4223c93"
+
+[[files]]
+file = "overrides/config/cupboard.json"
+hash = "08bda8a4a20d302cb97d06bf11c4991e152a3a9e04c17302ea3b42aa77e6b028"
+
+[[files]]
+file = "overrides/config/dragonfight.json"
+hash = "4fdfd66b310d782a07d868b59a8d5af7aee237fd22edfaafb4875b06d1e7c3da"
+
+[[files]]
+file = "overrides/config/embeddium-fingerprint.json"
+hash = "e6fdafecf15c48b269f585591975d52a489a99601b1ac024370241aff20673c2"
+
+[[files]]
+file = "overrides/config/embeddium-mixins.properties"
+hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+
+[[files]]
+file = "overrides/config/embeddium-options.json"
+hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+
+[[files]]
+file = "overrides/config/entityculling.json"
+hash = "ceb5b3624c3269bef037b2914da8ab0d1c368abdd466156292a5d82db8803b0e"
+
+[[files]]
+file = "overrides/config/ephemera/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/ephemera/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/ephemera/server.json5"
+hash = "f8fb02e734f33a6e1e008d82c5c284663cfb0d06d345b990a5e032eaedb283d9"
+
+[[files]]
+file = "overrides/config/explorerscompass-client.toml"
+hash = "eaaa7a0af68a2b00a557d5df97191c80c996042cc33cc53eccd14e78431bff28"
+
+[[files]]
+file = "overrides/config/explorerscompass-common.toml"
+hash = "1646a67e28d5353d25354d7242ab099d147897e8e0a6f7f99a4bf4c7ae224462"
+
+[[files]]
+file = "overrides/config/explorerscompass.json"
+hash = "3c9e39e4d6a36db5d84e4b1eae822eb54840418fc5dfcdda972443c3e49075f9"
+
+[[files]]
+file = "overrides/config/fabric/indigo-renderer.properties"
+hash = "043f60a69dbdbfe26a66fd0622e9e62c32acce03f9bc08a55d0455e6a038dc9c"
+
+[[files]]
+file = "overrides/config/farmersdelight-client.toml"
+hash = "e5f8f5743c23e6c1e569070d720f91e66495e8da03550a0d37d9a07c6d543014"
+
+[[files]]
+file = "overrides/config/farmersdelight-common.toml"
+hash = "ab93780fbfe30774558ac2ea7cedbc367f08b4d3aae0c300e1931acfba7c00cf"
+
+[[files]]
+file = "overrides/config/farmersdelight.json"
+hash = "050ba20fca66274c6f8d408a07da0c91a9b30f54a0023639ebcb21bda5c0aa5f"
+
+[[files]]
+file = "overrides/config/ferritecore-mixin.toml"
+hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
+
+[[files]]
+file = "overrides/config/ferritecore.mixin.properties"
+hash = "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
+
+[[files]]
+file = "overrides/config/flywheel-client.toml"
+hash = "91830a62c24898b197ea5a244924e8b9388bd72c50e4ba4e91efa21264168716"
+
+[[files]]
+file = "overrides/config/fml.toml"
+hash = "a90e8592d59a26f0fc83521aaadadc31c6b02ea4c8a6537ba04139d61567c356"
+
+[[files]]
+file = "overrides/config/forgeconfigapiport.toml"
+hash = "ac070ed460bf105be08b98392544e52093232aaf2cee8e3db826bb709ed535cd"
+
+[[files]]
+file = "overrides/config/hex-spell-wheel.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/hexal-client.toml"
+hash = "86b90fc8f0199b963c773702ad461e8147b167a8cfb77048c5fad9b788670b29"
+
+[[files]]
+file = "overrides/config/hexal/client.json5"
+hash = "9d071e8829e0f8703f0fb63cba40668a862b008af16b31b9019ed9e1a4d3b287"
+
+[[files]]
+file = "overrides/config/hexal/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/hexal/server.json5"
+hash = "b20af5b14c08d51fe0457dcd9b25947e50ff5b59c77cec622f195d9c421ef267"
+
+[[files]]
+file = "overrides/config/hexboard.toml"
+hash = "09b8e8a578be45614cf25103a8771057819c1931c0a94534d4adb749917cdf4a"
+
+[[files]]
+file = "overrides/config/hexcassettes.json"
+hash = "1a81cd3027906f8e07a4d10be826c4936fd0ee4ce335950e6a7f1c448bda3b51"
+
+[[files]]
+file = "overrides/config/hexcasting-client.toml"
+hash = "cc01d8587fa59a4d52b145cc0c10003ecc48bf0c892d44b645d845976c51c71a"
+
+[[files]]
+file = "overrides/config/hexcasting-common.toml"
+hash = "d146fb9b03f78a520990c34b153c1f5febd994e73edc691ed7ad94d955b77d7b"
+
+[[files]]
+file = "overrides/config/hexcasting/client.json"
+hash = "279bd4a83f83eab2c510a0948b2b5daeb20c9df253929ecc8fc05d9113023309"
+
+[[files]]
+file = "overrides/config/hexcasting/common.json"
+hash = "c0e37aeda3a508f8b87dddc1a39769627216978974e35287e6f88f40c0909582"
+
+[[files]]
+file = "overrides/config/hexcasting/server.json"
+hash = "fd6710cbca6326de85359436f23c996a9bfdf6e134240c62a110bb6672f683d1"
+
+[[files]]
+file = "overrides/config/hexcessible.json"
+hash = "d5a31b492bd4a1ec572fd8d125c89b172bc2f278ef58931c8fffb6c10b4be446"
+
+[[files]]
+file = "overrides/config/hexchanting.properties"
+hash = "1873d96128282b69c3fc06cd77c18bfd0fcb0b6782a8458d4b07c82ba5408fbf"
+
+[[files]]
+file = "overrides/config/hexdebug/client.toml"
+hash = "343886c3cd931b812b5c03c7db87f5e7182fcb9d792d483dd67484f89eab93a9"
+
+[[files]]
+file = "overrides/config/hexdebug/server.toml"
+hash = "24d767f58cb2ea04ad24b783b24c3f84a048eb74edb005111e722f0636c08c83"
+
+[[files]]
+file = "overrides/config/hexdim.json"
+hash = "d2cd22e87b75b22d5f1dc280e9ac9acf7311de756b600c71756984143fb7328c"
+
+[[files]]
+file = "overrides/config/hexecuteif/client.toml"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/hexecuteif/server.toml"
+hash = "ff09c77d5a79a79cf2fac3290954bc6cdc3e24c8e297888e5f4909cf49a35bfc"
+
+[[files]]
+file = "overrides/config/hexoverpowered-common.toml"
+hash = "87aba4c9275b02c1b9125f3c53206834674a0986dc475cb1e96bdcdd1c3176a7"
+
+[[files]]
+file = "overrides/config/hexoverpowered-mixin.ini"
+hash = "92d45ff9a857eea5b5d8acbc36cb5392673d84d403f5824a5a126a9c7274e8b6"
+
+[[files]]
+file = "overrides/config/hexparse-common.toml"
+hash = "ea6aa572514524e17a98263a738efdfd0c2c1a4e07f60971b3451a85db73e6c2"
+
+[[files]]
+file = "overrides/config/hexparse/common.json5"
+hash = "a4b747b6b55eba356748fb4a811f07e63e82885b91b39bf0eeb120daa66ac045"
+
+[[files]]
+file = "overrides/config/hexportation/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/hexportation/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/hexportation/server.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/hexstruction/client.toml"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/hexstruction/server.toml"
+hash = "502529bc65332c686db5a0d80af1f14fea2992f0b00525dd03a69386fb03312d"
+
+[[files]]
+file = "overrides/config/hexthings/client.toml"
+hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
+
+[[files]]
+file = "overrides/config/hexthings/server.toml"
+hash = "04c29a09b7be08e7c18e2b1175d62d08b6dae491a7d8e7ccd1194629b9e0e7fb"
+
+[[files]]
+file = "overrides/config/hextweaks.json"
+hash = "466a145e9d94fef2ed66f6620491ad910888e861916894fdd1beab06e37a08bd"
+
+[[files]]
+file = "overrides/config/hexweb-server.toml"
+hash = "258352619a50fb24bea4d19b9eac3ab400eb9cf43be46485d48e8675e218a3ad"
+
+[[files]]
+file = "overrides/config/hexxyplanes/client.toml"
+hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
+
+[[files]]
+file = "overrides/config/hexxyplanes/server.toml"
+hash = "04c29a09b7be08e7c18e2b1175d62d08b6dae491a7d8e7ccd1194629b9e0e7fb"
+
+[[files]]
+file = "overrides/config/hierophantics/client.toml"
+hash = "cee7fd12d9e5cc91757365cb150cd87308b7207b03d6aac848b59fca5fa4b08c"
+
+[[files]]
+file = "overrides/config/hierophantics/server.toml"
+hash = "fded8b04a387ead6072efd23ae60eccd60c6ff4b1bec60651f361f1b3f632fb7"
+
+[[files]]
+file = "overrides/config/illagerinvasion-server.toml"
+hash = "c3094775f0baa83e1657c17ce94318c6b1cec116e85392757f3a5ecf4ae603e6"
+
+[[files]]
+file = "overrides/config/imblocker.json"
+hash = "a8bcfba12e39a4ede604d58cfb2d948de8b089b687c6107ff0a62c46bdf11fda"
+
+[[files]]
+file = "overrides/config/inline/client-config.toml"
+hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
+
+[[files]]
+file = "overrides/config/iris.properties"
+hash = "6871f6cea85c06cc3d4311b13d800368edd78aeb930525c89abf6930f5e42096"
+
+[[files]]
+file = "overrides/config/jade/hide-blocks.json"
+hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+
+[[files]]
+file = "overrides/config/jade/hide-entities.json"
+hash = "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+
+[[files]]
+file = "overrides/config/jade/jade.json"
+hash = "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4"
+
+[[files]]
+file = "overrides/config/jade/plugins.json"
+hash = "30df0f536c20286da81cfcc22d4d1deee4363d1022f70e60baff8fc245391470"
+
+[[files]]
+file = "overrides/config/jade/sort-order.json"
+hash = "7939c08aa18584a005f035a855baea3f5e1922ad091faf69eeaee60570f8f263"
+
+[[files]]
+file = "overrides/config/jade/usernamecache.json"
+hash = "92db7ab119675963915a9402f43e6f1c89e500f392af8441a2f2560581028f11"
+
+[[files]]
+file = "overrides/config/jecharacters-1.toml.bak"
+hash = "14f14763f026ece314bd3caa1302f0910d34d68370b0ea6de27ca59960f2c817"
+
+[[files]]
+file = "overrides/config/jecharacters-2.toml.bak"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/jecharacters.json"
+hash = "be42cd61fc8b291b3e1b89dc37888198fabd75f2e8cf05999c3193e8136273a5"
+
+[[files]]
+file = "overrides/config/jecharacters.toml"
+hash = "14f14763f026ece314bd3caa1302f0910d34d68370b0ea6de27ca59960f2c817"
+
+[[files]]
+file = "overrides/config/jei/blacklist.cfg"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/jei/ingredient-list-mod-sort-order.ini"
+hash = "386c1ec64c5c5815fbe794dfd0fa14af47c9c375f94b0375f148fd5b05242adf"
+
+[[files]]
+file = "overrides/config/jei/ingredient-list-type-sort-order.ini"
+hash = "5064fb08f3a4af3321de4746ac60fe83ac464732b684a38c68d97ad2c4bce440"
+
+[[files]]
+file = "overrides/config/jei/jei-client.ini"
+hash = "cab3b4745fc741a9eb8c21d45a6dacdad5ae6241fcd8ac7ebd0d823c229c51e1"
+
+[[files]]
+file = "overrides/config/jei/jei-colors.ini"
+hash = "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e"
+
+[[files]]
+file = "overrides/config/jei/jei-debug.ini"
+hash = "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b"
+
+[[files]]
+file = "overrides/config/jei/jei-mod-id-format.ini"
+hash = "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3"
+
+[[files]]
+file = "overrides/config/jei/recipe-category-sort-order.ini"
+hash = "f07420c28821341c7b85b7dc540b0ab4d83ba871e6e3025bb0731c94e5aca2d8"
+
+[[files]]
+file = "overrides/config/jsonpatcher.json"
+hash = "e90fcf4f137e92fb8df6d4760feffd2918c396b232abd57ccf10d73098719bfc"
+
+[[files]]
+file = "overrides/config/legendary_monsters-common.toml"
+hash = "8ada71700d181fc530310bae78c39f7ae2014c035289079cc88d45603a7a320e"
+
+[[files]]
+file = "overrides/config/lmft.json"
+hash = "4846032c4ea16277b5ba5622f77017472c15b6b23a60fc144c3e2959f91f6ee9"
+
+[[files]]
+file = "overrides/config/magiclib.json"
+hash = "82c45193001fffa5d74437bf40221a0549c008f6a6cae1f69969f40275ad6d00"
+
+[[files]]
+file = "overrides/config/majruszlibrary.json"
+hash = "4dcef8830eb57bfdb03bc8040cf605670384532802e89e203d8092fac54d37af"
+
+[[files]]
+file = "overrides/config/majruszsdifficulty.json"
+hash = "d1c6260e7107f33d3bb0e5e27a1c9fd56362973b70871f979ebd7aa1a5489641"
+
+[[files]]
+file = "overrides/config/malilib.json"
+hash = "a4976d6a5206a02939ee0ad164b06eb0bd0530dc5ffff42c9372327d1f5e5b64"
+
+[[files]]
+file = "overrides/config/masa_gadget_mod.json"
+hash = "2e6a725ebcdb7d7187d826af3f1d22f965d14b5d99afc6138ce00bc155d80738"
+
+[[files]]
+file = "overrides/config/minecells/client.json5"
+hash = "d56d094e644f95548666e206cd135da57d15cd3730cc74773e81f5cfcee162c1"
+
+[[files]]
+file = "overrides/config/minecells/common.json5"
+hash = "1b1f7cb4ba8c09bbea04d10193a5daf9793a14fce2bac1ec1cae59e2a56a5585"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/assassins_dagger.template.json"
+hash = "f882d15a80de8845a9ed751b833d5a9783574c73958ac9cb7c45bfef1a397bb0"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/balanced_blade.template.json"
+hash = "26fa3ff9e91ab5bdac6cf7ac2116c6c027d1b94f32e90ab210e53fac8c08bb38"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/blood_sword.template.json"
+hash = "bfb815715c655fab6b9be0f57d3100be00eea8a557dd6c1e71764388c05757dc"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/broadsword.template.json"
+hash = "96a0f19799d611f692b7a079f7c83ce6bbcef7a6b2cde1f5f13da9cd5d1b6035"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/conjunctivius_tentacle.template.json"
+hash = "bf4630d8e74dc9d773c95504544d9fcfaa64575e95ecb3f243a48fea2b08eb57"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/crowbar.template.json"
+hash = "a978e926a5f0c9a2066e7da856fca199f7910fcf139019efd1702303978096a1"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/cursed_sword.template.json"
+hash = "06d9a587b9264ecb1cc4c5ad527bfc9b374f53779dd83f4fab980a4b140c1420"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/global.template.json"
+hash = "bf50c149e60afd9a548d79f5c238fef9760216c973819876c31ca2f1e4812370"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/hattoris_katana.template.json"
+hash = "181f3bca17475018b85d260fe694a3a12b96d2e3d097c3343e7d72cb335efa0f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/nutcracker.template.json"
+hash = "01b7f12abac6997dc0afae3208588c13158179c526a40f1f8840ada0b148a48c"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/spite_sword.template.json"
+hash = "ac59bb0fefb60ba8a88dfdfe78f924ac9222c2807b53aeac35075c6d9f067feb"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/melee/the_flint.template.json"
+hash = "5fb6e7870d892151e133cc6facf3dc7047a6808262968f1c15674cdc653d0883"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/default.template.json"
+hash = "5fc836cd1c98cf8a398522b1b35af127b64d22b87fc1ec0ca853cf4a7d79f9db"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/endless.template.json"
+hash = "9d37d4f29682a3a857f3d6f58249be2b3e2b9a76002c67b4ed7e78f330fb805d"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/explosive_bolt.template.json"
+hash = "fa6fa3cc815638efd6218a86700705c48f1b8a93c5761919d71e0cc33c87c6cc"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/firebrands.template.json"
+hash = "d6a5c709f4ab8bc26a7874527e8858ed189f2bd74d391038fd545c2bd9050109"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/global.template.json"
+hash = "bda4d0e138c91f8c9bf9781114a75cd25b048464ce77c05cd8c0d141ebb67efa"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/heavy_bolt.template.json"
+hash = "8be9a9faa48120a89b86cab41999b38916a691b4d46a79954f61eb0d05fd1b70"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/ice.template.json"
+hash = "42e1ae0d05da035c0fe68a5a9483dc6b5ba6f0aa68b5a6351519c9fe25cd9436"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/infantry.template.json"
+hash = "7e4e033d9d624e272bde36fef30e6a2f7157de8bec07f866830f742f3886e14f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/marksman.template.json"
+hash = "8a6643434f04432d5d0c7bd6617674b263dd498c68213d051abce980565d54a0"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/multiple_nocks.template.json"
+hash = "9d37d4f29682a3a857f3d6f58249be2b3e2b9a76002c67b4ed7e78f330fb805d"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/nerves_of_steel.template.json"
+hash = "ebe196dcfdc5b7a5a5ace16a0024e64d1f3f6aa36c3e1210ad8b3516e615f29f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/quick.template.json"
+hash = "04a2bd6f249301a6c846adb9639b6c3f150902b6293314e57f39a41b8080ccab"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/ranged/throwing_knife.template.json"
+hash = "69c41fab84df1b1fcf184fc6329d0fc03145e0f58d302c9786ed48c90c9c515c"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/assault.template.json"
+hash = "336405afaa54ccd43c10da80b37090c3e413752eecc025823f05d0dac6fee911"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/blood.template.json"
+hash = "f235c7f0fab2bdf477fd3d99017dc4c575db35c92df6615dfa068d8506d5356f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/cudgel.template.json"
+hash = "ff998dc5dd587b7073bc5a2ac6739033eb0617150571471cff57b2c698b680ba"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/default.template.json"
+hash = "ddff81000c1bb06d77970c035875cdef77c7a4657b2a8e55195a39ddb6f1684f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/greed.template.json"
+hash = "f235c7f0fab2bdf477fd3d99017dc4c575db35c92df6615dfa068d8506d5356f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/ice.template.json"
+hash = "f235c7f0fab2bdf477fd3d99017dc4c575db35c92df6615dfa068d8506d5356f"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/shields/rampart.template.json"
+hash = "080f11eb856e1043f403c9b127d94996d18e7b2d48fb2e976dc1a644843938b4"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/spells/electric_whip.template.json"
+hash = "a8cac48e631b9730096d1a70707ee3ef11e08f95dcd0cdea4a0c45fd9dc036d7"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/spells/frost_blast.template.json"
+hash = "ff8e0dd3b87b5a8e4df1c0bdf59e335542846653590808f40df4fdf6f0fae7af"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/spells/lightning_bolt.template.json"
+hash = "115e5dd0af15623d482342cb4c0f17471338dc2c77875dea8b83bca2ff29fed0"
+
+[[files]]
+file = "overrides/config/minecells/value_calculators/spells/phaser.template.json"
+hash = "ea87bc9e73042a9178a47a2811fe3e764e49320480943e68d517f8444c35d030"
+
+[[files]]
+file = "overrides/config/minihud.json"
+hash = "dd1fb92c2389be0894b05135e9e880b5df074772abf69fb8bc4c4e1bc1c5070d"
+
+[[files]]
+file = "overrides/config/minihud/127.0.0.1.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/127.0.0.1_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/_.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/__.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/___.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/____.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/_____dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/____dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/___dim_miehex_ideas_world_0.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/___dim_miehex_ideas_world_1.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/___dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/___dim_minecraft_the_end.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/___dim_minecraft_the_nether.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/__dim_miehex_ideas_world_1.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/__dim_miehex_ideas_world_2.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/__dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/ceshi2.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/ceshi2_dim_miehex_ideas_world_1.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/ceshi2_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/ceshi2_dim_minecraft_the_nether.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/fa____.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/fa_____dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/hex2.agrensea.cn.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/hex2.agrensea.cn_dim_minecells_prison.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/hex2.agrensea.cn_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/hex2.agrensea.cn_dim_minecraft_the_nether.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/hex2.agrensea.cn_dim_oneironaut_noosphere.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/st.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/st_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/tt.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/tt_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/minihud/xm1221_life_0.json"
+hash = "7d379de5ad06b4471e4b7e62970340437662e77453dd1bacb3bc90f975403464"
+
+[[files]]
+file = "overrides/config/minihud/xm1221_life_0_dim_minecraft_overworld.json"
+hash = "dd81d0abfde5de7a306ad024b0e6dc984435eb7f14502199cff365a767dbfb2c"
+
+[[files]]
+file = "overrides/config/mkb/keys-options.txt"
+hash = "d3fb8c6986afcc3127d88ef8a548fcc9feaf90bcd5fdfd1cceb73ea432911453"
+
+[[files]]
+file = "overrides/config/modmenu.json"
+hash = "748cb550ed31f0d7f2a8faf26cd0c659826ae10cfabc4a89eee7d32eed98f157"
+
+[[files]]
+file = "overrides/config/moreiotas/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/moreiotas/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/moreiotas/server.json5"
+hash = "1cefc859dd28bc19e98c6485a9a88d2f79a6553e3d59eeedae29c20ecc54fdfa"
+
+[[files]]
+file = "overrides/config/oculus.properties"
+hash = "0ece404772bf5d692289044078ac335e2554e645d685417243ccbb63fae9f7ea"
+
+[[files]]
+file = "overrides/config/oneironaut/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/oneironaut/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "overrides/config/oneironaut/server.json5"
+hash = "fdf25e2e970edb6c7d7f036ca2fcf09c2cd2077418a4b17bb5d3383430a46ea7"
+
+[[files]]
+file = "overrides/config/patchouli-client.toml"
+hash = "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
+
+[[files]]
+file = "overrides/config/patchouli.json5"
+hash = "f025fe9200c89f808a4459ce10b332a2f763c3d6d9622de61b10278e54161117"
+
+[[files]]
+file = "overrides/config/paucal-common-1.toml.bak"
+hash = "4106bec9b9a09c6f0cc5056d1a0e8de653d2abde26e4b7f83ee5b7b88243a216"
+
+[[files]]
+file = "overrides/config/paucal-common.toml"
+hash = "4106bec9b9a09c6f0cc5056d1a0e8de653d2abde26e4b7f83ee5b7b88243a216"
+
+[[files]]
+file = "overrides/config/paucal.json5"
+hash = "fd8dbcd3db695f130b78e5eb763e33669c2b7215edb9d95f55429307cc7b8905"
+
+[[files]]
+file = "overrides/config/pehkui/config.json"
+hash = "d5fd720a54dec7c1755cc44646e860f95aff7893f540a4abadef6b81fa8ae4d3"
+
+[[files]]
+file = "overrides/config/ponder-client-1.toml.bak"
+hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
+
+[[files]]
+file = "overrides/config/ponder-client-2.toml.bak"
+hash = "4aefbe333415a655f8d9ce748774ed366cb5bdebf9d65a88f1cd215e3b9e8b21"
+
+[[files]]
+file = "overrides/config/ponder-client-3.toml.bak"
+hash = "76e7eb7fd03183a9fdbafa20a75055b3c6e8194889357b0ce59993cd3ddca8cc"
+
+[[files]]
+file = "overrides/config/ponder-client.toml"
+hash = "4aefbe333415a655f8d9ce748774ed366cb5bdebf9d65a88f1cd215e3b9e8b21"
+
+[[files]]
+file = "overrides/config/ponderer-client.toml"
+hash = "3fc62ac587fbd6b485636be50a02edf938f34d920c2da2b53aed2e918cbe9877"
+
+[[files]]
+file = "overrides/config/ponderer/.initialized"
+hash = "19559f1ac8c25bffec023f60f8042a8eebd57f3bf6005b70c140df7127ebb07d"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/artifact.json"
+hash = "04df496044a5eabc7132901c8c294f2aac1df97197433ff3df5fcabb8fb8f6cc"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/battery.json"
+hash = "b278aa3f271e4ce97194cce81d8dcc36911657cd11085d5c990ad619bdba6ec5"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/charged_amethyst.json"
+hash = "8a60bba185d4788c62b2636bd2bae83362dc92fa6fef8a92370a5cad7d58bb95"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/cypher.json"
+hash = "fa6d7c10032ad028ccc590af34c4db9f1da4396727e413d3063f96232e5e7600"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/focus.json"
+hash = "e1737238c81ab1c673de20f9697b0fac4dba7e260029c0937b1f3740ef05950d"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/lens.json"
+hash = "c878735f778ca5922c2646c42433e1d0dece7534b3b34ae1e92b6ff0c461e83d"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/ponderer_example.json"
+hash = "eaad130f1db10f93a48464277dc1c95dbcb22c4ae5f40b889a8c047a3d3e3084"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/thought_knot.json"
+hash = "96a693276fb40f3a3de8080b7b09b98afa9e1ef85dc7cf7732ad36e8db3567e5"
+
+[[files]]
+file = "overrides/config/ponderer/scripts/trinket.json"
+hash = "29d2203451fdf9391563582df71f44d7e79d5fe095bdc2b3860e2eb303957dd3"
+
+[[files]]
+file = "overrides/config/ponderer/structures/akasha.nbt"
+hash = "49fb7efc7f17a7a9b8cb97fb0b01729cad2d797b98cde042785cf6a3f53e3d8d"
+
+[[files]]
+file = "overrides/config/ponderer/structures/basic.nbt"
+hash = "08a5dbef24bfaf1cebd16e04fd988c0b338c54ff9ca6a4eea40758545815551f"
+
+[[files]]
+file = "overrides/config/ponderer/structures/casting_items.nbt"
+hash = "9db0bcc7e14d54b4844e5f083af7cb9683799115cf34eb99c87a5be0ee158847"
+
+[[files]]
+file = "overrides/config/ponderer/structures/circle_1.nbt"
+hash = "183bb3b3ba8c8b571e2be79e962b0f465bee47aa9e0073681109b482236695ee"
+
+[[files]]
+file = "overrides/config/ponderer/structures/craft.nbt"
+hash = "7bfb712b2cefa214e2542db77ed6d59b4e6ea5242756f8c529e0e329164f9b1a"
+
+[[files]]
+file = "overrides/config/ponderer/structures/mother.nbt"
+hash = "8a50c128b0c5aad58c1d01ce9b7108cb9303eb38ba8325709e85334300bbe1ba"
+
+[[files]]
+file = "overrides/config/ponderer/structures/plate.nbt"
+hash = "16b119799c2de5dd570e87da94dc3c3c76cc8dcf44194550bdfacb647f7df631"
+
+[[files]]
+file = "overrides/config/ponderer/structures/ponderer_example_1.nbt"
+hash = "0ebc504f95140813fba8bb40b664eb069930c600fda9772667f386161b13fbc6"
+
+[[files]]
+file = "overrides/config/ponderer/structures/ponderer_example_2.nbt"
+hash = "41d567edaf23c0dfec31fc9226265ff66d07f0a03e15cc6ce888928ac8f53af6"
+
+[[files]]
+file = "overrides/config/pregxxy/client.toml"
+hash = "e31e1e4a392c81a903fbb296b2276e8aa134fca0335f33e9849d0dc7da13631d"
+
+[[files]]
+file = "overrides/config/pregxxy/server.toml"
+hash = "86db026a6eff1c090d363069db0536d0c3b6fda9bb239d32dfcd7ae4e280dab4"
+
+[[files]]
+file = "overrides/config/sidebar_buttons.json"
+hash = "ce7365ee4adaa38d674b7bda5ac8f302a56b3851536dcfa0b2ad1777f68c02c4"
+
+[[files]]
+file = "overrides/config/slate_work.json5"
+hash = "f1eb3869ad45149ec0d11e37d547849fb786f15ac5e7e9183f17710f33d21b83"
+
+[[files]]
+file = "overrides/config/sodium-extra-options.json"
+hash = "397c8144c4440ecde7899c8d0bda480354bee15bd8f4b1d238a673fab9a7b034"
+
+[[files]]
+file = "overrides/config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+
+[[files]]
+file = "overrides/config/sodium-fingerprint.json"
+hash = "6e32e3f6e293f71c81f73a220d6c98da1d35510e7b157f9a08b1daeb8683458b"
+
+[[files]]
+file = "overrides/config/sodium-mixins.properties"
+hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
+
+[[files]]
+file = "overrides/config/sodium-options.json"
+hash = "6edc2c42f650b3c8c5399708420d8ec4c7b76cd76d778f78e969f80e5383c73f"
+
+[[files]]
+file = "overrides/config/sodiumdynamiclights-client.toml"
+hash = "2ebe0f5b8fd9d0b44bfd87815bcb4fe50b44815e961ee710b74eaa93c85c87b0"
+
+[[files]]
+file = "overrides/config/sodiumextras-client-1.toml.bak"
+hash = "de10bd1c67c608cc0971aa53c7635ebab70ac9b73d5d7a466ed0af813124a226"
+
+[[files]]
+file = "overrides/config/sodiumextras-client.toml"
+hash = "feb80f072dd672323a6fc1f96f073472d35cb6e9681c7d71f835d5efb2bad37a"
+
+[[files]]
+file = "overrides/config/sophisticatedbackpacks-common.toml"
+hash = "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506"
+
+[[files]]
+file = "overrides/config/sophisticatedbackpacks-server.toml"
+hash = "72130efe50456776b8697ed3596ed8441204e53c7e572e8d8ee8068e3907fddc"
+
+[[files]]
+file = "overrides/config/sophisticatedcore-client.toml"
+hash = "7e5031368981b1bae71aa095636b726e239b7eb6729ee865332b2b552d5ea171"
+
+[[files]]
+file = "overrides/config/sophisticatedcore-common.toml"
+hash = "f27946394a988f15cf3303f67e146f23e0253534fdf6f02666029af85630dddf"
+
+[[files]]
+file = "overrides/config/starterkit.json5"
+hash = "18c81c65c991801a3335ee10b63fb9db04b70decc17960263eed54e198f0a35c"
+
+[[files]]
+file = "overrides/config/starterkit/descriptions/Archer.txt"
+hash = "2ea003ce1408175d33f2bf55cb2de60b7aca7d652b922a84ec52d7d77eb99b64"
+
+[[files]]
+file = "overrides/config/starterkit/descriptions/Default.txt"
+hash = "19df01c903be0cc0216fbca05181ff06c2aff09f2ef213e78ea93f82d2cb1324"
+
+[[files]]
+file = "overrides/config/starterkit/descriptions/Kit_1.txt"
+hash = "83d474628b1c3aedf359adf05b6792364deda80f4053475fdf9b0c1ad864b957"
+
+[[files]]
+file = "overrides/config/starterkit/descriptions/Lumberjack.txt"
+hash = "5091e1a2d5a2927fe1d8f6a6a233ace60f2407be05384f3140b839e9ad3a041a"
+
+[[files]]
+file = "overrides/config/starterkit/descriptions/Witch.txt"
+hash = "290f6b832794b6876aba9da963b585ba4e99e5e6a972aebb52810e9a256e2f65"
+
+[[files]]
+file = "overrides/config/starterkit/kits/Kit_1.txt"
+hash = "db5909c609c3c630bdb3537fc26e43e32c69fb34dfe7b0b571e1d2f249ac5d81"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Archer.txt"
+hash = "2d33c0b751d94e542b0ccecf3709e4872b6097d8e450b8336d78f5bfdce38306"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Default.txt"
+hash = "7ef15dda287a37b866a4dbf58964aa5404b73bfbbbc06c8e9aac1ffe7352ad10"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Default_.txt"
+hash = "7ef15dda287a37b866a4dbf58964aa5404b73bfbbbc06c8e9aac1ffe7352ad10"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Kit_1.txt"
+hash = "9efea31f3b3389264ad16cfada4759d357acdbb27777f407bec99c74a22fa993"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Kit_1_.txt"
+hash = "0a86f052c775eef7ed115677d0e4d12b2e3df1751469cebad47458c9c47c4387"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Lumberjack.txt"
+hash = "2f481c3b16599f5563ae0ad9f932a5ce5929d2ffce51cd6c67adc3b93694541c"
+
+[[files]]
+file = "overrides/config/starterkit/kits/inactive/Witch.txt"
+hash = "61484d5a235b04746cbdeca240501354f6ac39badce199ec7ed90865640e6471"
+
+[[files]]
+file = "overrides/config/storagedrawers-client-1.toml.bak"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/storagedrawers-client.toml"
+hash = "920890fb7d67b0eba51a745a1a7e57e7e516ba7002763e47701a322b88cfb90f"
+
+[[files]]
+file = "overrides/config/storagedrawers-common.v2.toml"
+hash = "3a337dab9f38345154a2e52cfc1e959bc642331323bb2a32faa327e9b861e2aa"
+
+[[files]]
+file = "overrides/config/transition.json"
+hash = "6c0060c7301372bbc414f86a139b383e34fb620f0621badd71bb19efc3f26767"
+
+[[files]]
+file = "overrides/config/trender.json"
+hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+
+[[files]]
+file = "overrides/config/worldreloader.json"
+hash = "2b97a9353124465e3eed13fabef65e25e4494694c5459f303e6667a98d047819"
+
+[[files]]
+file = "overrides/config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "overrides/config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "overrides/config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "overrides/config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "overrides/config/xaero/minimap/client.cfg"
+hash = "e8990cb245f6f13cafebfa3e538cb09a706cc35be7b3e92a39334fa295c877f9"
+
+[[files]]
+file = "overrides/config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "overrides/config/xaero/minimap/default_radar_categories_client.json"
+hash = "8ec85ecdff2a7b60389a80cbffa420876fcf83b3a72120e3564076da50dc3fca"
+
+[[files]]
+file = "overrides/config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "overrides/config/xaero/minimap/profiles/default.cfg"
+hash = "db49c4dde15db318eb25e8a43fa06992778f0e17b3a963fff5cbee35da11fb81"
+
+[[files]]
+file = "overrides/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "overrides/config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "overrides/config/xaero/world-map/client.cfg"
+hash = "8e8a253049efc88bb35bfb84e94afc694d79cbe551755f2dba819686a86574a6"
+
+[[files]]
+file = "overrides/config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "overrides/config/xaero/world-map/profiles/default.cfg"
+hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+
+[[files]]
+file = "overrides/config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "overrides/config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "overrides/config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "overrides/config/yungsmenutweaks-fabric-1_20_1.toml"
+hash = "eb1dfe20f3cb1ee88f21381f2f7825f83d3f60123c42975d3959dfb41345e986"
+
+[[files]]
+file = "overrides/defaultconfigs/ftbchunks/client-config.snbt"
+hash = "6d5592c9b61ca156d7901a1b2a626d9c1f5401ec6988e73fe01fab57c7df2260"
+
+[[files]]
+file = "overrides/defaultconfigs/ftbchunks/ftbchunks-world.snbt"
+hash = "5685d991830c9f585261d3060d5aa07aea2b7bb395fa08356b3734025d7fcca0"
+
+[[files]]
+file = "overrides/defaultconfigs/ftblibrary/ftblibrary-client.snbt"
+hash = "ab6bcad040f138406197f70cfe9a041832feaddf7e87954d9a5f4b13b6a962f9"
+
+[[files]]
+file = "overrides/mods/cupboard-fabric-1.20.1-2.7.jar"
+hash = "3ce1eba640c2f7e28c7b769255996f19d9776ab8add481caa84a24dabe0c80a5"
+
+[[files]]
+file = "overrides/mods/dragonfight-fabric-1.20.1-4.7.jar"
+hash = "2453f2982724f45403eb9ddf2b463a9993346a6cb81b9283796724c81e02cd0b"
+
+[[files]]
+file = "overrides/mods/ftb-chunks-fabric-2001.3.6.jar"
+hash = "2d71c21117d7a6302e1d3360f0a11257a11330eea47fe419c4627143d801c86f"
+
+[[files]]
+file = "overrides/mods/ftb-library-fabric-2001.2.12.jar"
+hash = "d0f868c1d9bbf5a8bf681ff411cb71a4057e27cc70d71e0f115eef2a259511d4"
+
+[[files]]
+file = "overrides/mods/ftb-teams-fabric-2001.3.2.jar"
+hash = "1d85a7b258997084c9831208310de34d2c3f95136d5414f70225456899c0913c"
+
+[[files]]
+file = "overrides/mods/hexal-fabric-1.20.1-0.3.1.jar"
+hash = "686f67e85a79188330bdef2697849958ebd3e86424f3e05b4d5f9a2e6af15faa"
+
+[[files]]
+file = "overrides/mods/hexcassettes-2.0.0.jar"
+hash = "b4a4906166eb970d18a7352f49ee4849f442b632f7a4d589e9550c37dcee9307"
+
+[[files]]
+file = "overrides/mods/hexextra-1.0.0.jar"
+hash = "f546a2c59f9d805ff701115f6572d80db5afecd8e1a60f7f889abf6410316b32"
+
+[[files]]
+file = "overrides/mods/hexical-2.0.0.jar"
+hash = "305a6a4a79a76d51c40d51a0047abf151450682356f43ad742676265508c3446"
+
+[[files]]
+file = "overrides/mods/miehex-1.0.0.jar"
+hash = "c9a18ad393fe9cc1a1fd3c40b377c90a88f4fd7399572f0723f2460e8f68b0f2"
+
+[[files]]
+file = "overrides/mods/oneironaut-fabric-1.20.1-0.5.0.jar"
+hash = "69f760622b7b66762e37c9280c269bf1859bd7d6308eefd75ed1a9e42c7de54c"
+
+[[files]]
+file = "overrides/mods/overevaluate-1.0.0.jar"
+hash = "9ab9a59f8bd0bd745e4971d64ebffab3845990930c2a2395cbd4003713df00ab"
+
+[[files]]
+file = "overrides/mods/scryglass-1.0.0.jar"
+hash = "ca6ee69458fc8a82c5f419e89883a0fba7bea5e8d142842d48deb128070b2ace"
+
+[[files]]
+file = "overrides/mods/worldreloader-2.0.0.201改2.jar"
+hash = "89fb50acb1c5a57aac97e8c2a2e96d425217f4198545750afe1204ec4ab331be"
+
+[[files]]
+file = "overrides/options.txt"
+hash = "163871c02cfa4cd51b3db40f5a310f4b11a85525a9b67e309b4bc669a6940c54"
+
+[[files]]
+file = "scripts/fix-mrpack-overrides.py"
+hash = "527fecf41fac9f62436f92361a6f7bf5dc527b878a6963c5115b7b29b01bff4a"

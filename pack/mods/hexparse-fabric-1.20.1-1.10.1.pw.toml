@@ -1,0 +1,13 @@
+name = "hexParse-fabric-1.20.1-1.10.1"
+filename = "hexParse-fabric-1.20.1-1.10.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WjFyIzFj/versions/Ltnr11RI/hexParse-fabric-1.20.1-1.10.1.jar"
+hash-format = "sha512"
+hash = "c7b4bfd1a8069ac45c9010eb6b9d8c0904d82a6793fac45219cba7d528adcc6812263fe761280779f0486f3fa32343c20c8010f2b2a44c60de0adbbcf3b85550"
+
+[update]
+[update.modrinth]
+mod-id = "WjFyIzFj"
+version = "Ltnr11RI"

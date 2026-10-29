@@ -1,0 +1,13 @@
+name = "小咩的咒法学大包"
+author = "xm1221"
+version = "1.6.4-packwiz"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "90b09877cc106e33046954908b6f64e81d019b70a15296d87b3ccc7495f69fb2"
+
+[versions]
+fabric = "0.18.0"
+minecraft = "1.20.1"

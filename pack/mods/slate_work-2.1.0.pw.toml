@@ -1,0 +1,13 @@
+name = "Slate_Work-2.1.0"
+filename = "Slate_Work-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3DnSSjl3/versions/49yzjvg1/Slate_Work-2.1.0.jar"
+hash-format = "sha512"
+hash = "b4a636b5d1e09f8d8832d1513850069f5dc633405fd1637eabcbda42fd0c71afd73d54dbb33ef7fec1e3c1def794f5c64533edafd3988093684c99ace27ffef6"
+
+[update]
+[update.modrinth]
+mod-id = "3DnSSjl3"
+version = "49yzjvg1"

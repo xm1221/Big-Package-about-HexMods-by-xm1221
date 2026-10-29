@@ -1,0 +1,13 @@
+name = "hexboard-fabric-0.1.1"
+filename = "hexboard-fabric-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gcEUAPye/versions/l0o2W0dn/hexboard-fabric-0.1.1.jar"
+hash-format = "sha512"
+hash = "e1941429241b759339e78719f39e838b7cbf6030d9ea4c41b26a3902ed6616ae555a6acc9860a3c7f80ea29fc3163aca4e8baac17a372ca2dd39ea04ec51ffbd"
+
+[update]
+[update.modrinth]
+mod-id = "gcEUAPye"
+version = "l0o2W0dn"
