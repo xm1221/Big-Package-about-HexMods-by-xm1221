@@ -1,0 +1,13 @@
+name = "MieHex"
+filename = "miehex-fabric-1.0.2.3+0.11.4+1.20.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pzEVNdoK/versions/zhH5yz5G/miehex-fabric-1.0.2.3%2B0.11.4%2B1.20.1-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "edf6de1d65782408bc68299eccd5685dca49ebf2941ae2914c4ba56b5493db1d018f7a2f74283b16215f53d4016d43eb70604441b9d3d8aee6da09a187054bcf"
+
+[update]
+[update.modrinth]
+mod-id = "pzEVNdoK"
+version = "zhH5yz5G"

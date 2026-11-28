@@ -1,0 +1,13 @@
+name = "MieHex:Revolution"
+filename = "miehex_revolution-fabric-1.0.3.61+0.11.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vmlwjgbu/versions/m4Nx26KR/miehex_revolution-fabric-1.0.3.61%2B0.11.4.jar"
+hash-format = "sha512"
+hash = "53ca030d801ee43989827d73850195e05f9c45674fa3fad575e3a1019d53f71fea46299db917cd3fb6855617ef617f8f7aa0807df1ee491ba13ca33e02aa3a5d"
+
+[update]
+[update.modrinth]
+mod-id = "vmlwjgbu"
+version = "m4Nx26KR"

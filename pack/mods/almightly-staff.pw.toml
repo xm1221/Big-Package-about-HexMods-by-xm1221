@@ -1,0 +1,13 @@
+name = "Almightly Staff"
+filename = "almightly_staff-fabric-0.0.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cNfc18lF/versions/Nom30cyN/almightly_staff-fabric-0.0.6.1.jar"
+hash-format = "sha512"
+hash = "63431195c6fabff99a37699fe5dca7475ce6ac9df3ecc2cab84aff7a3feddc5cad44f9199bf60038b498884a3a15f511873b95d4591f29e2db5079b7828a76a8"
+
+[update]
+[update.modrinth]
+mod-id = "cNfc18lF"
+version = "Nom30cyN"

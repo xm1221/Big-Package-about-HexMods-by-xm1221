@@ -1,0 +1,13 @@
+name = "JustEnoughCharacters"
+filename = "jecharacters-1.20.1-fabric-4.6.12.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I7k4B65h/versions/6DwOKSTi/jecharacters-1.20.1-fabric-4.6.12.jar"
+hash-format = "sha512"
+hash = "6187728791638ac30993929e92def9d6c894a83231a2ac5538552e0df072db3ed61d5fb51778ff12f1b4ae1e09030115d662861164323bc98fb6f5b0bc7e8062"
+
+[update]
+[update.modrinth]
+mod-id = "I7k4B65h"
+version = "6DwOKSTi"

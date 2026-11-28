@@ -1,0 +1,13 @@
+name = "Abandoned Greatwork"
+filename = "abadoned_greatwork-fabric-0.0.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MXVnzTVl/versions/pyi9XMu3/abadoned_greatwork-fabric-0.0.1-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "772ed08af70c1d01dbd758e4e2125de29ba1d26fdf5e883f544fc2637f54c908703b468356084a91867caae1b8eb86b292a12044c7523639cd61ba3036b0fe0f"
+
+[update]
+[update.modrinth]
+mod-id = "MXVnzTVl"
+version = "pyi9XMu3"

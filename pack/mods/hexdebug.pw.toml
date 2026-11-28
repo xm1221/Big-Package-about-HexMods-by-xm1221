@@ -1,0 +1,13 @@
+name = "HexDebug"
+filename = "hexdebug-fabric-0.9.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A2pscGC5/versions/641HJOJm/hexdebug-fabric-0.9.1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "998d2e7f831d9cb45d0831d976c259f29b3f1ae7bc6d2d2413f40a7591b10627f7b2b053621ac8e13d9feccea9ef2f7ddac7457699f14849bdf9e42f4a21d13e"
+
+[update]
+[update.modrinth]
+mod-id = "A2pscGC5"
+version = "641HJOJm"

@@ -1,0 +1,8 @@
+dist/
+.cache/
+.smoke-tmp/
+__pycache__/
+*.py[cod]
+*.mrpack
+*-server.zip
+pack/overrides/mods/*.local.jar

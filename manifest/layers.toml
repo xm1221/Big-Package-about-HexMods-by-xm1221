@@ -1,0 +1,533 @@
+# Hex BigPack v2.0 — Layered Mod Manifest (Single Source of Truth)
+#
+# Valid fields per [mods.<id>]:
+#   layer       = "L0" | "L1" | "L2" | "L3" | "L4"
+#   side        = "both" | "client" | "server"
+#   source      = "modrinth" | "github" | "override-temp"
+#   status      = "active" | "pending-publish" | "pending-author" | "watch"
+#   modrinth_id = "<project_id_or_slug>"   # required when source = "modrinth" and status = "active"
+#   version_id  = "<pinned_version_id>"    # optional pin; otherwise latest 1.20.1 fabric
+#   first_party = true | false             # optional (default false)
+#   requires    = ["<mod_id>", ...]        # optional internal manifest dependency check
+#   note        = "..."
+
+[meta]
+mc = "1.20.1"
+fabric_loader = "0.20.1"
+hexcasting = "0.11.4"
+java = 17
+pack_name = "小咩的咒法学大包"
+pack_version = "2.0.0-alpha.1"
+author = "xm1221"
+
+# ============================================================================
+# L0: 底座层 (运行时 / Hex Casting 0.11.4 / 性能与 QoL / 轻量仓储)
+# ============================================================================
+
+[mods.fabric-api]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "P7dR8mSH"
+status = "active"
+note = "Fabric API"
+
+[mods.fabric-language-kotlin]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "Ha28R6CL"
+status = "active"
+note = "Fabric Language Kotlin"
+
+[mods.architectury]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "lhGA9TYQ"
+status = "active"
+note = "Architectury API"
+
+[mods.cloth-config]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "9s6osm5g"
+status = "active"
+note = "Cloth Config API"
+
+[mods.cardinal-components-api]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "K01OU20C"
+status = "active"
+note = "Hex Casting & 附属核心组件前置"
+
+[mods.paucal]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "TZo2wHFe"
+status = "active"
+note = "Hex Casting 前置"
+
+[mods.patchouli]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "nU0bVIaL"
+status = "active"
+note = "Hexxy 之书手册前置"
+
+[mods.inline]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "fin1PX4m"
+status = "active"
+note = "Hex Casting 行内图案渲染前置"
+
+[mods.forgeconfigapiport]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "ohNO6lps"
+status = "active"
+note = "部分多端/移植模组配置前置"
+
+[mods.trinkets]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "5aaWibi9"
+status = "active"
+note = "饰品栏支持"
+
+[mods.hexcasting]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "nTW3yKrm"
+status = "active"
+note = "咒法学本体 (0.11.4)"
+
+[mods.mielib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+first_party = true
+status = "pending-publish"
+note = "待上架 Modrinth (>=0.0.3)；四款已上架自研模组均硬依赖 mielib"
+
+[mods.ferritecore]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "uXXizFIs"
+status = "active"
+note = "内存占用优化"
+
+[mods.sodium]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "AANobbMI"
+status = "active"
+note = "客户端渲染优化"
+
+[mods.iris]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "YL57xq9U"
+status = "active"
+note = "光影支持"
+
+[mods.reeses-sodium-options]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "Bh37bMuy"
+status = "active"
+note = "Sodium 设置界面优化"
+
+[mods.sodium-extra]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "PtjYWJkn"
+status = "active"
+note = "Sodium 扩展选项"
+
+[mods.sodiumdynamiclights]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "PxQSWIcD"
+status = "active"
+note = "动态光源"
+
+[mods.sodiumoptionsapi]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "Es5v4eyq"
+status = "active"
+note = "SodiumOptionsAPI 前置"
+
+[mods.entityculling]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "NNAgCjsB"
+status = "active"
+note = "实体渲染剔除优化"
+
+[mods.jei]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "u6dRKJwZ"
+status = "active"
+requires = ["mezzconfig"]
+note = "配方查询"
+
+[mods.mezzconfig]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "7tEfOcA7"
+status = "active"
+note = "JEI 15.75+ 必需前置"
+
+[mods.jecharacters]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "I7k4B65h"
+status = "active"
+note = "JEI 拼音搜索"
+
+[mods.jade]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "nvQzSEkH"
+status = "active"
+note = "方块/实体信息显示"
+
+[mods.xaerominimap]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "1bokaNcj"
+status = "active"
+note = "小地图"
+
+[mods.xaeroworldmap]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "NcUtCpym"
+status = "active"
+note = "大地图"
+
+[mods.appleskin]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "EsAfCjCV"
+status = "active"
+note = "饱食度信息显示"
+
+[mods.modernkeybinding]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "rQszQPD2"
+status = "active"
+note = "按键冲突与组合键优化"
+
+[mods.modmenu]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "mOgUt4GM"
+status = "active"
+note = "模组配置菜单"
+
+[mods.customskinloader]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "idMHQ4n2"
+status = "active"
+note = "自定义皮肤加载"
+
+[mods.sophisticatedcore]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "9jxwkYQL"
+status = "active"
+note = "精妙核心前置"
+
+[mods.sophisticatedbackpacks]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "ouNrBQtq"
+status = "active"
+requires = ["sophisticatedcore"]
+note = "精妙背包（轻量便携仓储）"
+
+[mods.storagedrawers]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "guitPqEi"
+status = "active"
+note = "储物抽屉（轻量基础存储）"
+
+[mods.backpackdisplay]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "ElIX3DJO"
+status = "active"
+note = "背包物品悬浮预览"
+
+# ============================================================================
+# L1: 写咒工作流、引导与表现力层
+# ============================================================================
+
+[mods.abandoned-greatwork]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "MXVnzTVl"
+first_party = true
+status = "active"
+requires = ["mielib"]
+note = "Abandoned Greatwork：问天教程、真理水晶、玩家笔记与法阵工程核心"
+
+[mods.almightly-staff]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "cNfc18lF"
+first_party = true
+status = "active"
+requires = ["mielib"]
+note = "万法之杖：内置法术库 IDE 与 Parse 双向工作流"
+
+[mods.hexanime]
+layer = "L1"
+side = "client"
+source = "modrinth"
+first_party = true
+status = "pending-publish"
+requires = ["playeranimator"]
+note = "待上架 Modrinth；施法动画与状态反馈"
+
+[mods.playeranimator]
+layer = "L1"
+side = "client"
+source = "modrinth"
+modrinth_id = "gedNE4y2"
+status = "pending-publish"
+note = "HexAnime 前置，待 HexAnime 上架后一并改为 active"
+
+[mods.hexparse]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "WjFyIzFj"
+status = "active"
+note = "HexParse 文本写咒与剪贴板互转"
+
+[mods.hexdebug]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "A2pscGC5"
+status = "active"
+note = "HexDebug 咒法断点调试"
+
+[mods.hexcessible]
+layer = "L1"
+side = "client"
+source = "modrinth"
+modrinth_id = "CrGP9qh8"
+status = "active"
+note = "Hexcessible 施法交互与手册增强"
+
+# ============================================================================
+# L2: 正式内容与轻量便利/美观扩展层
+# ============================================================================
+
+[mods.miehex]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "pzEVNdoK"
+first_party = true
+status = "active"
+requires = ["mielib"]
+note = "MieHex 自研主力附属"
+
+[mods.miehexrevolution]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "vmlwjgbu"
+first_party = true
+status = "active"
+requires = ["mielib"]
+note = "MieHex:Revolution 自研主力附属"
+
+[mods.hexmob]
+layer = "L2"
+side = "both"
+source = "modrinth"
+first_party = true
+status = "pending-publish"
+requires = ["terrablender"]
+note = "待上架 Modrinth（同时更新 HexMob 依赖至 Hex Casting 0.11.4）"
+
+[mods.terrablender]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "kkmrDlKT"
+status = "pending-publish"
+note = "HexMob 群系生成前置，待 HexMob 上架后一并改为 active"
+
+[mods.moreiotas]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "Jmt7p37B"
+status = "active"
+note = "MoreIotas 核心 iota 类型扩展"
+
+[mods.ioticblocks]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "u3PPsXzt"
+status = "active"
+note = "IoticBlocks 方块 iota 交互扩展"
+
+[mods.hexflow]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "MRC1BQpK"
+status = "active"
+note = "HexFlow 控制流/施法流增强（指定常驻 L2）"
+
+[mods.hexpigmentplus]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "QzVOvj6k"
+status = "active"
+note = "HexPigmentPlus 颜料美化小附属（直接进 L2）"
+
+[mods.hex-spellwheel]
+layer = "L2"
+side = "client"
+source = "modrinth"
+modrinth_id = "wrrWnqYi"
+status = "active"
+note = "Hex Spellwheel 快捷法术轮盘小功能（直接进 L2，客户端环境）"
+
+[mods.hexpose]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "VWvaiZqR"
+status = "active"
+note = "轻量信息纯化扩展（待复核去留）"
+
+[mods.hexthings]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "uRBPvIjK"
+status = "active"
+note = "实用咒法小物件扩展（待复核去留）"
+
+[mods.hextended]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "mvESKiJR"
+status = "active"
+note = "拓展法杖造型与储魔道具（待复核去留）"
+
+[mods.hexal]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "hexal"
+status = "pending-author"
+note = "待与作者沟通确认 0.11.4 官方兼容版，不再保留旧私改 jar"
+
+[mods.hexical]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "hexical"
+status = "pending-author"
+note = "旧包为私发 2.0.0，待与作者沟通 0.11.4 官方发布源"
+
+[mods.hexcassettes]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "hexcassettes"
+status = "pending-author"
+note = "旧包为私发 2.0.0，待与作者沟通 0.11.4 官方发布源"
+
+[mods.oneironaut]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "oneironaut"
+status = "pending-author"
+note = "Modrinth 暂无 1.20.1 Fabric 版，待与作者沟通"
+
+# ============================================================================
+# L3: 高强度 / 超模平衡敏感层
+# ============================================================================
+
+[mods.hexoverpowered]
+layer = "L3"
+side = "both"
+source = "modrinth"
+modrinth_id = "PkhtCPsD"
+status = "active"
+note = "高强度/超模咒法扩展，隔离于 L3"
+
+[mods.lapisworks]
+layer = "L3"
+side = "both"
+source = "modrinth"
+modrinth_id = "YPwDELmO"
+status = "active"
+note = "高强度强化与仪式扩展，隔离于 L3"
+
+# ============================================================================
+# L4: 胶水与全局调优层
+# ============================================================================
+
+[mods.globalpacks]
+layer = "L4"
+side = "both"
+source = "modrinth"
+modrinth_id = "NRLPy2mk"
+status = "active"
+note = "自动注入 overrides/global_packs/required_data 与 required_resources"

@@ -1,3 +1,2 @@
-OVERRIDES.md
-REMOVED.md
-README.md
+# Keep packwiz export clean
+mods/*.local.jar
