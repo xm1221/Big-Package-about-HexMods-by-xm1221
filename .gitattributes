@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Enforce LF line endings so packwiz SHA-256 hashes match across Windows and Linux CI
+* text=auto eol=lf
+*.jar binary
+*.mrpack binary
+*.zip binary
+*.png binary
