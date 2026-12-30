@@ -1,21 +1,40 @@
 {
   "mods": {
-    "abandoned-greatwork": {
-      "layer": "L1",
+    "accessories": {
+      "layer": "L0",
       "side": "both",
-      "project_id": "MXVnzTVl",
-      "slug": "abandoned-greatwork",
-      "title": "Abandoned Greatwork",
-      "version_id": "pyi9XMu3",
-      "version_number": "0.0.1-SNAPSHOT",
-      "version_type": "alpha",
-      "filename": "abadoned_greatwork-fabric-0.0.1-SNAPSHOT.jar",
-      "url": "https://cdn.modrinth.com/data/MXVnzTVl/versions/pyi9XMu3/abadoned_greatwork-fabric-0.0.1-SNAPSHOT.jar",
-      "sha1": "974c86cb62b371489019e16a5bfbd135d5665abb",
-      "sha512": "772ed08af70c1d01dbd758e4e2125de29ba1d26fdf5e883f544fc2637f54c908703b468356084a91867caae1b8eb86b292a12044c7523639cd61ba3036b0fe0f",
-      "size": 973610,
+      "project_id": "jtmvUHXj",
+      "slug": "accessories",
+      "title": "Accessories",
+      "version_id": "mee7rWXz",
+      "version_number": "1.0.0-beta.49+1.20.1",
+      "version_type": "beta",
+      "filename": "accessories-fabric-1.0.0-beta.49+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/mee7rWXz/accessories-fabric-1.0.0-beta.49%2B1.20.1.jar",
+      "sha1": "d974b50d00ed0eabdce593edeb9e4cbbe7bb0e35",
+      "sha512": "0192a74390679bc294922281dd021fa0686303dbfda25c86b0d5f5771b392221854816927b8865fe7c29100110a16b460dba2d6218c3202b150ff75515425ce6",
+      "size": 769482,
       "required_deps": [
-        "nTW3yKrm"
+        "ccKDOlHs",
+        "P7dR8mSH"
+      ]
+    },
+    "accessories-tc-layer": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "TkWgV1AW",
+      "slug": "accessories-tc-layer",
+      "title": "[Deprecated] Trinkets Compat Layer for Accessories",
+      "version_id": "dfzKbUiE",
+      "version_number": "3.8.1+beta.14",
+      "version_type": "beta",
+      "filename": "accessories_tclayer-3.8.1-beta.14+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/TkWgV1AW/versions/dfzKbUiE/accessories_tclayer-3.8.1-beta.14%2B1.20.1.jar",
+      "sha1": "d64fa7d29699e5cb0849cede205a9a2841ffad9b",
+      "sha512": "caaeff26f344cf9503915844f598e25144a14dcca116d10f470fbffaa8681f6587ac109f47aed91d33c7d61214068062b96e56f3f15acf9c9801f09e654154b5",
+      "size": 203357,
+      "required_deps": [
+        "jtmvUHXj"
       ]
     },
     "almightly-staff": {
@@ -24,20 +43,39 @@
       "project_id": "cNfc18lF",
       "slug": "almightly-staff",
       "title": "Almightly Staff",
-      "version_id": "Nom30cyN",
-      "version_number": "0.0.6.1",
+      "version_id": "pY8Qt2so",
+      "version_number": "0.0.6.13",
       "version_type": "release",
-      "filename": "almightly_staff-fabric-0.0.6.1.jar",
-      "url": "https://cdn.modrinth.com/data/cNfc18lF/versions/Nom30cyN/almightly_staff-fabric-0.0.6.1.jar",
-      "sha1": "3ccb5b0eb6d6bfef0946da94e919259486719340",
-      "sha512": "63431195c6fabff99a37699fe5dca7475ce6ac9df3ecc2cab84aff7a3feddc5cad44f9199bf60038b498884a3a15f511873b95d4591f29e2db5079b7828a76a8",
-      "size": 1548969,
+      "filename": "almightly_staff-fabric-0.0.6.13.jar",
+      "url": "https://cdn.modrinth.com/data/cNfc18lF/versions/pY8Qt2so/almightly_staff-fabric-0.0.6.13.jar",
+      "sha1": "83aea905ec01c1d1edb6ba166be1845ee052cf7b",
+      "sha512": "8a25c5cb7c07817bc3cd569b1a440f65557c9b025baab56d94c0c6c76acddc2802abfb66e7c89313e8ca6af7651fef100fc75d458ab0bd53461f31eee5978661",
+      "size": 2450752,
       "required_deps": [
-        "9s6osm5g",
-        "lhGA9TYQ",
-        "Ha28R6CL",
         "nTW3yKrm",
+        "Ha28R6CL",
+        "lhGA9TYQ",
+        "9s6osm5g",
         "P7dR8mSH"
+      ]
+    },
+    "amendments": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "6iTJugQR",
+      "slug": "amendments",
+      "title": "Amendments",
+      "version_id": "Rk9Vg3PM",
+      "version_number": "1.20-2.2.6",
+      "version_type": "release",
+      "filename": "amendments-1.20-2.2.6-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/Rk9Vg3PM/amendments-1.20-2.2.6-fabric.jar",
+      "sha1": "b4a296ab4ac87b00b9dbb530b4514b642be22335",
+      "sha512": "36f70d5812d878c7857d648de404f09493f7596a1b2f532f3b04166f607aea01723ccb268729671411c6b02eb86773cb1400c603d67f1ae1cb02444b1e607041",
+      "size": 1281333,
+      "required_deps": [
+        "P7dR8mSH",
+        "twkfQtEc"
       ]
     },
     "appleskin": {
@@ -58,7 +96,7 @@
         "P7dR8mSH"
       ]
     },
-    "architectury": {
+    "architectury-api": {
       "layer": "L0",
       "side": "both",
       "project_id": "lhGA9TYQ",
@@ -76,21 +114,119 @@
         "P7dR8mSH"
       ]
     },
-    "backpackdisplay": {
+    "artifacts": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "P0Mu4wcQ",
+      "slug": "artifacts",
+      "title": "Artifacts",
+      "version_id": "txBP6ArM",
+      "version_number": "9.5.17",
+      "version_type": "release",
+      "filename": "artifacts-fabric-9.5.17.jar",
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/txBP6ArM/artifacts-fabric-9.5.17.jar",
+      "sha1": "c851630a411fa287ac64214ba73d1c978d805048",
+      "sha512": "061e4f7a8b4db566273e04029e679774abe257413eeebd6141ec6de024020bc0a6d48b5dbd0ed470430f9b52737892ee04bde8d559eb7aa68aba4d85dd318754",
+      "size": 960096,
+      "required_deps": [
+        "5aaWibi9",
+        "9s6osm5g",
+        "lhGA9TYQ"
+      ]
+    },
+    "auth-me": {
       "layer": "L0",
       "side": "client",
-      "project_id": "ElIX3DJO",
-      "slug": "backpack-display",
-      "title": "Backpack Display",
-      "version_id": "gJ3Lgon0",
-      "version_number": "2.0.1",
+      "project_id": "yjgIrBjZ",
+      "slug": "auth-me",
+      "title": "Auth Me",
+      "version_id": "RiTU8rGC",
+      "version_number": "7.0.2+1.20",
       "version_type": "release",
-      "filename": "backpackdisplay-2.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/ElIX3DJO/versions/gJ3Lgon0/backpackdisplay-2.0.1.jar",
-      "sha1": "4731012e209f8a5c739c124c5c3b03d2ac952b60",
-      "sha512": "e9286d9ae24142121fc414015d5a687b887cd55f25211e8a5f1e29caec7f1ef1f08879ba6e46d714fe662919260d2db97ea98630ea8d8fbd3d7e0a5ee82d4ec6",
-      "size": 333157,
-      "required_deps": []
+      "filename": "authme-7.0.2+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/yjgIrBjZ/versions/RiTU8rGC/authme-7.0.2%2B1.20.jar",
+      "sha1": "5e430805cf3dfd79fc5f0995f97604edac1491cd",
+      "sha512": "ddc38925b31596b6dc80acdfeb65a5d0353f2bc1bb5f5fbe368fd39a9d91b77ac3a85d7f16cb54692048160ff53fa64b9d6b47ee0e0bbca1a0789751f4838061",
+      "size": 1250699,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "better-combat": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "5sy6g3kz",
+      "slug": "better-combat",
+      "title": "Better Combat",
+      "version_id": "OtwNg4r4",
+      "version_number": "1.9.0+1.20.1-fabric",
+      "version_type": "release",
+      "filename": "bettercombat-fabric-1.9.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/OtwNg4r4/bettercombat-fabric-1.9.0%2B1.20.1.jar",
+      "sha1": "5a86bc3e543c764411bd20c56d1a33d7d73de26d",
+      "sha512": "477b53b13620c003dbf3da4c8facf9e5df81b101c72137aaee01a16e53b7be0bedc354d1d6e2039c40fe82a53cc92a324995d418cd6b8d6301ad02f6ad110717",
+      "size": 907055,
+      "required_deps": [
+        "P7dR8mSH",
+        "gedNE4y2",
+        "9s6osm5g"
+      ]
+    },
+    "blaha-replushed": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "5bb5rG4b",
+      "slug": "blaha-replushed",
+      "title": "Blahaj - Replushed",
+      "version_id": "ngQ9TZY1",
+      "version_number": "0.3.2",
+      "version_type": "release",
+      "filename": "blahaj-fabric-1.20.0-0.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/5bb5rG4b/versions/ngQ9TZY1/blahaj-fabric-1.20.0-0.3.2.jar",
+      "sha1": "205a69e9f7bfd7cdbad89466d0c7f0876125c0f0",
+      "sha512": "9f2dd2cea9d1c6064026eb84f128c66cbccc4f2071ad51b50f50a604c63f1b9a7123d226ed0e53e46374f7e7c48bedf00635482806c64a26216d9c2581733da2",
+      "size": 36285,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "bulletin-board": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "AiU6nVGw",
+      "slug": "bulletin-board",
+      "title": "Bulletin Board",
+      "version_id": "ItzoWI6f",
+      "version_number": "1.2.1",
+      "version_type": "release",
+      "filename": "bulletin-board-1.2.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/AiU6nVGw/versions/ItzoWI6f/bulletin-board-1.2.1-1.20.1.jar",
+      "sha1": "4c279f562f1f599c277494cc72de9436510881b3",
+      "sha512": "be16f782ae15f533e59dcd0715544514d20235a6c8af24672205e401a1ea6cf2f6546095c6c659e67d0642993a9c6aaa27217772912a727c196f17691049b134",
+      "size": 162477,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "caduceus": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "Q6Hj9z4p",
+      "slug": "caduceus",
+      "title": "Caduceus",
+      "version_id": "AuLxYA4q",
+      "version_number": "0.3.0+1.20.1",
+      "version_type": "release",
+      "filename": "caduceus-fabric-0.3.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Q6Hj9z4p/versions/AuLxYA4q/caduceus-fabric-0.3.0%2B1.20.1.jar",
+      "sha1": "f65e642f04f8e0c9c066c2ac6ca691caf98abdbf",
+      "sha512": "0f311e6e9e66578886d8fa11434cbfa05011764a23e4c42134723e1e8381808ff3ac64f2abc5e8cbb0490a74f7592982814faef867d0b19ba4caa76323328c6c",
+      "size": 5457417,
+      "required_deps": [
+        "lhGA9TYQ",
+        "P7dR8mSH",
+        "nTW3yKrm"
+      ]
     },
     "cardinal-components-api": {
       "layer": "L0",
@@ -108,54 +244,359 @@
       "size": 228709,
       "required_deps": []
     },
+    "carpet": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "TQTTVgYE",
+      "slug": "carpet",
+      "title": "Carpet",
+      "version_id": "K0Wj117C",
+      "version_number": "1.4.112",
+      "version_type": "release",
+      "filename": "fabric-carpet-1.20-1.4.112+v230608.jar",
+      "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/K0Wj117C/fabric-carpet-1.20-1.4.112%2Bv230608.jar",
+      "sha1": "29faa4d1c22509b67a6d66b2a8c9d3b5aa483b65",
+      "sha512": "bf9060e6b1d30d676d9efd30369ccb5baef164fc2d87aad7c7a19d2d9265b5d1d328428a308bdd15960a26bfe46dcd823a236c39f4e26474847354337b043c51",
+      "size": 1577482,
+      "required_deps": []
+    },
+    "cc-tweaked": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "gu7yAYhd",
+      "slug": "cc-tweaked",
+      "title": "CC: Tweaked",
+      "version_id": "DCpeBuaj",
+      "version_number": "1.123.0",
+      "version_type": "release",
+      "filename": "cc-tweaked-1.20.1-fabric-1.123.0.jar",
+      "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/DCpeBuaj/cc-tweaked-1.20.1-fabric-1.123.0.jar",
+      "sha1": "9a0c6dce40bcf031f42a092e30fef015181d6ed4",
+      "sha512": "809d452be9a5591c2a866afb03cefc96f48f4b9aef93795dea93188ab3769500aa80126c388ca1899c8eeb6e12a445b80ce8ca325229579283387b36fcfb3d08",
+      "size": 3712498,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "chat-heads": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "Wb5oqrBJ",
+      "slug": "chat-heads",
+      "title": "Chat Heads",
+      "version_id": "nZ2Esof8",
+      "version_number": "0.15.7",
+      "version_type": "release",
+      "filename": "chat_heads-0.15.7-fabric-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar",
+      "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce",
+      "sha512": "adf4ac2dcfbfdda797ed04bef403587c13f7633919669bfa22adad6f3b2524f23000e09dc1cdf98bbd2066e1a795f20e14641ee35483632aa4c8896d988cac15",
+      "size": 86846,
+      "required_deps": []
+    },
+    "chunky": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "fALzjamp",
+      "slug": "chunky",
+      "title": "Chunky",
+      "version_id": "NHWYq9at",
+      "version_number": "1.3.146",
+      "version_type": "release",
+      "filename": "Chunky-1.3.146.jar",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/NHWYq9at/Chunky-1.3.146.jar",
+      "sha1": "b5672d69dc2b210ab2165a27afc03a424fa2b46a",
+      "sha512": "9dbb82993302a8dfbe6ce1f46a051d72b5ada924424f4e23674ce660d209257584159a33248fa9247793e9ba03d3a117299ce1ff6685f06a7fb87c96504459aa",
+      "size": 344004,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "chunkyborder": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "s86X568j",
+      "slug": "chunkyborder",
+      "title": "Chunky Border",
+      "version_id": "74w5ono0",
+      "version_number": "1.1.53",
+      "version_type": "release",
+      "filename": "ChunkyBorder-1.1.53.jar",
+      "url": "https://cdn.modrinth.com/data/s86X568j/versions/74w5ono0/ChunkyBorder-1.1.53.jar",
+      "sha1": "ecccbc9a971d261405a150e325c09fd22d24f465",
+      "sha512": "b8d0b37cc4dd9dc7e53338cab075cd7ca74a50b571b793421f13b13f9d5229c7cf9c5f471581cdce8b0d1520b373c55015c4ee821d2456d8ba1502c4a4996034",
+      "size": 157179,
+      "required_deps": [
+        "fALzjamp",
+        "P7dR8mSH"
+      ]
+    },
+    "cicada": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "IwCkru1D",
+      "slug": "cicada",
+      "title": "CICADA",
+      "version_id": "BWXjXtWI",
+      "version_number": "0.14.3+1.20.1",
+      "version_type": "release",
+      "filename": "cicada-lib-0.14.3+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/IwCkru1D/versions/BWXjXtWI/cicada-lib-0.14.3%2B1.20.1.jar",
+      "sha1": "7020750b6da78cc12de1607c79b099714c178b35",
+      "sha512": "56a3d616b4a79c0d8d54487e994dcd5a48ac6becd02829eeb0c3cf6d150d392e0162510f45c23df2106df65ee1e90594b62b751ae7c16bfca385be8edfe418cc",
+      "size": 381708,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
     "cloth-config": {
       "layer": "L0",
       "side": "both",
       "project_id": "9s6osm5g",
       "slug": "cloth-config",
       "title": "Cloth Config API",
-      "version_id": "2xQdCMyG",
-      "version_number": "11.1.136+fabric",
+      "version_id": "skiAGc3N",
+      "version_number": "11.1.165+fabric",
       "version_type": "release",
-      "filename": "cloth-config-11.1.136-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/2xQdCMyG/cloth-config-11.1.136-fabric.jar",
-      "sha1": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab",
-      "sha512": "2da85c071c854223cc30c8e46794391b77e53f28ecdbbde59dc83b3dbbdfc74be9e68da9ed464e7f98b4361033899ba4f681ebff1f35edc2c60e599a59796f1c",
-      "size": 1172214,
+      "filename": "cloth-config-11.1.165-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/skiAGc3N/cloth-config-11.1.165-fabric.jar",
+      "sha1": "3ec7e3df1e2c60891b9a247f673c5e0ba772af9e",
+      "sha512": "b4bd3750e2e677041a7a6578a99439709aaa8a30e9ca722f950bacdb16784b0851372bd8a3979e1ad19d1dfbfa64d5fa8b32bb612a0f4d8a9b9193e966252a9c",
+      "size": 1173023,
       "required_deps": []
     },
-    "customskinloader": {
+    "configurable": {
       "layer": "L0",
-      "side": "client",
-      "project_id": "idMHQ4n2",
-      "slug": "customskinloader",
-      "title": "CustomSkinLoader",
-      "version_id": "yyYvYfZI",
-      "version_number": "15.1-Universal",
+      "side": "both",
+      "project_id": "lGffrQ3O",
+      "slug": "configurable",
+      "title": "Configurable",
+      "version_id": "Hqxe5vgj",
+      "version_number": "2.2.3-fabric-yarn+1.20.1",
       "version_type": "release",
-      "filename": "CustomSkinLoader_Universal-15.1.jar",
-      "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
-      "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
-      "sha512": "1c3ee525200d3dff69b19d4667f0c40155d0a8eedcfed4749ec8883fcf169bcf1123942a87ca73ecf46002fded35ec653bb902b0d3900c42f4eab0323793daf2",
-      "size": 222917,
+      "filename": "Configurable-2.2.3-fabric-yarn+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/lGffrQ3O/versions/Hqxe5vgj/Configurable-2.2.3-fabric-yarn%2B1.20.1.jar",
+      "sha1": "f5047294f0a407807ac59d71f3e615718a39e37c",
+      "sha512": "72f07d4f040eb350e3c4dedfb83ab98709c559d7e3d75ab8716e04c61de6e657ff013a66a3cf58da710994bd792af220d45b1fdc5ada2139b4d6ae4a85fca7d8",
+      "size": 643570,
       "required_deps": []
     },
-    "entityculling": {
+    "controlling": {
       "layer": "L0",
       "side": "client",
-      "project_id": "NNAgCjsB",
-      "slug": "entityculling",
-      "title": "Entity Culling",
-      "version_id": "rYDYcz8z",
-      "version_number": "1.12.2",
+      "project_id": "xv94TkTM",
+      "slug": "controlling",
+      "title": "Controlling",
+      "version_id": "6ipZLQSK",
+      "version_number": "12.0.2",
       "version_type": "release",
-      "filename": "entityculling-fabric-1.12.2-mc1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/rYDYcz8z/entityculling-fabric-1.12.2-mc1.20.1.jar",
-      "sha1": "6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0",
-      "sha512": "dcf44e1df366530b65a3b5a3f5bb2a2355ccf45e8e57675ce55d06cf805d5c69a96a16e691e57752a488a65a6c4f1b7c27e191da9feed6734730ffd3ed8ed812",
-      "size": 1531140,
+      "filename": "Controlling-fabric-1.20.1-12.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/6ipZLQSK/Controlling-fabric-1.20.1-12.0.2.jar",
+      "sha1": "8d6badebb7f2aea04793c92174dafa946b13f1e9",
+      "sha512": "1e3da9b2b50488daa7b9165930a48158330404110912037cf42543c6acf649ad79019a324ee42e5ef88ad51bb64ee40684a147bfb7847412259b7cebff0134ee",
+      "size": 122778,
+      "required_deps": [
+        "fuuu3xnx",
+        "P7dR8mSH"
+      ]
+    },
+    "craterlib": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "Nn8Wasaq",
+      "slug": "craterlib",
+      "title": "CraterLib",
+      "version_id": "hNb7qBWi",
+      "version_number": "1.20-3.1.3",
+      "version_type": "release",
+      "filename": "CraterLib-Fabric-1.20-3.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/hNb7qBWi/CraterLib-Fabric-1.20-3.1.3.jar",
+      "sha1": "7bbd8e90453ea130dc2819a20e86cba9637024fc",
+      "sha512": "714c8c37bd3617a98d99b76fcc03fe4f073da2e2d20c73063072be2ccd2848fb829c1ff6be39d4a2288c5da79a30b877fb2b5cc99ed7e00dc937bc11bf27bbff",
+      "size": 1487985,
       "required_deps": [
         "P7dR8mSH"
+      ]
+    },
+    "curios-media-holder": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "A7vBsE7N",
+      "slug": "curios-media-holder",
+      "title": "Curios/Trinkets Media Holder",
+      "version_id": "hlBqQv5K",
+      "version_number": "1.20.1-1.0",
+      "version_type": "release",
+      "filename": "TrinketMediaHolder-fabric-1.20.1-1.0.jar",
+      "url": "https://cdn.modrinth.com/data/A7vBsE7N/versions/hlBqQv5K/TrinketMediaHolder-fabric-1.20.1-1.0.jar",
+      "sha1": "b2b6916cb5ad615de78f49e58e54a29064d1fcb1",
+      "sha512": "b1eeb94f7f44a241038c8dac1f02d950a4eb9d1348da4cdbb75ecf87db5b16105bef08294722ac24172d55ca63329d1ac09f826777d7499392b481a55c8f988d",
+      "size": 15815,
+      "required_deps": [
+        "nTW3yKrm"
+      ]
+    },
+    "dimension-leak-fix": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "nT8BgIrU",
+      "slug": "dimension-leak-fix",
+      "title": "Dimension Leak Fix",
+      "version_id": "zwGmHmyC",
+      "version_number": "1.0.4+1.20.1",
+      "version_type": "release",
+      "filename": "dimension-leak-fix-mc1.20.1-fabric-1.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/nT8BgIrU/versions/zwGmHmyC/dimension-leak-fix-mc1.20.1-fabric-1.0.4.jar",
+      "sha1": "d8fa79c888028bdfd1e53f9235078d476d610948",
+      "sha512": "165d91718ed260b52f6c2697efdfd81fd1117a900acb815e673095210417696a6c8a99f76fe9d3a762fc0022fd987cd39a16561d6ccf597eecfc27aae1a2375b",
+      "size": 122885,
+      "required_deps": []
+    },
+    "ducky-periphs": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "l2IpK3Ji",
+      "slug": "ducky-periphs",
+      "title": "Ducky Peripherals",
+      "version_id": "FYDI2Gut",
+      "version_number": "1.20.1-1.3.1-fabric",
+      "version_type": "release",
+      "filename": "duckyperiphs-1.20.1-1.3.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/l2IpK3Ji/versions/FYDI2Gut/duckyperiphs-1.20.1-1.3.1-fabric.jar",
+      "sha1": "a58286a38e0d4dab0dc378aef916bba985cc4ae7",
+      "sha512": "dbefdf44def2db076c1f5394ad62427e511d926ed12e4adf57b683d2ff1a1e5d0a95a4a94272f4bbafdb24c373eb1c7dba364937993f323d3996629da0bb0acd",
+      "size": 20139705,
+      "required_deps": [
+        "lhGA9TYQ",
+        "P7dR8mSH",
+        "gu7yAYhd"
+      ]
+    },
+    "easy-shulker-boxes": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "gA5euN8S",
+      "slug": "easy-shulker-boxes",
+      "title": "Easy Shulker Boxes",
+      "version_id": "4lqXxnhw",
+      "version_number": "v8.0.2-1.20.1-Fabric",
+      "version_type": "release",
+      "filename": "EasyShulkerBoxes-v8.0.2-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/gA5euN8S/versions/4lqXxnhw/EasyShulkerBoxes-v8.0.2-1.20.1-Fabric.jar",
+      "sha1": "2cdab4e9cddbe73387bce5e7effd29544e0cb0f0",
+      "sha512": "24c6c9f6ffc7ac456f9056ff0bd2c23e47d40aa4951b297ea711ec7fe062afce0837a4464addf2577be7222e8857443decac1fd63f23246a0c85bd526231e581",
+      "size": 616123,
+      "required_deps": [
+        "ohNO6lps",
+        "QAGBst4M",
+        "P7dR8mSH"
+      ]
+    },
+    "eating-animation": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "rUgZvGzi",
+      "slug": "eating-animation",
+      "title": "Eating Animation",
+      "version_id": "AqXSvu6M",
+      "version_number": "1.9.61",
+      "version_type": "release",
+      "filename": "eating-animation-1.20+1.9.61.jar",
+      "url": "https://cdn.modrinth.com/data/rUgZvGzi/versions/AqXSvu6M/eating-animation-1.20%2B1.9.61.jar",
+      "sha1": "d5a8909b0b864eb1a7a2d62368932d264eb60317",
+      "sha512": "7470cd63b49cd797a21b30fefe11bd53e419ca8ed0eb01f498b801e83222685bbe853e7323f2e310874a3619628fece48ec69ea53cd391dd97a139c64225d077",
+      "size": 1218710,
+      "required_deps": []
+    },
+    "emi": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "fRiHVvU7",
+      "slug": "emi",
+      "title": "EMI",
+      "version_id": "YbXDHf8W",
+      "version_number": "1.1.24+1.20.1+fabric",
+      "version_type": "release",
+      "filename": "emi-1.1.24+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/YbXDHf8W/emi-1.1.24%2B1.20.1%2Bfabric.jar",
+      "sha1": "fe02a2fa876cf7a651db39af12d3d2c02d0ae397",
+      "sha512": "2e1fbbbb961a90f525f6938361288505d5928b9a54e7e932afa7de63aeb1962f6a04b77540729922ee48a425d01bbe8c00d1a18ce6cd766dfa513b6ed0cf1f1b",
+      "size": 1124008,
+      "required_deps": []
+    },
+    "emi-loot": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "qbbO7Jns",
+      "slug": "emi-loot",
+      "title": "EMI Loot",
+      "version_id": "ReMcDZZO",
+      "version_number": "0.7.10+1.20.1+fabric",
+      "version_type": "release",
+      "filename": "emi_loot-0.7.10+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/qbbO7Jns/versions/ReMcDZZO/emi_loot-0.7.10%2B1.20.1%2Bfabric.jar",
+      "sha1": "0596955885c6f9630bbc9d6ce4df139b81c1cfa3",
+      "sha512": "0364485a98bd4999a33147026485ed7295726add69fd3c7fdc1d9eabb6c64dec4391846cf65abb3ec045c6048cf3992c3c1378b6851e21627b67a3417644b3f2",
+      "size": 432992,
+      "required_deps": [
+        "fRiHVvU7",
+        "hYykXjDp"
+      ]
+    },
+    "emi-ores": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "sG4TqDb8",
+      "slug": "emi-ores",
+      "title": "EMI Ores",
+      "version_id": "MFaIVu0T",
+      "version_number": "1.3+1.20.1+fabric",
+      "version_type": "release",
+      "filename": "emi_ores-1.3+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/sG4TqDb8/versions/MFaIVu0T/emi_ores-1.3%2B1.20.1%2Bfabric.jar",
+      "sha1": "fee01878b2a254d4d89fae830c6bcf50727d0f3d",
+      "sha512": "721a36ecb7efac3cdef4f13ed46a43b1589f0261378178b2a0bd8f55124c59ad547154ca8f9a1de9485c890ece1933e0795b263f56994ade0f726d11e652d71e",
+      "size": 115589,
+      "required_deps": [
+        "P7dR8mSH",
+        "fRiHVvU7"
+      ]
+    },
+    "emitrades": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "j2HhbEE7",
+      "slug": "emitrades",
+      "title": "EMI Trades",
+      "version_id": "kWMqVWTm",
+      "version_number": "fabric-1.2.1+mc1.20.1",
+      "version_type": "release",
+      "filename": "emitrades-fabric-1.2.1+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/j2HhbEE7/versions/kWMqVWTm/emitrades-fabric-1.2.1%2Bmc1.20.1.jar",
+      "sha1": "72b51627c09e539e9f6194fc5aad862ff5f09461",
+      "sha512": "ab4a29bec2b4b093dcfa4fb6deba5929f4e50f012a9ea1000665a70271de634ee9c0cf8f502855eb1fd6162d4a3d595b17f387804dcf8a9e8afad8b041279aee",
+      "size": 51479,
+      "required_deps": []
+    },
+    "ephemera": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "yMW33ga1",
+      "slug": "ephemera",
+      "title": "Ephemera",
+      "version_id": "d4xVSBKN",
+      "version_number": "0.3.1",
+      "version_type": "beta",
+      "filename": "ephemera-fabric-1.20.1-0.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/yMW33ga1/versions/d4xVSBKN/ephemera-fabric-1.20.1-0.3.1.jar",
+      "sha1": "8683f030573a7ddf4d9ddd18a846adddb8e38f1d",
+      "sha512": "bfee42148cc23505db656776c18f1df4f500cfd86fdefbca405bec9ffb0b5893f2735571e087bf05809f1aec11e7f597f9f94e6f6ed67025ebeccf0e31e79fab",
+      "size": 567554,
+      "required_deps": [
+        "P7dR8mSH",
+        "lhGA9TYQ",
+        "aBVJ6Q36",
+        "nTW3yKrm"
       ]
     },
     "fabric-api": {
@@ -164,14 +605,14 @@
       "project_id": "P7dR8mSH",
       "slug": "fabric-api",
       "title": "Fabric API",
-      "version_id": "rvI2dfzR",
-      "version_number": "0.92.12+1.20.1",
+      "version_id": "yrEIcolH",
+      "version_number": "0.92.13+1.20.1",
       "version_type": "release",
-      "filename": "fabric-api-0.92.12+1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvI2dfzR/fabric-api-0.92.12%2B1.20.1.jar",
-      "sha1": "3e9cdd3e2f827ca9a259df9eb8e31949437b6bd4",
-      "sha512": "de9da2344043b3e9ef9fb7dbfff5f2577b06000c4f73f2a37959a80123141169084cece19133bd299b45feaaa4648bdaca2ea085684888cc8c55cc9134a477ca",
-      "size": 2137232,
+      "filename": "fabric-api-0.92.13+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+      "sha1": "075a98bb7ad393f2965f10a129302074e1d61074",
+      "sha512": "fbb0b2f252a5495a65a14f0a12ae850584b0504b0690aaf10442a22c518e1563456605b892889f334ac3b5c78d215c70ddb50483a463f59682689ad8997bf3ff",
+      "size": 2137259,
       "required_deps": []
     },
     "fabric-language-kotlin": {
@@ -180,33 +621,69 @@
       "project_id": "Ha28R6CL",
       "slug": "fabric-language-kotlin",
       "title": "Fabric Language Kotlin",
-      "version_id": "SKW1BTL3",
-      "version_number": "1.14.2+kotlin.2.4.21",
+      "version_id": "5gm6MHc3",
+      "version_number": "1.14.4+kotlin.2.5.0",
       "version_type": "release",
-      "filename": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
-      "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
-      "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d",
-      "size": 8142878,
+      "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+      "size": 8344584,
       "required_deps": []
     },
-    "ferritecore": {
+    "fabrictailor": {
       "layer": "L0",
       "side": "both",
-      "project_id": "uXXizFIs",
-      "slug": "ferrite-core",
-      "title": "FerriteCore",
-      "version_id": "unerR5MN",
-      "version_number": "6.0.1",
+      "project_id": "g8w1NapE",
+      "slug": "fabrictailor",
+      "title": "Fabric Tailor",
+      "version_id": "MNgY2xFj",
+      "version_number": "2.1.2",
       "version_type": "release",
-      "filename": "ferritecore-6.0.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
-      "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa",
-      "sha512": "9b7dc686bfa7937815d88c7bbc6908857cd6646b05e7a96ddbdcada328a385bd4ba056532cd1d7df9d2d7f4265fd48bd49ff683f217f6d4e817177b87f6bc457",
-      "size": 125197,
+      "filename": "fabrictailor-2.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/g8w1NapE/versions/MNgY2xFj/fabrictailor-2.1.2.jar",
+      "sha1": "b7500e7538a9f73a7b988fb33ca3f071f7175816",
+      "sha512": "aa46a2f3ad6933344300dce80622a4161897c116539943e1df3882b4fdc6c9336f8fc3489cc3d1a89dc51c1e33537467cab95edad5e82070d59537bf4b7c914f",
+      "size": 112497,
       "required_deps": []
     },
-    "forgeconfigapiport": {
+    "farmers-delight-refabricated": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "7vxePowz",
+      "slug": "farmers-delight-refabricated",
+      "title": "Farmer's Delight Refabricated",
+      "version_id": "wz7CT6s9",
+      "version_number": "1.20.1-2.5.8",
+      "version_type": "release",
+      "filename": "FarmersDelight-1.20.1-2.5.8+refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/wz7CT6s9/FarmersDelight-1.20.1-2.5.8%2Brefabricated.jar",
+      "sha1": "8538876a5a7628579e350dc06a371bcbf1f2b3fd",
+      "sha512": "671f2d625869e88ad3ff1ae53ad1368b3fc819d61dd06cb790a712bb6a148af9d67a2eddfad8eaf5a8bba7b39dbc0522bb638afcc4ef6c1640fea5bf0fda567c",
+      "size": 6087360,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "female-gender": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "bcOsQHnC",
+      "slug": "female-gender",
+      "title": "Female Gender Mod",
+      "version_id": "nYZ0oktX",
+      "version_number": "1.20-3.0.1",
+      "version_type": "release",
+      "filename": "Female-Gender-Mod-fabric-1.20-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/bcOsQHnC/versions/nYZ0oktX/Female-Gender-Mod-fabric-1.20-3.0.1.jar",
+      "sha1": "0dcb15cc3a05f6c2f006ec33420d6f4df17643b2",
+      "sha512": "0093c742f57ad4afc9aae48e3af92a32f14d94745e5573c935d923ddd34de607e9e98ca0a4084ac30c24942514909c595f43e7aee0def6aba286446e36dbd2c8",
+      "size": 241964,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "forge-config-api-port": {
       "layer": "L0",
       "side": "both",
       "project_id": "ohNO6lps",
@@ -224,42 +701,100 @@
         "P7dR8mSH"
       ]
     },
-    "globalpacks": {
-      "layer": "L4",
-      "side": "both",
-      "project_id": "NRLPy2mk",
-      "slug": "globalpacks",
-      "title": "Global Packs",
-      "version_id": "FvJKocea",
-      "version_number": "19.3.7",
-      "version_type": "release",
-      "filename": "globalpacks-fabric-1.20.1-19.3.7.jar",
-      "url": "https://cdn.modrinth.com/data/NRLPy2mk/versions/FvJKocea/globalpacks-fabric-1.20.1-19.3.7.jar",
-      "sha1": "03f80a57550271938bc4e8af98faae35a4412d1d",
-      "sha512": "3066105d09b4cd760b1e98395ec97bfe1ac70266e9bb2581d3f471e473830532076b39cb8906036a03e77e418ab9d8e9313f5f078d034defaa242c5f1d1b8450",
-      "size": 391021,
-      "required_deps": []
-    },
-    "hex-spellwheel": {
-      "layer": "L2",
+    "fps-reducer": {
+      "layer": "L0",
       "side": "client",
-      "project_id": "wrrWnqYi",
-      "slug": "hex-spell-wheel",
-      "title": "Hex Spell Wheel",
-      "version_id": "AefE7HaD",
-      "version_number": "1.2.3+1.20.1-fabric",
+      "project_id": "iZ10HXDj",
+      "slug": "fps-reducer",
+      "title": "FPS Reducer",
+      "version_id": "i4klNdvx",
+      "version_number": "1.20-2.5",
       "version_type": "release",
-      "filename": "spellwheel-fabric-1.2.3+1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/wrrWnqYi/versions/AefE7HaD/spellwheel-fabric-1.2.3%2B1.20.1.jar",
-      "sha1": "5215638e79ed27f23eebca28e37dfbda3221f08a",
-      "sha512": "bcb14264a481bd5a6f7175b4bac249ee13f0acab64474a594869782338d011a003022c6aae8eadb297c79618a5eb4b7be67ff319df2a3181882fadefdfcf0b34",
-      "size": 98962,
+      "filename": "FpsReducer2-fabric-1.20-2.5.jar",
+      "url": "https://cdn.modrinth.com/data/iZ10HXDj/versions/i4klNdvx/FpsReducer2-fabric-1.20-2.5.jar",
+      "sha1": "4ab443f92814c5e75bbb775ad7f784ff16c8feee",
+      "sha512": "5dbfa71c13ff0c00acce4f256fb5360de4dc9b4d2b72e7f6c66b2beb7fa550a10735bc6cda458d7ff006578936f2e6d5d9c7742ff28567e0f434652074598fb7",
+      "size": 111668,
       "required_deps": [
-        "nTW3yKrm",
-        "lhGA9TYQ"
+        "P7dR8mSH"
       ]
     },
-    "hexcasting": {
+    "fzzy-config": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "hYykXjDp",
+      "slug": "fzzy-config",
+      "title": "Fzzy Config",
+      "version_id": "JHYH0fYB",
+      "version_number": "0.7.7+1.20.1",
+      "version_type": "release",
+      "filename": "fzzy_config-0.7.7+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/JHYH0fYB/fzzy_config-0.7.7%2B1.20.1.jar",
+      "sha1": "1e2aa73a64385b5696b177f846ba26abb5b1f2e7",
+      "sha512": "3bea9ff4ea20f696780f7ee77b3faffb4f1a3d3a81199f2c987a0bbd4f16b02e09dde1d7c2f92a3fa4661c085c89f51650c8b219b58463d4b4f7ae17614ed161",
+      "size": 2395040,
+      "required_deps": [
+        "P7dR8mSH",
+        "Ha28R6CL"
+      ]
+    },
+    "geckolib": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "8BmcQJ2H",
+      "slug": "geckolib",
+      "title": "Geckolib",
+      "version_id": "rt5We1KU",
+      "version_number": "4.8.6",
+      "version_type": "release",
+      "filename": "geckolib-fabric-1.20.1-4.8.6.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rt5We1KU/geckolib-fabric-1.20.1-4.8.6.jar",
+      "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b",
+      "sha512": "23991ccc3de9ef75ed167a50f1bb92f22cad678652ea0483955fb0a0a1a94259b8d91111f3d3e21942f81b9dded1cc6fed5c0350380a02e2612f6f69d6744b02",
+      "size": 976843,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "glowcase": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "HPdKhYvx",
+      "slug": "glowcase",
+      "title": "Glowcase",
+      "version_id": "SDmym7mA",
+      "version_number": "1.3.0+1.20.1",
+      "version_type": "release",
+      "filename": "glowcase-1.3.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/HPdKhYvx/versions/SDmym7mA/glowcase-1.3.0%2B1.20.1.jar",
+      "sha1": "fa63e61ff978bf2d169a1f624b0c5ee92102e0f8",
+      "sha512": "76dcf35155a1301f6982f03c494f07b83ae63787b6cb2b4efaf158f70e323bc4cecf9c2fb9769e1d94f39e82db5c5859062b997bdcdfddde92f3f2299b15a89c",
+      "size": 252991,
+      "required_deps": []
+    },
+    "heartxxy": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "lVNwdGbL",
+      "slug": "heartxxy",
+      "title": "Heartxxy",
+      "version_id": "iBcjaQ2F",
+      "version_number": "0.5.0",
+      "version_type": "release",
+      "filename": "pregxxy-fabric-0.5.0+1.20.1-SNAPSHOT.jar",
+      "url": "https://cdn.modrinth.com/data/lVNwdGbL/versions/iBcjaQ2F/pregxxy-fabric-0.5.0%2B1.20.1-SNAPSHOT.jar",
+      "sha1": "ca822af677f01efc2e49938e72357b4f9f1d2eb4",
+      "sha512": "e43600801755b583f01958fc58837bd877e6f34d660a4d8ec77527b5de5fa7f80dd60fdfcad69f4200b861623621a513638a3b8449049de8fda49adb2e476dfb",
+      "size": 464102,
+      "required_deps": [
+        "lhGA9TYQ",
+        "nTW3yKrm",
+        "9s6osm5g",
+        "Ha28R6CL",
+        "P7dR8mSH"
+      ]
+    },
+    "hex-casting": {
       "layer": "L0",
       "side": "both",
       "project_id": "nTW3yKrm",
@@ -274,13 +809,113 @@
       "sha512": "5cdc241966cdd17f5ffc16b8dc1903f5cbe9676d5132989da7f9a391b0f1a98d087b81fe66bc2066efea5feb2ef195b12519ae99e08c70b05f96ef5a53ec0907",
       "size": 4176814,
       "required_deps": [
-        "P7dR8mSH",
+        "Ha28R6CL",
+        "fin1PX4m",
         "9s6osm5g",
+        "K01OU20C",
         "nU0bVIaL",
         "TZo2wHFe",
+        "P7dR8mSH"
+      ]
+    },
+    "hexal": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "aBVJ6Q36",
+      "slug": "hexal",
+      "title": "Hexal",
+      "version_id": "VfuFYJJp",
+      "version_number": "0.3.1",
+      "version_type": "release",
+      "filename": "hexal-fabric-1.20.1-0.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/aBVJ6Q36/versions/VfuFYJJp/hexal-fabric-1.20.1-0.3.1.jar",
+      "sha1": "ededaa711121a7c66b45905133b351b443df5d41",
+      "sha512": "59803aeaf7af966bc46ec7a199cf07a522a821e14cd7b3c696c081ef9da884cb0e6098c4b995df0c067bbaba2f2aad9ab0d057351484c33de7a92e835a9465cd",
+      "size": 1933204,
+      "required_deps": [
+        "Jmt7p37B",
+        "nU0bVIaL",
         "K01OU20C",
-        "fin1PX4m",
-        "Ha28R6CL"
+        "8BmcQJ2H",
+        "TZo2wHFe",
+        "Ha28R6CL",
+        "nTW3yKrm",
+        "P7dR8mSH",
+        "9s6osm5g"
+      ]
+    },
+    "hexautomata": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "7IlfT3Vo",
+      "slug": "hexautomata",
+      "title": "HexAutomata",
+      "version_id": "9pdYkfb5",
+      "version_number": "1.20.1-0.3.5.3",
+      "version_type": "release",
+      "filename": "HexAutomata-fabric-1.20.1-0.3.5.3.jar",
+      "url": "https://cdn.modrinth.com/data/7IlfT3Vo/versions/9pdYkfb5/HexAutomata-fabric-1.20.1-0.3.5.3.jar",
+      "sha1": "5049f5f6ef41e8911226da99e50c674f69311a66",
+      "sha512": "90efe54e4045fb15ec6c36d7881b5e68154e1f5d1b48dfbb406a1d7309d71209d80743f62428590b9a32ce9c656dda22a89149909aba436e05debf56b255a75c",
+      "size": 537527,
+      "required_deps": [
+        "nTW3yKrm"
+      ]
+    },
+    "hexbackport": {
+      "layer": "L1",
+      "side": "both",
+      "project_id": "WUgj5ND7",
+      "slug": "hexbackport",
+      "title": "HexBackport",
+      "version_id": "yXS6GulT",
+      "version_number": "1.0.0",
+      "version_type": "release",
+      "filename": "hexbackport-1.0.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/WUgj5ND7/versions/yXS6GulT/hexbackport-1.0.0%2B1.20.1.jar",
+      "sha1": "a42b416b8e4169eac7ac0147487e79b93837ceb3",
+      "sha512": "f25f228463976f675adf4298aa7aee3430a75a0604e2b6bbf0881d744f986d58a121a64f1d38fe935a9625510f2fbfda92d31414f94edb70bc1d016c8bf6020f",
+      "size": 34115,
+      "required_deps": [
+        "Ha28R6CL",
+        "nTW3yKrm"
+      ]
+    },
+    "hexboard": {
+      "layer": "L1",
+      "side": "both",
+      "project_id": "gcEUAPye",
+      "slug": "hexboard",
+      "title": "HexBoard",
+      "version_id": "l0o2W0dn",
+      "version_number": "0.1.1-fabric",
+      "version_type": "beta",
+      "filename": "hexboard-fabric-0.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/gcEUAPye/versions/l0o2W0dn/hexboard-fabric-0.1.1.jar",
+      "sha1": "f9a4e0bd4bdc7fcfbfd9bc63a8d60a96ebcdcc40",
+      "sha512": "e1941429241b759339e78719f39e838b7cbf6030d9ea4c41b26a3902ed6616ae555a6acc9860a3c7f80ea29fc3163aca4e8baac17a372ca2dd39ea04ec51ffbd",
+      "size": 181285,
+      "required_deps": [
+        "nTW3yKrm",
+        "lhGA9TYQ"
+      ]
+    },
+    "hexcellular": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "mN6t9Bt4",
+      "slug": "hexcellular",
+      "title": "Hexcellular",
+      "version_id": "W2wVSuD5",
+      "version_number": "1.1.1",
+      "version_type": "release",
+      "filename": "hexcellular-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/mN6t9Bt4/versions/W2wVSuD5/hexcellular-1.1.1.jar",
+      "sha1": "50d36db038fa2d885f79831ba5fa1437151dd5cb",
+      "sha512": "ca0166cdabc95c0c08d9434efbda639c424eb5f82a82868b38fa239a980e28ff0e9d814d61712e71184c7d27b2a83d92ee8b4f4a38220560a751056818f444ba",
+      "size": 39573,
+      "required_deps": [
+        "nTW3yKrm"
       ]
     },
     "hexcessible": {
@@ -299,27 +934,45 @@
       "size": 138072,
       "required_deps": []
     },
+    "hexchanting": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "UlOmzEJF",
+      "slug": "hexchanting",
+      "title": "Hexchanting",
+      "version_id": "Bv9VLS8I",
+      "version_number": "1.3.0-beta1",
+      "version_type": "beta",
+      "filename": "hexchanting-1.3.0-beta1.jar",
+      "url": "https://cdn.modrinth.com/data/UlOmzEJF/versions/Bv9VLS8I/hexchanting-1.3.0-beta1.jar",
+      "sha1": "d1621c0d3acc0bdbe8ae6f24b1a820282e4c2b3b",
+      "sha512": "8e6f969086f7cac6e22d72ce729a9f19cbddc50e68962cf477855e6cf51b4038e3809e74174e0d027546d44cf04fdcc224662c2e487b5d5fd91659c5fb24f2e0",
+      "size": 136654,
+      "required_deps": [
+        "nTW3yKrm"
+      ]
+    },
     "hexdebug": {
       "layer": "L1",
       "side": "both",
       "project_id": "A2pscGC5",
       "slug": "hexdebug",
       "title": "HexDebug",
-      "version_id": "641HJOJm",
-      "version_number": "0.9.1+1.20.1",
+      "version_id": "SM2AkVBx",
+      "version_number": "0.9.2+1.20.1",
       "version_type": "beta",
-      "filename": "hexdebug-fabric-0.9.1+1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/A2pscGC5/versions/641HJOJm/hexdebug-fabric-0.9.1%2B1.20.1.jar",
-      "sha1": "5590b32f9a3efe41e6a770b4619ec49be36fe9dd",
-      "sha512": "998d2e7f831d9cb45d0831d976c259f29b3f1ae7bc6d2d2413f40a7591b10627f7b2b053621ac8e13d9feccea9ef2f7ddac7457699f14849bdf9e42f4a21d13e",
-      "size": 3266724,
+      "filename": "hexdebug-fabric-0.9.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/A2pscGC5/versions/SM2AkVBx/hexdebug-fabric-0.9.2%2B1.20.1.jar",
+      "sha1": "ba505e76fd5958fe4f47602b753515dd602c835e",
+      "sha512": "61dec09686180464aa3a150d786fc07e4b6ebe0d0b6e583afc32b2ca404dfc40d64c39167d60b1f9017ca85253ebc5fb4176ae4e19db55582e9d890f364ef9a7",
+      "size": 3267250,
       "required_deps": [
         "nTW3yKrm",
         "Ha28R6CL",
-        "u3PPsXzt",
+        "9s6osm5g",
         "P7dR8mSH",
         "lhGA9TYQ",
-        "9s6osm5g"
+        "u3PPsXzt"
       ]
     },
     "hexflow": {
@@ -340,20 +993,41 @@
         "nTW3yKrm"
       ]
     },
+    "hexintent": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "4G64Rm66",
+      "slug": "hexintent",
+      "title": "HexIntent",
+      "version_id": "iuIrw7Ou",
+      "version_number": "3.0.3",
+      "version_type": "release",
+      "filename": "manifestation-3.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/4G64Rm66/versions/iuIrw7Ou/manifestation-3.0.3.jar",
+      "sha1": "505fd6d550bc1fa423ad08a5440dd1bf9b4fd495",
+      "sha512": "d383219dc2399d8f85ecb1293a0c2bd616f89223527d59a84f4e1226d756404d052d91f38e9a6e1f45d5f1338fc159f6a824ff5f9dc9582b7ac55d417a055c14",
+      "size": 3222463,
+      "required_deps": [
+        "nTW3yKrm",
+        "Jmt7p37B",
+        "P7dR8mSH",
+        "Ha28R6CL"
+      ]
+    },
     "hexoverpowered": {
       "layer": "L3",
       "side": "both",
       "project_id": "PkhtCPsD",
       "slug": "hexoverpowered",
       "title": "HexOverpowered",
-      "version_id": "Hm3DhE1B",
-      "version_number": "1.20.1-0.12.3",
+      "version_id": "kCyKa1vj",
+      "version_number": "1.20.1-0.12.4",
       "version_type": "release",
-      "filename": "HexOverpowered-fabric-1.20.1-0.12.3.jar",
-      "url": "https://cdn.modrinth.com/data/PkhtCPsD/versions/Hm3DhE1B/HexOverpowered-fabric-1.20.1-0.12.3.jar",
-      "sha1": "9d341802d13c5b433565ac663b2fe9d971ccd046",
-      "sha512": "783c0404044e49d1a4591fb06211e0e256a82a7c06ed01b90fb8168cf2769295e19f034f0068295e7049cd4f9cd808f524ad572fb8956b5382980fec6958b601",
-      "size": 279864,
+      "filename": "HexOverpowered-fabric-1.20.1-0.12.4.jar",
+      "url": "https://cdn.modrinth.com/data/PkhtCPsD/versions/kCyKa1vj/HexOverpowered-fabric-1.20.1-0.12.4.jar",
+      "sha1": "cbc0908b953723f44c2adf4ef2804e1d32b4ea9c",
+      "sha512": "f7fcb8481ebc1d0a90c9e4d497e6003f4ed92b7aab47a68b3c843a7c40136ec5a0db85125ec07e4538add41893eca661af0d7a877c133c5c590c8a903d137938",
+      "size": 284088,
       "required_deps": [
         "nTW3yKrm"
       ]
@@ -372,6 +1046,24 @@
       "sha1": "64398d6628625f70f60d01779b216167db3e52dc",
       "sha512": "27206af1fb4c429e70987ece7d873404e9214cf7236b424e9ac9292ba316d14a52c4a15a032f3c15cc858eea27238a26dbd709404abe9f82206584737115e02b",
       "size": 296736,
+      "required_deps": [
+        "nTW3yKrm"
+      ]
+    },
+    "hexpats": {
+      "layer": "L1",
+      "side": "both",
+      "project_id": "dmOz7d0b",
+      "slug": "hexpats",
+      "title": "Hexpats",
+      "version_id": "4wId0HQw",
+      "version_number": "0.1.1-1.20.1",
+      "version_type": "release",
+      "filename": "hexpats-0.1.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/dmOz7d0b/versions/4wId0HQw/hexpats-0.1.1-1.20.1.jar",
+      "sha1": "ba8c141f9dba295c8c82d19b46a3867e5512c04b",
+      "sha512": "fcfdfeb16b0e3e877018c6ad9dd7d73fd71f619fba5f81faa3979a837cd67283429d509f662a5bc66b0276e6074d2a026bfd41350a8c9b8b57de4dd94d653817",
+      "size": 31239,
       "required_deps": [
         "nTW3yKrm"
       ]
@@ -395,27 +1087,45 @@
         "nTW3yKrm"
       ]
     },
+    "hexportation": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "AsqM28gQ",
+      "slug": "hexportation",
+      "title": "Hexportation",
+      "version_id": "P9Zb0V9l",
+      "version_number": "0.0.3",
+      "version_type": "beta",
+      "filename": "hexportation-fabric-1.20.1-0.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/AsqM28gQ/versions/P9Zb0V9l/hexportation-fabric-1.20.1-0.0.3.jar",
+      "sha1": "cc679496f938f022940a0a62e5e7874bce7186f5",
+      "sha512": "852666f293e5aa197d4e1badf018113c2a1fe22c4f242796227b96d20f1f42b41a6fafaa8ff9ebf9ece316c940ea5588a0dcc66e35714d50374735410e52a6de",
+      "size": 19032585,
+      "required_deps": [
+        "nTW3yKrm",
+        "Jmt7p37B"
+      ]
+    },
     "hexpose": {
       "layer": "L2",
       "side": "both",
       "project_id": "VWvaiZqR",
       "slug": "hexpose",
       "title": "Hexpose",
-      "version_id": "GQmltZO5",
-      "version_number": "3.0.0",
+      "version_id": "o34yY7Me",
+      "version_number": "1.0.0",
       "version_type": "release",
-      "filename": "hexpose-3.0.0.jar",
-      "url": "https://cdn.modrinth.com/data/VWvaiZqR/versions/GQmltZO5/hexpose-3.0.0.jar",
-      "sha1": "1092e05c0301632bf340c5ae9de845af73ea09c6",
-      "sha512": "b873b5a260b00145115f94973baa7390a35fde4ffa1ce1b24af7008a94f7bada83536b594df05372c0ed139cb5f003ef076578007defeba1396192784dc996fa",
-      "size": 281122,
+      "filename": "hexpose-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/VWvaiZqR/versions/o34yY7Me/hexpose-1.0.0.jar",
+      "sha1": "afce3216c636a509df4e2e661ced21ee916127ea",
+      "sha512": "a1c6b9c4ff12d7e294cbfc508a1b93f0d70a76b068a36038a165c29afc20dec75343a1286d2ab8d5b935f3b00362bb9f159bcda5ed800c3e61939a5f492674a4",
+      "size": 333196,
       "required_deps": [
-        "Jmt7p37B",
         "nTW3yKrm"
       ]
     },
-    "hextended": {
-      "layer": "L2",
+    "hextended-staves": {
+      "layer": "L0",
       "side": "both",
       "project_id": "mvESKiJR",
       "slug": "hextended-staves",
@@ -447,11 +1157,106 @@
       "sha512": "7c0f65228ba09e106772aa1b1ea3cc2fb18621c76c6d8292b89ad0237f0c161ef0d20da2575ae28e0d88b9c70c0b65437b4feb2cf4e28435592bc22df4ddc624",
       "size": 753474,
       "required_deps": [
+        "Ha28R6CL",
         "9s6osm5g",
         "P7dR8mSH",
-        "lhGA9TYQ",
+        "nTW3yKrm",
+        "lhGA9TYQ"
+      ]
+    },
+    "hextra-patterns": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "WMchsbC8",
+      "slug": "hextra-patterns",
+      "title": "Hextra Patterns",
+      "version_id": "RNm0EG5M",
+      "version_number": "1.10.2",
+      "version_type": "release",
+      "filename": "hextrapats-1.10.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/WMchsbC8/versions/RNm0EG5M/hextrapats-1.10.2%2B1.20.1.jar",
+      "sha1": "773b87e87d0402ed3477d4ef8d054bad8e42fad0",
+      "sha512": "06e4ed7b1eeccf9768b3f85c01d26cb3ceb07bc0db632623ed4307c7615524bc0ac5e7dfafead72612e778790d9891f5b0050b661a0cac797158bfd5721b784f",
+      "size": 290589,
+      "required_deps": [
         "Ha28R6CL",
         "nTW3yKrm"
+      ]
+    },
+    "hierophantics": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "ybwf7iLN",
+      "slug": "hierophantics",
+      "title": "Hierophantics",
+      "version_id": "hpDoUUVf",
+      "version_number": "1.4.1",
+      "version_type": "release",
+      "filename": "hierophantics-fabric-1.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/ybwf7iLN/versions/hpDoUUVf/hierophantics-fabric-1.4.1.jar",
+      "sha1": "32337770b574767dedf0c1abc0ccf5ac86acae00",
+      "sha512": "79944c994a2c1a41469a2bcc2443d4e5ee70058d207dc542762b014c4cdf3741842f8d1feaa75ee9f499a53a37e8978aa504b4a23413a5510c516ab4f43c529d",
+      "size": 530221,
+      "required_deps": [
+        "nTW3yKrm",
+        "P7dR8mSH",
+        "Ha28R6CL",
+        "9s6osm5g",
+        "lhGA9TYQ"
+      ]
+    },
+    "ichunutil": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "W6ROj0Hl",
+      "slug": "ichunutil",
+      "title": "iChunUtil",
+      "version_id": "JjEWQx5u",
+      "version_number": "1.0.3",
+      "version_type": "release",
+      "filename": "iChunUtil-1.20.1-Fabric-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/W6ROj0Hl/versions/JjEWQx5u/iChunUtil-1.20.1-Fabric-1.0.3.jar",
+      "sha1": "0c786bb4898905c51d7104018ad4621535762303",
+      "sha512": "b10d42eeadb3abb019b2cc1e26f0224fb01e428984699f5a8acf1753661bdb93c174a1001f4ccd7c417c2c92bdbeeab10146e4d4f3171230003423afa1234b9b",
+      "size": 706289,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "immersive-melodies": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "TaSmHw8V",
+      "slug": "immersive-melodies",
+      "title": "Immersive Melodies",
+      "version_id": "tE8gKXId",
+      "version_number": "0.8.6+1.20.1",
+      "version_type": "release",
+      "filename": "immersive_melodies-0.8.6+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/tE8gKXId/immersive_melodies-0.8.6%2B1.20.1-fabric.jar",
+      "sha1": "66a9964a90aaab0df213c5fd28dd640c8032b3f5",
+      "sha512": "ef988fc8d3da351bde22e4d0030199605d94f92b6c262c02bf687eb11798b7eb314f8b825d322bb9e5cfd2101084b3ba356c05bf3f8753f4fd44f387e2e2db16",
+      "size": 5570630,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "indium": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "Orvt0mRa",
+      "slug": "indium",
+      "title": "Indium",
+      "version_id": "nQHYSjxO",
+      "version_number": "1.0.36+mc1.20.1",
+      "version_type": "release",
+      "filename": "indium-1.0.36+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Orvt0mRa/versions/nQHYSjxO/indium-1.0.36%2Bmc1.20.1.jar",
+      "sha1": "d824614e7a173d273167969f427702f51846aca7",
+      "sha512": "7c5a1851f1fc08ae69318e151d07151fabba6cda2a24616c9251e1a4e5b969453e88b97d60f926271d60e3511bfc6fa05a64a108466efb7f29bec4519547e0c9",
+      "size": 105382,
+      "required_deps": [
+        "AANobbMI"
       ]
     },
     "inline": {
@@ -528,57 +1333,165 @@
       "size": 553868,
       "required_deps": []
     },
-    "jecharacters": {
-      "layer": "L0",
-      "side": "client",
-      "project_id": "I7k4B65h",
-      "slug": "justenoughcharacters",
-      "title": "JustEnoughCharacters",
-      "version_id": "6DwOKSTi",
-      "version_number": "4.6.12",
-      "version_type": "release",
-      "filename": "jecharacters-1.20.1-fabric-4.6.12.jar",
-      "url": "https://cdn.modrinth.com/data/I7k4B65h/versions/6DwOKSTi/jecharacters-1.20.1-fabric-4.6.12.jar",
-      "sha1": "aef5655f2823706f981bef6cd1d8a84e69dd5cfc",
-      "sha512": "6187728791638ac30993929e92def9d6c894a83231a2ac5538552e0df072db3ed61d5fb51778ff12f1b4ae1e09030115d662861164323bc98fb6f5b0bc7e8062",
-      "size": 279784,
-      "required_deps": []
-    },
     "jei": {
       "layer": "L0",
       "side": "both",
       "project_id": "u6dRKJwZ",
       "slug": "jei",
       "title": "Just Enough Items (JEI)",
-      "version_id": "ULSjaCQA",
-      "version_number": "15.75.0.243",
-      "version_type": "beta",
-      "filename": "jei-1.20.1-fabric-15.75.0.243.jar",
-      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/ULSjaCQA/jei-1.20.1-fabric-15.75.0.243.jar",
-      "sha1": "0b2f6d204798896aceb544e6fce4e7c8a05d959c",
-      "sha512": "b3d530f63b5152d012f84f74942fea9b219b89e8fbf810d82da235d98d2ad295887f72b67f3f4f3745b580a31b9d6630759abd906205df22c0b0b45d3d8266cd",
-      "size": 6669547,
+      "version_id": "XgC44Ayp",
+      "version_number": "15.75.0.244",
+      "version_type": "release",
+      "filename": "jei-1.20.1-fabric-15.75.0.244.jar",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/XgC44Ayp/jei-1.20.1-fabric-15.75.0.244.jar",
+      "sha1": "945428f87f5eef82e85cb548193d2041cad1c411",
+      "sha512": "9e377e1bce6b8556deb989952bf1b978846e86272d0e0efb5f971a764f08f1205dbfa20c59f3c6c9c155fe35d726a24d2029ce21087345ea4865978497422392",
+      "size": 6669563,
       "required_deps": [
         "7tEfOcA7"
       ]
     },
-    "lapisworks": {
-      "layer": "L3",
+    "jsonpatcher": {
+      "layer": "L0",
       "side": "both",
-      "project_id": "YPwDELmO",
-      "slug": "lapisworks",
-      "title": "Lapisworks",
-      "version_id": "NXkpUK40",
-      "version_number": "1.5.8.6",
-      "version_type": "release",
-      "filename": "lapisworks-1.5.8.6.jar",
-      "url": "https://cdn.modrinth.com/data/YPwDELmO/versions/NXkpUK40/lapisworks-1.5.8.6.jar",
-      "sha1": "89cbf9b84ee654bb5a52b828adfc029b64a57b3c",
-      "sha512": "d648ab28923ee03d8e7c44731e685edca639472dc2e9e41d70e1e06afce0a7af280c956914c1a2c0a5f8bd1b8ec755c4dd5a608cbf06a362c543a4381ab997c8",
-      "size": 3894607,
+      "project_id": "qlXnlZLG",
+      "slug": "jsonpatcher",
+      "title": "JsonPatcher",
+      "version_id": "U1Q4YW9z",
+      "version_number": "1.0.0-beta.4+mc.1.20.1",
+      "version_type": "beta",
+      "filename": "JsonPatcher-1.0.0-beta.4+mc.1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/qlXnlZLG/versions/U1Q4YW9z/JsonPatcher-1.0.0-beta.4%2Bmc.1.20.1.jar",
+      "sha1": "6bd54f9f20a6b091908b4f9bf60bd734dee69b65",
+      "sha512": "839c6524d429113355cb6d7a43aeea43382542fafa8b1aca42a23b82d4b565d623ed8233a462541e86fe78ce8a2f709dcf7a59a3e09e3d691df3ff9b1ba9aa08",
+      "size": 1533101,
       "required_deps": [
-        "5aaWibi9",
-        "nTW3yKrm"
+        "P7dR8mSH"
+      ]
+    },
+    "krysztal-language-scala": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "Ptd0Ha1s",
+      "slug": "krysztal-language-scala",
+      "title": "Krysztal's Language Scala",
+      "version_id": "TtrSP7tW",
+      "version_number": "3.7.0",
+      "version_type": "release",
+      "filename": "krysztal-language-scala-3.7.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ptd0Ha1s/versions/TtrSP7tW/krysztal-language-scala-3.7.0.jar",
+      "sha1": "b5f5feea9e1dc27bc9554123215e03842b39d166",
+      "sha512": "8e45602fc00116a0eec77b7d7e0efe74d92a83bff8dfda9218168b38508fd1124408eb1beb5680171e5f85307dc9e2f808ef74d6541527215e81707c6480b2d0",
+      "size": 9151059,
+      "required_deps": []
+    },
+    "kubejs": {
+      "layer": "L4",
+      "side": "both",
+      "project_id": "umyGl7zF",
+      "slug": "kubejs",
+      "title": "KubeJS",
+      "version_id": "Pu0Ygbq6",
+      "version_number": "2001.6.5-build.26+fabric",
+      "version_type": "release",
+      "filename": "kubejs-fabric-2001.6.5-build.26.jar",
+      "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/Pu0Ygbq6/kubejs-fabric-2001.6.5-build.26.jar",
+      "sha1": "08d70c86bb9501eeaf936722784c09de18f0e32f",
+      "sha512": "4f3959a03a18a14627e6f8fc06cb0f050af69e1b74a26cdfdb2cd833ee7b959004f9bacf397e055afdc069023270602c310bb212ddff2806d0318890e8959179",
+      "size": 1608326,
+      "required_deps": [
+        "P7dR8mSH",
+        "lhGA9TYQ",
+        "sk9knFPE"
+      ]
+    },
+    "ldlib": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "B1CBVXHX",
+      "slug": "ldlib",
+      "title": "LDLib",
+      "version_id": "PH4Bbtlr",
+      "version_number": "mc1.20.1-1.0.52-fabric",
+      "version_type": "release",
+      "filename": "ldlib-fabric-1.20.1-1.0.52.jar",
+      "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/PH4Bbtlr/ldlib-fabric-1.20.1-1.0.52.jar",
+      "sha1": "f0aa8e334a5f105bc72025dd273bf4a575804bad",
+      "sha512": "97a3fcd0fcdfef5af827d927e4c021973726890d56e11c21e43a5c3e47e684ac34a2a108ae121468bed2885867046b2856b932b8a8f8224a25aead6d863409d8",
+      "size": 3124270,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "lib39": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "BMsWWSPQ",
+      "slug": "lib39",
+      "title": "Lib39",
+      "version_id": "Y96ThKg6",
+      "version_number": "2.0.40+1.20.1",
+      "version_type": "release",
+      "filename": "lib39-2.0.40+1.20.1-all.deflated.jar",
+      "url": "https://cdn.modrinth.com/data/BMsWWSPQ/versions/Y96ThKg6/lib39-2.0.40%2B1.20.1-all.deflated.jar",
+      "sha1": "d6a3ea5fffefcbec770571762d0527e3d1ab60e6",
+      "sha512": "32858a12ef3169c9b7021ee3ce0849c824c68d8bc425c65874613ac1b8b17415d944561b7bc9c1c6220b20a3a3138cc6a0d75e2abffd75344dd7581056181224",
+      "size": 497192,
+      "required_deps": []
+    },
+    "lootr": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "EltpO5cN",
+      "slug": "lootr",
+      "title": "Lootr",
+      "version_id": "nj1zDLc6",
+      "version_number": "0.7.35.86",
+      "version_type": "release",
+      "filename": "lootr-fabric-1.20-0.7.35.86.jar",
+      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/nj1zDLc6/lootr-fabric-1.20-0.7.35.86.jar",
+      "sha1": "7750c9abdc5b0e023b69461e9d0350fbfb066fda",
+      "sha512": "73b303bf9566b85fe5cf484783c29a1afa9df35e791f20570bde39f6ec1993a32f4a88bceb298245d2f989510d0c19f8053371a69468769dccad5427c217c1e8",
+      "size": 575601,
+      "required_deps": [
+        "9s6osm5g"
+      ]
+    },
+    "mapsyncer-for-xaeroworldmap": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "AW5A8Q2T",
+      "slug": "mapsyncer-for-xaeroworldmap",
+      "title": "MapSyncer-for-XaeroWorldmap",
+      "version_id": "aTUUAdUg",
+      "version_number": "v1.0.5-fabric-1.20",
+      "version_type": "release",
+      "filename": "mapsyncer-1.0.5-fabric-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/AW5A8Q2T/versions/aTUUAdUg/mapsyncer-1.0.5-fabric-1.20.jar",
+      "sha1": "33db1345512e801ba1a707069305e98c62f11f4b",
+      "sha512": "d54876be4f19188cf2694c58d8bf5c68c24bca982228bb1abca34642f40c2b9350a3f6d9195c9f799450183253a38f69e6e1d54287a06ed233c4e91709824b69",
+      "size": 640798,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "mclogs": {
+      "layer": "L0",
+      "side": "server",
+      "project_id": "6DdCzpTL",
+      "slug": "mclogs",
+      "title": "mclo.gs",
+      "version_id": "11Br0QcY",
+      "version_number": "1.5.0-1.20",
+      "version_type": "release",
+      "filename": "mclogs-fabric-1.5.0-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/6DdCzpTL/versions/11Br0QcY/mclogs-fabric-1.5.0-1.20.jar",
+      "sha1": "a1152c88952ee370b575b453fabb299f65b4c556",
+      "sha512": "8f2bc8664726a005808140712fd108e003baa88504fa358e3af056d2e304ec2eec3d1c882f251f3ead3a181d182ca1a2a00e0d646cac38e54bc4b4d1b47feb1e",
+      "size": 62490,
+      "required_deps": [
+        "qvIfYCYJ",
+        "P7dR8mSH"
       ]
     },
     "mezzconfig": {
@@ -587,14 +1500,14 @@
       "project_id": "7tEfOcA7",
       "slug": "mezzconfig",
       "title": "MezzConfig",
-      "version_id": "lqHr1TXM",
-      "version_number": "0.7.1",
+      "version_id": "tFSiMNBj",
+      "version_number": "0.7.4",
       "version_type": "beta",
-      "filename": "mezz_config-1.20.1-fabric-0.7.1.jar",
-      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/lqHr1TXM/mezz_config-1.20.1-fabric-0.7.1.jar",
-      "sha1": "62e06492ab838b1d389da1e44f1d0e85998b2fa2",
-      "sha512": "c7e5cadda4e8427f8795f12e544e4845cbef39b2883c162704e64e852e3ab67b8931ee8b068fb673984d3fccc576179c226115ce3b97770775ab88e1c3c92fb2",
-      "size": 389181,
+      "filename": "mezz_config-1.20.1-fabric-0.7.4.jar",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/tFSiMNBj/mezz_config-1.20.1-fabric-0.7.4.jar",
+      "sha1": "625a914a0c901bf0e0fcf051f444fe3c9b852512",
+      "sha512": "0178cbbff888554cb0bcde2cf24e26be83bfc177ed5ebdba2999bf8747e4f93b6ceb0501e362b069c4d04cf7c2d0ca353d758364aa01d2edb5fb63f6f60f5fb4",
+      "size": 389182,
       "required_deps": [
         "P7dR8mSH"
       ]
@@ -623,37 +1536,21 @@
       "project_id": "vmlwjgbu",
       "slug": "miehexrevolution",
       "title": "MieHex:Revolution",
-      "version_id": "m4Nx26KR",
-      "version_number": "1.0.3.61+0.11.4",
+      "version_id": "Sp2FDtOr",
+      "version_number": "1.0.3.7+0.11.4",
       "version_type": "release",
-      "filename": "miehex_revolution-fabric-1.0.3.61+0.11.4.jar",
-      "url": "https://cdn.modrinth.com/data/vmlwjgbu/versions/m4Nx26KR/miehex_revolution-fabric-1.0.3.61%2B0.11.4.jar",
-      "sha1": "e774b18e5d1cd5c6e57c2a76b388aee3581204da",
-      "sha512": "53ca030d801ee43989827d73850195e05f9c45674fa3fad575e3a1019d53f71fea46299db917cd3fb6855617ef617f8f7aa0807df1ee491ba13ca33e02aa3a5d",
-      "size": 2174860,
+      "filename": "miehex_revolution-fabric-1.0.3.7+0.11.4.jar",
+      "url": "https://cdn.modrinth.com/data/vmlwjgbu/versions/Sp2FDtOr/miehex_revolution-fabric-1.0.3.7%2B0.11.4.jar",
+      "sha1": "9d03a6c6d85b5e3748b12adb3c943dec8032d2a5",
+      "sha512": "8e0f54b1e1f37638b4827a3b3eb3d6567c76b6e3a52bb700564296c6e45fe8e80df78fddc87259cb75b940ce75717c04e01124102e0c34cd715023afa0476d39",
+      "size": 2571498,
       "required_deps": [
-        "9s6osm5g",
+        "lhGA9TYQ",
         "P7dR8mSH",
         "Ha28R6CL",
-        "lhGA9TYQ",
+        "9s6osm5g",
         "nTW3yKrm"
       ]
-    },
-    "modernkeybinding": {
-      "layer": "L0",
-      "side": "client",
-      "project_id": "rQszQPD2",
-      "slug": "modernkeybinding",
-      "title": "Modern KeyBinding",
-      "version_id": "OFIAZVy7",
-      "version_number": "1.20.X-1.2.0",
-      "version_type": "release",
-      "filename": "ModernKeyBinding-Fabric-1.20-1.2.0.jar",
-      "url": "https://cdn.modrinth.com/data/rQszQPD2/versions/OFIAZVy7/ModernKeyBinding-Fabric-1.20-1.2.0.jar",
-      "sha1": "178d06d782267fbe120061f1cbd3f8415980c22a",
-      "sha512": "e78ce9a7c967a70f9edb1b2643db14214a7b1d2bb8b0436eae787a1fab8e223dc7a4935c61b23dcd8893037d5979ad06954b4444af1f1cca46ca01c0bfb020ce",
-      "size": 57898,
-      "required_deps": []
     },
     "modmenu": {
       "layer": "L0",
@@ -670,6 +1567,24 @@
       "sha512": "9a7837e04bb34376611b207a3b20e5fe1c82a4822b42929d5b410809ec4b88ff3cac8821c4568f880775bafa3c079dfc7800f8471356a4046248b12607e855eb",
       "size": 721366,
       "required_deps": []
+    },
+    "moonlight": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "twkfQtEc",
+      "slug": "moonlight",
+      "title": "Moonlight Lib",
+      "version_id": "AHGZEddk",
+      "version_number": "1.20-2.16.39-fabric",
+      "version_type": "release",
+      "filename": "moonlight-1.20-2.16.39-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/AHGZEddk/moonlight-1.20-2.16.39-fabric.jar",
+      "sha1": "857ac68b1733cfa7e1f775724bf9393040d06039",
+      "sha512": "5739d67ff807c3a766c9a2261964d0c17c2bb36ed97b85f60ebbacca4509655f797aeeb37263c4d99cdce9c6399f26915a4d3aa2fae3681c996bef6b4969d631",
+      "size": 1395177,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
     },
     "moreiotas": {
       "layer": "L2",
@@ -695,6 +1610,113 @@
         "P7dR8mSH"
       ]
     },
+    "mouse-tweaks": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "aC3cM3Vq",
+      "slug": "mouse-tweaks",
+      "title": "Mouse Tweaks",
+      "version_id": "mjuG4AYd",
+      "version_number": "1.20-2.26-fabric",
+      "version_type": "release",
+      "filename": "MouseTweaks-fabric-mc1.20-2.26.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/mjuG4AYd/MouseTweaks-fabric-mc1.20-2.26.jar",
+      "sha1": "6a6b977e671b1ab625e740fc70fb5300c21bb841",
+      "sha512": "d0faf200dda358efddad2d2809f646023f4dd06254572369e07f3bf33cb6941f0fcdb02db4675b30b4f3bd542cbf6196e135680ba91a2b74c2b071f34978e2d5",
+      "size": 77943,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "moves-the-mind": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "zKp2hKIx",
+      "slug": "moves-the-mind",
+      "title": "Moves the Mind",
+      "version_id": "4jyqi29b",
+      "version_number": "1.1.0",
+      "version_type": "release",
+      "filename": "movesthemind-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/zKp2hKIx/versions/4jyqi29b/movesthemind-1.1.0.jar",
+      "sha1": "9d4da9767e58cade73a9005e2da7f2a4ff515091",
+      "sha512": "89c67891265cc0b39028c3857903100085f23bef8cd32826961085ad03849e03056b43fe6a7e7d6971aa975105d3f3ef13ef912dae5d78b33969b03bfab02ffb",
+      "size": 77548,
+      "required_deps": []
+    },
+    "multiplayer-server-pause": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "RPXnAvtA",
+      "slug": "multiplayer-server-pause",
+      "title": "Multiplayer Server Pause",
+      "version_id": "QKfhDZTX",
+      "version_number": "1.3.3",
+      "version_type": "release",
+      "filename": "MultiplayerServerPause-1.20.1-Fabric-1.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/RPXnAvtA/versions/QKfhDZTX/MultiplayerServerPause-1.20.1-Fabric-1.3.3.jar",
+      "sha1": "7c8a3498d44a6be2159e4961aa26ad6c8086eefe",
+      "sha512": "1f28629ec3e7604f3e19c33602e34f7e40915b3fbe6a8b9f6f01d7c682212e5f1499eff2abe8f1d7815a0bb5c76914e8499fbc795ef5a68981a4b4381483011f",
+      "size": 70163,
+      "required_deps": [
+        "W6ROj0Hl",
+        "P7dR8mSH"
+      ]
+    },
+    "no-chat-restrictions": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "z440MEwJ",
+      "slug": "no-chat-restrictions",
+      "title": "No Chat Restrictions",
+      "version_id": "vkSDsmSD",
+      "version_number": "Fabric-MC1.20.1-v1.0.0",
+      "version_type": "release",
+      "filename": "NoChatRestrictions-Fabric-MC1.20.1-v1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/z440MEwJ/versions/vkSDsmSD/NoChatRestrictions-Fabric-MC1.20.1-v1.0.0.jar",
+      "sha1": "9eb4278d8cb2872cecb9385c22b73a5740705980",
+      "sha512": "4bc8f15837ab3b6c8a8f6ccd5d07e16c53a57bdf71aec4c305230995e3699cd5c42c06ebfb0d7fdb0b2fb5b1c1d66d3ef461f849259683921b6903786e1e3b7c",
+      "size": 9747,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "observable": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "VYRu7qmG",
+      "slug": "observable",
+      "title": "Observable",
+      "version_id": "MprPnUls",
+      "version_number": "4.4.2+fabric",
+      "version_type": "beta",
+      "filename": "observable-4.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/VYRu7qmG/versions/MprPnUls/observable-4.4.2.jar",
+      "sha1": "725d6ae05f78b2007a4dfa52c238efa5ea52548b",
+      "sha512": "f7e69c9cc98acbb55b42f9add88fbbca7523eeff1a6c436f10e432df5ae90c49345a23efaca250bfddc55d05b2c7f7c0f578a1e04ebe6bf66088aaa209acfaab",
+      "size": 475232,
+      "required_deps": [
+        "lhGA9TYQ",
+        "P7dR8mSH",
+        "Ha28R6CL"
+      ]
+    },
+    "packet-fixer": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "c7m1mi73",
+      "slug": "packet-fixer",
+      "title": "Packet Fixer",
+      "version_id": "9F4NGhGR",
+      "version_number": "3.3.2",
+      "version_type": "release",
+      "filename": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+      "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
+      "size": 188661,
+      "required_deps": []
+    },
     "patchouli": {
       "layer": "L0",
       "side": "both",
@@ -711,6 +1733,26 @@
       "size": 857123,
       "required_deps": [
         "P7dR8mSH"
+      ]
+    },
+    "patternmasters-fix": {
+      "layer": "L1",
+      "side": "both",
+      "project_id": "TefOf4b4",
+      "slug": "patternmasters-fix",
+      "title": "Patternmaster's Fix",
+      "version_id": "HrOAQB5t",
+      "version_number": "1.0.0",
+      "version_type": "release",
+      "filename": "patternmasters-fix-fabric-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/TefOf4b4/versions/HrOAQB5t/patternmasters-fix-fabric-1.0.0.jar",
+      "sha1": "be1bc32da290d8b7483fbcde690e5ab2ebb835ee",
+      "sha512": "cd8a5db5b7607e5239305161ec275def5d497fcc378c03281e6d6d693c8e527f0279eac34368021cb0ab016fc555738ac556795ac64c78acc198917a1a65d642",
+      "size": 60023,
+      "required_deps": [
+        "nTW3yKrm",
+        "lhGA9TYQ",
+        "Jmt7p37B"
       ]
     },
     "paucal": {
@@ -731,22 +1773,230 @@
         "9s6osm5g"
       ]
     },
-    "reeses-sodium-options": {
+    "phlexiful": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "wZmv2tbP",
+      "slug": "phlexiful",
+      "title": "Phlexiful",
+      "version_id": "W2Tx6aRM",
+      "version_number": "1.0.0",
+      "version_type": "release",
+      "filename": "phlexiful-fabric-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/wZmv2tbP/versions/W2Tx6aRM/phlexiful-fabric-1.0.0.jar",
+      "sha1": "b97594fc7d29d730603a32fe506c3a242a2dd2cf",
+      "sha512": "bf7a3f4fb87d3b39101c354f4f937ba146cbe8b81ddc5e84d126bcc4a1a4759220beaf2f862933c9d84be4a5a0eceb8fe0c8f1974026f9af003f7fa5b7dc99f6",
+      "size": 75918,
+      "required_deps": [
+        "nTW3yKrm"
+      ]
+    },
+    "photon-editor": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "gzevkJbM",
+      "slug": "photon-editor",
+      "title": "Photon Editor",
+      "version_id": "Fh02Gr1l",
+      "version_number": "mc1.20.1-1.1.17-fabric",
+      "version_type": "release",
+      "filename": "photon-fabric-1.20.1-1.1.17.jar",
+      "url": "https://cdn.modrinth.com/data/gzevkJbM/versions/Fh02Gr1l/photon-fabric-1.20.1-1.1.17.jar",
+      "sha1": "a3d78bb6eef3b01f1b3d6b327a701496500cdd0f",
+      "sha512": "c549a551fb4839631463f05e93c44eecc3641cff787593e3eac9b61f48733cf49a137b842d9f1ebf1b872a70e4994e004ee5160fb61cde4fb628f39831c2d91c",
+      "size": 4446950,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "placeholder-api": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "eXts2L7r",
+      "slug": "placeholder-api",
+      "title": "Text Placeholder API",
+      "version_id": "DaV2ycYi",
+      "version_number": "2.1.4+1.20.1",
+      "version_type": "release",
+      "filename": "placeholder-api-2.1.4+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/DaV2ycYi/placeholder-api-2.1.4%2B1.20.1.jar",
+      "sha1": "722efc56827ba973673b15ccc2e446c269a16faa",
+      "sha512": "80a4721abf9654a8bbfb9e23fbb7493bfa379d3116adb9d0d98f05482b25150d91994346dd230b691935f64f57ce0840deecce6bb279fbfaa3ebab30ad426db8",
+      "size": 146818,
+      "required_deps": []
+    },
+    "playeranimator": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "gedNE4y2",
+      "slug": "playeranimator",
+      "title": "playerAnimator",
+      "version_id": "yDqYTUaf",
+      "version_number": "1.0.2-rc1+1.20-fabric",
+      "version_type": "beta",
+      "filename": "player-animation-lib-fabric-1.0.2-rc1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/yDqYTUaf/player-animation-lib-fabric-1.0.2-rc1%2B1.20.jar",
+      "sha1": "9182c38bcf614d0ed7091b15f7e099a7f2fb3617",
+      "sha512": "4ed2659c9e9c1a1fa8936523f7d6de1b8012d8e06e6c58ef65ea5c7acef2b3a113afe584b3a31d70eee00423dbe533c06022cc5f169ab5a2ddf8167acf259ec8",
+      "size": 181008,
+      "required_deps": []
+    },
+    "polymorph": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "tagwiZkJ",
+      "slug": "polymorph",
+      "title": "Polymorph",
+      "version_id": "YGcahGOD",
+      "version_number": "0.49.11+1.20.1",
+      "version_type": "beta",
+      "filename": "polymorph-fabric-0.49.11+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/YGcahGOD/polymorph-fabric-0.49.11%2B1.20.1.jar",
+      "sha1": "90669063d2abd60b62c0a92ecc64efb0d30a403c",
+      "sha512": "afab1540a316e1e1be4696547d22e617182e9700d229c55831e916428b5c51d15e0fbc02fb3ea7cc362fa1f60f30e5ea7ed2f6bff9a5e606567908d3ba105805",
+      "size": 683213,
+      "required_deps": []
+    },
+    "porting-lib": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "tEJPA4Ty",
+      "slug": "porting_lib",
+      "title": "Porting Lib",
+      "version_id": "DruV5hjF",
+      "version_number": "2.3.15+1.20.1",
+      "version_type": "release",
+      "filename": "porting_lib-2.3.15+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/tEJPA4Ty/versions/DruV5hjF/porting_lib-2.3.15%2B1.20.1.jar",
+      "sha1": "e8f2c2177386f56ab837eaef5586972d19166735",
+      "sha512": "8af551441b7b8e56bc2e2cee23928de1fecd2dbeb6e082809983fa47cb1a9f34dfa4b13f9105d1f65e2a0543f50b0f3e37085fd391de89db36699d590999d156",
+      "size": 3333501,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "puzzles-lib": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "QAGBst4M",
+      "slug": "puzzles-lib",
+      "title": "Puzzles Lib",
+      "version_id": "QSW0oJPl",
+      "version_number": "v8.1.36-1.20.1-Fabric",
+      "version_type": "release",
+      "filename": "PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/QSW0oJPl/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "sha1": "0a256fa6230f6cc22b7291e6b224769628095f5f",
+      "sha512": "3f06be6865b04be0916593f56f98a52969721b4ea059752be792ae0844201bc21df900e00629d826d1a5574beec2e4b07d1cb304bca31679d00a4165c8104178",
+      "size": 1084883,
+      "required_deps": [
+        "P7dR8mSH",
+        "ohNO6lps"
+      ]
+    },
+    "raknetify": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "5IovSY3u",
+      "slug": "raknetify",
+      "title": "Raknetify",
+      "version_id": "4kUkTS6R",
+      "version_number": "0.1.0+alpha.5.196",
+      "version_type": "alpha",
+      "filename": "raknetify-fabric-0.1.0+alpha.5.196-all.jar",
+      "url": "https://cdn.modrinth.com/data/5IovSY3u/versions/4kUkTS6R/raknetify-fabric-0.1.0%2Balpha.5.196-all.jar",
+      "sha1": "478a2cfc10beb9141f681a404e0a61449406a723",
+      "sha512": "4ef946cc940966d245a1ba02cf1fcb488617285cb19d66e6f99ad7721068eea124f21023141fa687259e42a05c42ff5a8d8a1a59bc6f1cfea0878ac42d2270ad",
+      "size": 718436,
+      "required_deps": []
+    },
+    "rhino": {
+      "layer": "L4",
+      "side": "both",
+      "project_id": "sk9knFPE",
+      "slug": "rhino",
+      "title": "Rhino",
+      "version_id": "MLIu0Tct",
+      "version_number": "2001.2.3-build.10+fabric",
+      "version_type": "release",
+      "filename": "rhino-fabric-2001.2.3-build.10.jar",
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/MLIu0Tct/rhino-fabric-2001.2.3-build.10.jar",
+      "sha1": "a1fd74cf31c0bf959803870c1ac3d918ae66fc1e",
+      "sha512": "5f43ca1a3d8b1e287fe177a324e8a3768235b1a07c4f0a05a87d3fe2285e0ec9a87a093b714e17a30100fe48f84f4edc32adcaa51d1f9aede1c3d89621a3cb8d",
+      "size": 1743587,
+      "required_deps": []
+    },
+    "scribble": {
       "layer": "L0",
       "side": "client",
-      "project_id": "Bh37bMuy",
-      "slug": "reeses-sodium-options",
-      "title": "Reese's Sodium Options",
-      "version_id": "Rc9pkPug",
-      "version_number": "mc1.20.1-1.7.2",
+      "project_id": "yXAvIk0x",
+      "slug": "scribble",
+      "title": "Scribble",
+      "version_id": "JfU9T1bG",
+      "version_number": "1.5.1+mc1.20.1-fabric",
       "version_type": "release",
-      "filename": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
-      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Rc9pkPug/reeses_sodium_options-1.7.2%2Bmc1.20.1-build.101.jar",
-      "sha1": "206f1b01b99ac3df99ddd84ed96b466a8700412d",
-      "sha512": "efb5eab3caea346f9d13ea7c73e856f286bba1c87508c7250deada7bf4e9ad179a12e9861f61145d5c9578d88f740abf19c564f14579aac5da1f46bf6f086977",
-      "size": 77304,
+      "filename": "Scribble-1.5.1+mc1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/yXAvIk0x/versions/JfU9T1bG/Scribble-1.5.1%2Bmc1.20.1-fabric.jar",
+      "sha1": "7f8101b48a56dfba74e6fd73ad2c92e428f04009",
+      "sha512": "3364969613c36795f4b0c7c03efc694c4b399736b4fd9ef4c8a8944ec361719b7c66e3c8f3804263a2ec62662b7bb98b932ca40e0029d3fbd6ea797b59fa4ca5",
+      "size": 163653,
+      "required_deps": []
+    },
+    "searchables": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "fuuu3xnx",
+      "slug": "searchables",
+      "title": "Searchables",
+      "version_id": "eh4IBlu2",
+      "version_number": "1.0.3",
+      "version_type": "release",
+      "filename": "Searchables-fabric-1.20.1-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/eh4IBlu2/Searchables-fabric-1.20.1-1.0.3.jar",
+      "sha1": "d7cbd06088a90f8adfd4bb9a99d1c256bcdf22a1",
+      "sha512": "94a44b9ad58507a28ffb6e1a48b28b23740d4192c5511012b0eb8db33360200232ec84ceba121368fa3e54d1b845458434950ad1f6702d0e8ad5746843480bf3",
+      "size": 80283,
       "required_deps": [
-        "AANobbMI"
+        "P7dR8mSH"
+      ]
+    },
+    "show-me-your-skin": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "bD7YqcA3",
+      "slug": "show-me-your-skin",
+      "title": "Show Me Your Skin!",
+      "version_id": "acq6mVBP",
+      "version_number": "1.9.0+1.20",
+      "version_type": "release",
+      "filename": "show-me-your-skin-1.9.0+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/bD7YqcA3/versions/acq6mVBP/show-me-your-skin-1.9.0%2B1.20.jar",
+      "sha1": "f924bf37084ddb6db777c99893c04bd79ed0139c",
+      "sha512": "5ff9b94196a1a39b06e62fd4b4108ea31a908cb66a5dd381880e4724ebb403754ec34479e1613f23d4b97b5ed51d126a8de407bb199dbc17f9eec6bd85b19a58",
+      "size": 262295,
+      "required_deps": [
+        "IwCkru1D",
+        "P7dR8mSH"
+      ]
+    },
+    "slate-works": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "3DnSSjl3",
+      "slug": "slate-works",
+      "title": "Slate Works",
+      "version_id": "HGLZd9MI",
+      "version_number": "2.4.0",
+      "version_type": "release",
+      "filename": "Slate_Work-2.4.0.jar",
+      "url": "https://cdn.modrinth.com/data/3DnSSjl3/versions/HGLZd9MI/Slate_Work-2.4.0.jar",
+      "sha1": "744fdafaa3e9a7c6dc4db967cd37c3f50643ede2",
+      "sha512": "70f07139542cb4aae12ce84adbe8deeaa596e83b0c45b15cd0284c340b4792d3ffe402404b8fb4ebef37cc95ddcfafff3cbb3ee14ee819112225a3f11045b3d7",
+      "size": 595675,
+      "required_deps": [
+        "nTW3yKrm",
+        "P7dR8mSH",
+        "Jmt7p37B"
       ]
     },
     "sodium": {
@@ -765,65 +2015,7 @@
       "size": 971552,
       "required_deps": []
     },
-    "sodium-extra": {
-      "layer": "L0",
-      "side": "client",
-      "project_id": "PtjYWJkn",
-      "slug": "sodium-extra",
-      "title": "Sodium Extra",
-      "version_id": "mDbF0LZT",
-      "version_number": "mc1.20.1-0.5.9",
-      "version_type": "release",
-      "filename": "sodium-extra-0.5.9+mc1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/mDbF0LZT/sodium-extra-0.5.9%2Bmc1.20.1.jar",
-      "sha1": "0f97ec3f395b223848a63573b1a46cbecf97f19f",
-      "sha512": "c47b765f8e062ca7e3471fe5e74aabdf56160d5b67b64dfcca8c177ede914715097ae4e94defe2a6b02bf86ccba1e7bf471073c71bb126e51adf21e54c5864e3",
-      "size": 370701,
-      "required_deps": [
-        "AANobbMI",
-        "P7dR8mSH"
-      ]
-    },
-    "sodiumdynamiclights": {
-      "layer": "L0",
-      "side": "client",
-      "project_id": "PxQSWIcD",
-      "slug": "sodium-dynamic-lights",
-      "title": "Sodium Dynamic Lights",
-      "version_id": "EYnKyLWV",
-      "version_number": "fabric-1.20.1-1.0.10",
-      "version_type": "release",
-      "filename": "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
-      "sha1": "096c8946aee20df4fd78aa89882f6e3eb08b7982",
-      "sha512": "3372e745f56d9958d276fd07afe4e15ebc795c99a81e40233622499f5db1248d13d6b20933b331b74cfc388a7ffe109dfc982fd55e886ca8acae3d486c3428f5",
-      "size": 652650,
-      "required_deps": [
-        "AANobbMI",
-        "Es5v4eyq",
-        "P7dR8mSH"
-      ]
-    },
-    "sodiumoptionsapi": {
-      "layer": "L0",
-      "side": "client",
-      "project_id": "Es5v4eyq",
-      "slug": "sodium-options-api",
-      "title": "Sodium Options API",
-      "version_id": "nww69hqs",
-      "version_number": "fabric-1.20.1-1.0.10",
-      "version_type": "release",
-      "filename": "sodiumoptionsapi-fabric-1.0.10-1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/nww69hqs/sodiumoptionsapi-fabric-1.0.10-1.20.1.jar",
-      "sha1": "dc188678ffaceacf6d03a2d693af9a2ac4ed69f5",
-      "sha512": "0e14428925aa6dfe6539d59c1181b73904c83dd17e67965df331a429a5dfe7a0df415d40e2f88971d6cda12f76bf2948447805adac45c3de0c671daaca2b905b",
-      "size": 657853,
-      "required_deps": [
-        "P7dR8mSH",
-        "AANobbMI"
-      ]
-    },
-    "sophisticatedbackpacks": {
+    "sophisticated-backpacks-unoffical-fabric-port": {
       "layer": "L0",
       "side": "both",
       "project_id": "ouNrBQtq",
@@ -838,12 +2030,12 @@
       "sha512": "651a6121533e5693c26bde85141339cb89b5cfee5a750d67cbdad12a97a51ec8a0a3b3b59845afe9013b477fce9570f80ae0047e1c7054f458bc9c1b93ef748c",
       "size": 986101,
       "required_deps": [
+        "P7dR8mSH",
         "9jxwkYQL",
-        "ohNO6lps",
-        "P7dR8mSH"
+        "ohNO6lps"
       ]
     },
-    "sophisticatedcore": {
+    "sophisticated-core-unofficial-fabric-port": {
       "layer": "L0",
       "side": "both",
       "project_id": "9jxwkYQL",
@@ -862,41 +2054,128 @@
         "ohNO6lps"
       ]
     },
-    "storagedrawers": {
+    "spark": {
       "layer": "L0",
       "side": "both",
-      "project_id": "guitPqEi",
-      "slug": "storagedrawers",
-      "title": "Storage Drawers",
-      "version_id": "3mlsEz6g",
-      "version_number": "1.20.1-12.15.1",
+      "project_id": "l6YH9Als",
+      "slug": "spark",
+      "title": "spark",
+      "version_id": "XGW2fviP",
+      "version_number": "1.10.53-fabric",
       "version_type": "release",
-      "filename": "StorageDrawers-fabric-1.20.1-12.15.1.jar",
-      "url": "https://cdn.modrinth.com/data/guitPqEi/versions/3mlsEz6g/StorageDrawers-fabric-1.20.1-12.15.1.jar",
-      "sha1": "a02316c1f11fc6b5eb9dadb930d2513fcd6a7988",
-      "sha512": "7e44b1db1d4d6ac545580611ba3f76e0beee456041f0a15900b04d1887f7e3041f989a2f90300942195f74a8e75724f57c4fee12bbfeb3bd4875af64c1d67550",
-      "size": 1193261,
+      "filename": "spark-1.10.53-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/XGW2fviP/spark-1.10.53-fabric.jar",
+      "sha1": "252de323db10d2b49ef74f8e7a6a5c72929be140",
+      "sha512": "ce6e8f7071bb37369ad3e90d844926b424e82d0fe0ffd0db7058abddc9cfcdd594e145c9395677ad70ec532f3da0b23b6862d1f1c20f7600263c215abb4fcea7",
+      "size": 3082974,
+      "required_deps": []
+    },
+    "spuds-shops": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "sHFbDnFN",
+      "slug": "spuds-shops",
+      "title": "Spud's shops",
+      "version_id": "f91KA8pP",
+      "version_number": "1.9.0",
+      "version_type": "release",
+      "filename": "spuds-shops-1.20.1-1.9.0.jar",
+      "url": "https://cdn.modrinth.com/data/sHFbDnFN/versions/f91KA8pP/spuds-shops-1.20.1-1.9.0.jar",
+      "sha1": "cb9749dad51f17ef5319ed5aaee5392954d353f5",
+      "sha512": "59080e35e576b824d60c3e0d9351707bb01da8c73dc1ac605d09dfe050d5ca2b5bc53d291d5f805a30af4991ba88441e17bd1a1bd13b138b3c361f2ab0d0ce15",
+      "size": 827009,
       "required_deps": [
         "P7dR8mSH"
       ]
     },
-    "trinkets": {
+    "supplementaries": {
       "layer": "L0",
       "side": "both",
-      "project_id": "5aaWibi9",
-      "slug": "trinkets",
-      "title": "Trinkets",
-      "version_id": "AHxQGtuC",
-      "version_number": "3.7.2",
+      "project_id": "fFEIiSDQ",
+      "slug": "supplementaries",
+      "title": "Supplementaries",
+      "version_id": "EyaXbzzW",
+      "version_number": "1.20-3.1.45-fabric",
       "version_type": "release",
-      "filename": "trinkets-3.7.2.jar",
-      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/AHxQGtuC/trinkets-3.7.2.jar",
-      "sha1": "d58cc8759587f03f320f188972ca66baa788d008",
-      "sha512": "bedf97c87c5e556416410267108ad358b32806448be24ef8ae1a79ac63b78b48b9c851c00c845b8aedfc7805601385420716b9e65326fdab21340e8ba3cc4274",
-      "size": 238532,
+      "filename": "supplementaries-1.20-3.1.45-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/EyaXbzzW/supplementaries-1.20-3.1.45-fabric.jar",
+      "sha1": "516b139c3ff9a06669546ae073d0e82c60c9f5b2",
+      "sha512": "9838316b124d83be437b8b787c829e1e3038fc347bb1fbdbfcb2628801178eecb5488d76f1a9cef096fffea682422c795864df338f1b608bc140faacec8d4451",
+      "size": 13513083,
+      "required_deps": [
+        "P7dR8mSH",
+        "twkfQtEc"
+      ]
+    },
+    "switchy": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "ss0QuCRx",
+      "slug": "switchy",
+      "title": "Switchy",
+      "version_id": "LtiOTgYV",
+      "version_number": "3.7.1+1.20",
+      "version_type": "release",
+      "filename": "switchy-3.7.1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/ss0QuCRx/versions/LtiOTgYV/switchy-3.7.1%2B1.20.jar",
+      "sha1": "5ecd66b4e8940e01ddc6229010f0d75df69aa6c6",
+      "sha512": "7d6d3ac3196a0971f167616ec5a9df9712746da4976f2d475643b1fc8055c30e129f8f4d4c15839b4968890ed140cef136884748adefc88c5aaabdb5094b8f94",
+      "size": 433724,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "tooltipfix": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "2RKFTmiB",
+      "slug": "tooltipfix",
+      "title": "ToolTipFix",
+      "version_id": "B2L4LeMV",
+      "version_number": "1.1.1-1.20",
+      "version_type": "release",
+      "filename": "tooltipfix-1.1.1-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/2RKFTmiB/versions/B2L4LeMV/tooltipfix-1.1.1-1.20.jar",
+      "sha1": "de704792c691e3d19316c87c21c9ad2bee6c66c3",
+      "sha512": "75d85a093487ddd8c405cf7f8ce83cb3418ff7c2d3e6bf5aa38554d8bcf0ea45c87c88f3463a924e9cc8b5931d8b64f7be173efbd48ea7a0c150db95e1408f51",
+      "size": 12432,
       "required_deps": []
     },
-    "xaerominimap": {
+    "vmp-fabric": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "wnEe9KBa",
+      "slug": "vmp-fabric",
+      "title": "Very Many Players (Fabric)",
+      "version_id": "sV8lIBhJ",
+      "version_number": "0.2.0+beta.7.102+1.20.1",
+      "version_type": "alpha",
+      "filename": "vmp-fabric-mc1.20.1-0.2.0+beta.7.102-all.jar",
+      "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/sV8lIBhJ/vmp-fabric-mc1.20.1-0.2.0%2Bbeta.7.102-all.jar",
+      "sha1": "46e896cabf7813275413c97e6dd2f48ef534057d",
+      "sha512": "38ba14d870ddbcef233c9baa399005aaccde95d7b77175aa3a795eb9fed1086492b4ac5c6bbc05909dd76dce1b19b5c26613585161c2f3d20f2494beb8b23fe4",
+      "size": 487043,
+      "required_deps": []
+    },
+    "void-cubes": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "g3kbmxGH",
+      "slug": "void-cubes",
+      "title": "Void Cubes",
+      "version_id": "kFGvegsR",
+      "version_number": "1.3.0",
+      "version_type": "release",
+      "filename": "VoidCubes-1.3.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/g3kbmxGH/versions/kFGvegsR/VoidCubes-1.3.0-fabric.jar",
+      "sha1": "1d320d4c2679340a35a31a5b307ff414ba459c84",
+      "sha512": "0c8472341d9bf3d3fd70872cfb21e79f64f4c359c6483125ba6781e6f1c6444b6f66a701376f5bf1de9db6d98ec82d630cb887a605f52e8383e338360ffbf7b8",
+      "size": 32584,
+      "required_deps": [
+        "lhGA9TYQ"
+      ]
+    },
+    "xaeros-minimap": {
       "layer": "L0",
       "side": "client",
       "project_id": "1bokaNcj",
@@ -914,7 +2193,7 @@
         "P7dR8mSH"
       ]
     },
-    "xaeroworldmap": {
+    "xaeros-world-map": {
       "layer": "L0",
       "side": "client",
       "project_id": "NcUtCpym",
@@ -930,6 +2209,42 @@
       "size": 1451783,
       "required_deps": [
         "P7dR8mSH"
+      ]
+    },
+    "yacl": {
+      "layer": "L0",
+      "side": "both",
+      "project_id": "1eAoo2KR",
+      "slug": "yacl",
+      "title": "YetAnotherConfigLib (YACL)",
+      "version_id": "dvS5DjUA",
+      "version_number": "3.6.6+1.20.1-fabric",
+      "version_type": "release",
+      "filename": "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/dvS5DjUA/yet_another_config_lib_v3-3.6.6%2B1.20.1-fabric.jar",
+      "sha1": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55",
+      "sha512": "20f282b3cdaec7c83a96840edb756336677c5816ed943145022f1ce1eafac0c9aa7c621939e15abe6f4309626738bc56d3d1b8434f5175d22e7409108630b02b",
+      "size": 1294234,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "yaha": {
+      "layer": "L2",
+      "side": "both",
+      "project_id": "Bqci4HwY",
+      "slug": "yaha",
+      "title": "Yet Another Hex Addon",
+      "version_id": "Y3drbKYA",
+      "version_number": "0.4.2",
+      "version_type": "release",
+      "filename": "YAHA-0.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/Bqci4HwY/versions/Y3drbKYA/YAHA-0.4.2.jar",
+      "sha1": "ac758b381fc414215723ba8c1a7311bce3dafe94",
+      "sha512": "a2138d23c394429417a1bc341fe4bbe1770be14ded13f0207f48257de69de11a026ead5f78f9b0eac6387c35aa5095f643dc1220e25d211000ac8ecf115b2d58",
+      "size": 286468,
+      "required_deps": [
+        "nTW3yKrm"
       ]
     }
   }

@@ -1,13 +1,13 @@
 name = "HexOverpowered"
-filename = "HexOverpowered-fabric-1.20.1-0.12.3.jar"
+filename = "HexOverpowered-fabric-1.20.1-0.12.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PkhtCPsD/versions/Hm3DhE1B/HexOverpowered-fabric-1.20.1-0.12.3.jar"
+url = "https://cdn.modrinth.com/data/PkhtCPsD/versions/kCyKa1vj/HexOverpowered-fabric-1.20.1-0.12.4.jar"
 hash-format = "sha512"
-hash = "783c0404044e49d1a4591fb06211e0e256a82a7c06ed01b90fb8168cf2769295e19f034f0068295e7049cd4f9cd808f524ad572fb8956b5382980fec6958b601"
+hash = "f7fcb8481ebc1d0a90c9e4d497e6003f4ed92b7aab47a68b3c843a7c40136ec5a0db85125ec07e4538add41893eca661af0d7a877c133c5c590c8a903d137938"
 
 [update]
 [update.modrinth]
 mod-id = "PkhtCPsD"
-version = "Hm3DhE1B"
+version = "kCyKa1vj"

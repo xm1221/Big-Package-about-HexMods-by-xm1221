@@ -49,6 +49,11 @@ def build_client_mrpack(
     out_path: pathlib.Path,
     include_global_packs: bool,
 ) -> pathlib.Path:
+    allowed_local_jars = {
+        entry["filename"]
+        for _, entry in selected
+        if entry.get("source") in ("local", "override-temp") and entry.get("filename")
+    }
     files: list[dict[str, Any]] = []
     for mid, entry in selected:
         if entry.get("source") != "modrinth":
@@ -74,7 +79,7 @@ def build_client_mrpack(
         "game": "minecraft",
         "versionId": meta["pack_version"],
         "name": meta["pack_name"],
-        "summary": f"Hex Casting {meta['hexcasting']} Layered Pack ({meta['mc']} Fabric)",
+        "summary": f"Hex Casting {meta['hexcasting']} Pack ({meta['mc']} Fabric {meta['fabric_loader']})",
         "dependencies": {
             "minecraft": meta["mc"],
             "fabric-loader": meta["fabric_loader"],
@@ -90,11 +95,13 @@ def build_client_mrpack(
                 if not p.is_file() or p.name.endswith(".local.jar"):
                     continue
                 rel = p.relative_to(OVERRIDES_DIR).as_posix()
-                if not include_global_packs and rel.startswith("global_packs/"):
+                if rel.startswith("mods/") and p.name not in allowed_local_jars:
+                    continue
+                if not include_global_packs and (rel.startswith("global_packs/") or rel.startswith("kubejs/")):
                     continue
                 zout.write(p, f"overrides/{rel}")
 
-    print(f"[CLIENT] Built {out_path} ({len(files)} mods)")
+    print(f"[CLIENT] Built {out_path} ({len(files)} Modrinth + {len(allowed_local_jars)} local mods)")
     return out_path
 
 
@@ -121,6 +128,11 @@ def build_server_zip(
 ) -> pathlib.Path:
     server_mods = [(mid, entry) for mid, entry in selected if entry["side"] in ("both", "server")]
     excluded_client = [mid for mid, entry in selected if entry["side"] == "client"]
+    server_local_jars = {
+        entry["filename"]
+        for _, entry in server_mods
+        if entry.get("source") in ("local", "override-temp") and entry.get("filename")
+    }
 
     manifest_obj = {
         "name": meta["pack_name"],
@@ -132,6 +144,7 @@ def build_server_zip(
             {
                 "id": mid,
                 "layer": entry["layer"],
+                "source": entry["source"],
                 "filename": lock_mods[mid]["filename"],
                 "url": lock_mods[mid]["url"],
                 "sha512": lock_mods[mid]["sha512"],
@@ -139,6 +152,7 @@ def build_server_zip(
             for mid, entry in server_mods
             if entry.get("source") == "modrinth"
         ],
+        "local_server_jars": sorted(server_local_jars),
         "excluded_client_only": excluded_client,
     }
 
@@ -152,7 +166,15 @@ def build_server_zip(
                 rel = p.relative_to(OVERRIDES_DIR).as_posix()
                 if rel.startswith("config/"):
                     zout.write(p, rel)
-                elif include_global_packs and rel.startswith("global_packs/required_data/"):
+                elif rel.startswith("mods/") and p.name in server_local_jars:
+                    zout.write(p, rel)
+                elif include_global_packs and (
+                    rel.startswith("global_packs/required_data/")
+                    or rel.startswith("kubejs/server_scripts/")
+                    or rel.startswith("kubejs/startup_scripts/")
+                    or rel.startswith("kubejs/data/")
+                    or rel.startswith("kubejs/config/")
+                ):
                     zout.write(p, rel)
 
         if download_jars:
@@ -165,7 +187,8 @@ def build_server_zip(
 
     print(
         f"[SERVER] Built {out_path} "
-        f"({len(server_mods)} server mods, {len(excluded_client)} client-only excluded, jars={download_jars})"
+        f"({len(server_mods)} server mods incl. {len(server_local_jars)} local jars, "
+        f"{len(excluded_client)} client-only excluded, jars={download_jars})"
     )
     return out_path
 
@@ -177,16 +200,17 @@ def write_modlist_md(
     dest: pathlib.Path,
 ) -> None:
     layer_titles = {
-        "L0": "L0 底座层（运行时 / Hex Casting / 性能与 QoL / 轻量仓储）",
-        "L1": "L1 写咒工作流、引导与表现力层",
-        "L2": "L2 正式内容与轻量便利/美观扩展层",
+        "L0": "L0 底座层（运行时 / Hex Casting / 性能与 QoL / 功能与装饰）",
+        "L1": "L1 写咒工作流、引导与修复层",
+        "L2": "L2 正式内容与咒法附属扩展层",
         "L3": "L3 高强度 / 超模平衡敏感层",
-        "L4": "L4 胶水与全局调优层",
+        "L4": "L4 胶水与汉化资源层",
     }
     lines = [
         f"# {meta['pack_name']} — 分层模组清单 ({meta['pack_version']})",
         "",
         f"- Minecraft: `{meta['mc']}` · Fabric Loader: `{meta['fabric_loader']}` · Hex Casting: `{meta['hexcasting']}` · Java: `{meta['java']}`",
+        f"- 自动更新源: `https://{meta['pack_domain']}/pack/pack.toml`",
         "",
     ]
     for layer in VALID_LAYERS:
@@ -194,22 +218,27 @@ def write_modlist_md(
             (mid, e) for mid, e in sorted(mods.items())
             if e["layer"] == layer and e["status"] == "active"
         ]
+        if not active_in_layer:
+            continue
         lines.append(f"## {layer_titles[layer]} ({len(active_in_layer)})")
         lines.append("")
-        lines.append("| ID | 名称 | 端侧 | 版本 | 说明 |")
-        lines.append("|---|---|---|---|---|")
+        lines.append("| ID | 名称 | 来源 | 端侧 | 版本 | 说明 |")
+        lines.append("|---|---|---|---|---|---|")
         for mid, entry in active_in_layer:
-            lentry = lock_mods.get(mid, {})
-            title = lentry.get("title", mid)
-            ver = lentry.get("version_number", "-")
+            if entry["source"] == "modrinth":
+                lentry = lock_mods.get(mid, {})
+                title = lentry.get("title", mid)
+                ver = lentry.get("version_number", "-")
+                src = "modrinth"
+            else:
+                title = entry.get("title", mid)
+                ver = entry.get("version", "-")
+                src = entry["source"]
             note = entry.get("note", "")
-            lines.append(f"| `{mid}` | {title} | `{entry['side']}` | `{ver}` | {note} |")
+            lines.append(f"| `{mid}` | {title} | `{src}` | `{entry['side']}` | `{ver}` | {note} |")
         lines.append("")
 
-    pending = [
-        (mid, e) for mid, e in sorted(mods.items())
-        if e["status"] != "active"
-    ]
+    pending = [(mid, e) for mid, e in sorted(mods.items()) if e["status"] != "active"]
     if pending:
         lines.append(f"## 待发布 / 待作者确认清单 ({len(pending)})")
         lines.append("")

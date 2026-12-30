@@ -1,0 +1,13 @@
+name = "MapSyncer-for-XaeroWorldmap"
+filename = "mapsyncer-1.0.5-fabric-1.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AW5A8Q2T/versions/aTUUAdUg/mapsyncer-1.0.5-fabric-1.20.jar"
+hash-format = "sha512"
+hash = "d54876be4f19188cf2694c58d8bf5c68c24bca982228bb1abca34642f40c2b9350a3f6d9195c9f799450183253a38f69e6e1d54287a06ed233c4e91709824b69"
+
+[update]
+[update.modrinth]
+mod-id = "AW5A8Q2T"
+version = "aTUUAdUg"

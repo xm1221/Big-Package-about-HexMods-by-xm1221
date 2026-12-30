@@ -1,13 +1,13 @@
 name = "Hexpose"
-filename = "hexpose-3.0.0.jar"
+filename = "hexpose-1.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/VWvaiZqR/versions/GQmltZO5/hexpose-3.0.0.jar"
+url = "https://cdn.modrinth.com/data/VWvaiZqR/versions/o34yY7Me/hexpose-1.0.0.jar"
 hash-format = "sha512"
-hash = "b873b5a260b00145115f94973baa7390a35fde4ffa1ce1b24af7008a94f7bada83536b594df05372c0ed139cb5f003ef076578007defeba1396192784dc996fa"
+hash = "a1c6b9c4ff12d7e294cbfc508a1b93f0d70a76b068a36038a165c29afc20dec75343a1286d2ab8d5b935f3b00362bb9f159bcda5ed800c3e61939a5f492674a4"
 
 [update]
 [update.modrinth]
 mod-id = "VWvaiZqR"
-version = "GQmltZO5"
+version = "o34yY7Me"

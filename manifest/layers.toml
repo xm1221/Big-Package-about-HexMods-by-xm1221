@@ -1,15 +1,7 @@
-# Hex BigPack v2.0 — Layered Mod Manifest (Single Source of Truth)
+# Hex BigPack Layered Mod Manifest (Single Source of Truth)
+# Rebased onto: [大包-1230]xm1221's BigPack 1.20.1-Fabric 0.20.1.mrpack
 #
-# Valid fields per [mods.<id>]:
-#   layer       = "L0" | "L1" | "L2" | "L3" | "L4"
-#   side        = "both" | "client" | "server"
-#   source      = "modrinth" | "github" | "override-temp"
-#   status      = "active" | "pending-publish" | "pending-author" | "watch"
-#   modrinth_id = "<project_id_or_slug>"   # required when source = "modrinth" and status = "active"
-#   version_id  = "<pinned_version_id>"    # optional pin; otherwise latest 1.20.1 fabric
-#   first_party = true | false             # optional (default false)
-#   requires    = ["<mod_id>", ...]        # optional internal manifest dependency check
-#   note        = "..."
+# Valid source values: modrinth | github | local | override-temp
 
 [meta]
 mc = "1.20.1"
@@ -17,18 +9,291 @@ fabric_loader = "0.20.1"
 hexcasting = "0.11.4"
 java = 17
 pack_name = "小咩的咒法学大包"
-pack_version = "2.0.0-alpha.1"
+pack_version = "2.0.0-rc.1"
 author = "xm1221"
+pack_domain = "pack.xm1221.cn"
+unsup_version = "1.3.0"
 
 # ============================================================================
-# L0: 底座层 (运行时 / Hex Casting 0.11.4 / 性能与 QoL / 轻量仓储)
+# L0: 底座层 (运行时 / Hex Casting 0.11.4 / 性能与 QoL / 功能与装饰) (97)
 # ============================================================================
+
+[mods.accessories]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "jtmvUHXj"
+version_id = "mee7rWXz"
+status = "active"
+note = "Accessories"
+
+[mods.accessories-tc-layer]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "TkWgV1AW"
+version_id = "dfzKbUiE"
+status = "active"
+note = "[Deprecated] Trinkets Compat Layer for Accessories"
+
+[mods.amendments]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "6iTJugQR"
+version_id = "Rk9Vg3PM"
+status = "active"
+note = "Amendments"
+
+[mods.appleskin]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "EsAfCjCV"
+version_id = "N5XeV21r"
+status = "active"
+note = "AppleSkin"
+
+[mods.architectury-api]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "lhGA9TYQ"
+version_id = "WbL7MStR"
+status = "active"
+note = "Architectury API"
+
+[mods.artifacts]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "P0Mu4wcQ"
+version_id = "txBP6ArM"
+status = "active"
+note = "Artifacts"
+
+[mods.auth-me]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "yjgIrBjZ"
+version_id = "RiTU8rGC"
+status = "active"
+note = "Auth Me"
+
+[mods.better-combat]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "5sy6g3kz"
+version_id = "OtwNg4r4"
+status = "active"
+note = "Better Combat"
+
+[mods.blaha-replushed]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "5bb5rG4b"
+version_id = "ngQ9TZY1"
+status = "active"
+note = "Blahaj - Replushed"
+
+[mods.bulletin-board]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "AiU6nVGw"
+version_id = "ItzoWI6f"
+status = "active"
+note = "Bulletin Board"
+
+[mods.cardinal-components-api]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "K01OU20C"
+version_id = "Ielhod3p"
+status = "active"
+note = "Cardinal Components API"
+
+[mods.carpet]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "TQTTVgYE"
+version_id = "K0Wj117C"
+status = "active"
+note = "Carpet"
+
+[mods.cc-tweaked]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "gu7yAYhd"
+version_id = "DCpeBuaj"
+status = "active"
+note = "CC: Tweaked"
+
+[mods.chat-heads]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "Wb5oqrBJ"
+version_id = "nZ2Esof8"
+status = "active"
+note = "Chat Heads"
+
+[mods.chunky]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "fALzjamp"
+version_id = "NHWYq9at"
+status = "active"
+note = "Chunky"
+
+[mods.chunkyborder]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "s86X568j"
+version_id = "74w5ono0"
+status = "active"
+note = "Chunky Border"
+
+[mods.cicada]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "IwCkru1D"
+version_id = "BWXjXtWI"
+status = "active"
+note = "CICADA"
+
+[mods.cloth-config]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "9s6osm5g"
+version_id = "skiAGc3N"
+status = "active"
+note = "Cloth Config API"
+
+[mods.configurable]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "lGffrQ3O"
+version_id = "Hqxe5vgj"
+status = "active"
+note = "Configurable"
+
+[mods.controlling]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "xv94TkTM"
+version_id = "6ipZLQSK"
+status = "active"
+note = "Controlling"
+
+[mods.craterlib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "Nn8Wasaq"
+version_id = "hNb7qBWi"
+status = "active"
+note = "CraterLib"
+
+[mods.curios-media-holder]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "A7vBsE7N"
+version_id = "hlBqQv5K"
+status = "active"
+note = "Curios/Trinkets Media Holder"
+
+[mods.dimension-leak-fix]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "nT8BgIrU"
+version_id = "zwGmHmyC"
+status = "active"
+note = "Dimension Leak Fix"
+
+[mods.ducky-periphs]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "l2IpK3Ji"
+version_id = "FYDI2Gut"
+status = "active"
+note = "Ducky Peripherals"
+
+[mods.easy-shulker-boxes]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "gA5euN8S"
+version_id = "4lqXxnhw"
+status = "active"
+note = "Easy Shulker Boxes"
+
+[mods.eating-animation]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "rUgZvGzi"
+version_id = "AqXSvu6M"
+status = "active"
+note = "Eating Animation"
+
+[mods.emi]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "fRiHVvU7"
+version_id = "YbXDHf8W"
+status = "active"
+note = "EMI"
+
+[mods.emi-loot]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "qbbO7Jns"
+version_id = "ReMcDZZO"
+status = "active"
+note = "EMI Loot"
+
+[mods.emi-ores]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "sG4TqDb8"
+version_id = "MFaIVu0T"
+status = "active"
+note = "EMI Ores"
+
+[mods.emitrades]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "j2HhbEE7"
+version_id = "kWMqVWTm"
+status = "active"
+note = "EMI Trades"
 
 [mods.fabric-api]
 layer = "L0"
 side = "both"
 source = "modrinth"
 modrinth_id = "P7dR8mSH"
+version_id = "yrEIcolH"
 status = "active"
 note = "Fabric API"
 
@@ -37,471 +302,971 @@ layer = "L0"
 side = "both"
 source = "modrinth"
 modrinth_id = "Ha28R6CL"
+version_id = "5gm6MHc3"
 status = "active"
 note = "Fabric Language Kotlin"
 
-[mods.architectury]
+[mods.fabrictailor]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "lhGA9TYQ"
+modrinth_id = "g8w1NapE"
+version_id = "MNgY2xFj"
 status = "active"
-note = "Architectury API"
+note = "Fabric Tailor"
 
-[mods.cloth-config]
+[mods.farmers-delight-refabricated]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "9s6osm5g"
+modrinth_id = "7vxePowz"
+version_id = "wz7CT6s9"
 status = "active"
-note = "Cloth Config API"
+note = "Farmer's Delight Refabricated"
 
-[mods.cardinal-components-api]
+[mods.female-gender]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "K01OU20C"
+modrinth_id = "bcOsQHnC"
+version_id = "nYZ0oktX"
 status = "active"
-note = "Hex Casting & 附属核心组件前置"
+note = "Female Gender Mod"
 
-[mods.paucal]
+[mods.forge-config-api-port]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "TZo2wHFe"
+modrinth_id = "ohNO6lps"
+version_id = "HvR3IdRE"
 status = "active"
-note = "Hex Casting 前置"
+note = "Forge Config API Port"
 
-[mods.patchouli]
+[mods.fps-reducer]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "iZ10HXDj"
+version_id = "i4klNdvx"
+status = "active"
+note = "FPS Reducer"
+
+[mods.framework]
+layer = "L0"
+side = "both"
+source = "local"
+title = "Framework"
+version = "0.8.0"
+filename = "framework-fabric-1.20.1-0.8.0.jar"
+sha256 = "fb35570ec10ad863a391c3da969d2555f72bb75aa02fc0d12c504f7362a00f7a"
+size = 1496155
+status = "active"
+note = "Mighty Mail 前置库（本地静态托管）"
+
+[mods.fzzy-config]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "nU0bVIaL"
+modrinth_id = "hYykXjDp"
+version_id = "JHYH0fYB"
 status = "active"
-note = "Hexxy 之书手册前置"
+note = "Fzzy Config"
+
+[mods.geckolib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "8BmcQJ2H"
+version_id = "rt5We1KU"
+status = "active"
+note = "Geckolib"
+
+[mods.glowcase]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "HPdKhYvx"
+version_id = "SDmym7mA"
+status = "active"
+note = "Glowcase"
+
+[mods.heartxxy]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "lVNwdGbL"
+version_id = "iBcjaQ2F"
+status = "active"
+note = "Heartxxy"
+
+[mods.hex-casting]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "nTW3yKrm"
+version_id = "d1pTywTc"
+status = "active"
+note = "Hex Casting"
+
+[mods.hexintent]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "4G64Rm66"
+version_id = "iuIrw7Ou"
+status = "active"
+note = "HexIntent"
+
+[mods.hextended-staves]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "mvESKiJR"
+version_id = "l6et8gII"
+status = "active"
+note = "Hextended Staves"
+
+[mods.hextra-patterns]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "WMchsbC8"
+version_id = "RNm0EG5M"
+status = "active"
+note = "Hextra Patterns"
+
+[mods.ichunutil]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "W6ROj0Hl"
+version_id = "JjEWQx5u"
+status = "active"
+note = "iChunUtil"
+
+[mods.immersive-melodies]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "TaSmHw8V"
+version_id = "tE8gKXId"
+status = "active"
+note = "Immersive Melodies"
+
+[mods.indium]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "Orvt0mRa"
+version_id = "nQHYSjxO"
+status = "active"
+note = "Indium"
 
 [mods.inline]
 layer = "L0"
 side = "both"
 source = "modrinth"
 modrinth_id = "fin1PX4m"
+version_id = "n7VmkBLu"
 status = "active"
-note = "Hex Casting 行内图案渲染前置"
-
-[mods.forgeconfigapiport]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "ohNO6lps"
-status = "active"
-note = "部分多端/移植模组配置前置"
-
-[mods.trinkets]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "5aaWibi9"
-status = "active"
-note = "饰品栏支持"
-
-[mods.hexcasting]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "nTW3yKrm"
-status = "active"
-note = "咒法学本体 (0.11.4)"
-
-[mods.mielib]
-layer = "L0"
-side = "both"
-source = "modrinth"
-first_party = true
-status = "pending-publish"
-note = "待上架 Modrinth (>=0.0.3)；四款已上架自研模组均硬依赖 mielib"
-
-[mods.ferritecore]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "uXXizFIs"
-status = "active"
-note = "内存占用优化"
-
-[mods.sodium]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "AANobbMI"
-status = "active"
-note = "客户端渲染优化"
+note = "Inline"
 
 [mods.iris]
 layer = "L0"
 side = "client"
 source = "modrinth"
 modrinth_id = "YL57xq9U"
+version_id = "s5eFLITc"
 status = "active"
-note = "光影支持"
-
-[mods.reeses-sodium-options]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "Bh37bMuy"
-status = "active"
-note = "Sodium 设置界面优化"
-
-[mods.sodium-extra]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "PtjYWJkn"
-status = "active"
-note = "Sodium 扩展选项"
-
-[mods.sodiumdynamiclights]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "PxQSWIcD"
-status = "active"
-note = "动态光源"
-
-[mods.sodiumoptionsapi]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "Es5v4eyq"
-status = "active"
-note = "SodiumOptionsAPI 前置"
-
-[mods.entityculling]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "NNAgCjsB"
-status = "active"
-note = "实体渲染剔除优化"
-
-[mods.jei]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "u6dRKJwZ"
-status = "active"
-requires = ["mezzconfig"]
-note = "配方查询"
-
-[mods.mezzconfig]
-layer = "L0"
-side = "both"
-source = "modrinth"
-modrinth_id = "7tEfOcA7"
-status = "active"
-note = "JEI 15.75+ 必需前置"
-
-[mods.jecharacters]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "I7k4B65h"
-status = "active"
-note = "JEI 拼音搜索"
+note = "Iris Shaders"
 
 [mods.jade]
 layer = "L0"
 side = "both"
 source = "modrinth"
 modrinth_id = "nvQzSEkH"
+version_id = "ahavHbAT"
 status = "active"
-note = "方块/实体信息显示"
+note = "Jade 🔍"
 
-[mods.xaerominimap]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "1bokaNcj"
-status = "active"
-note = "小地图"
-
-[mods.xaeroworldmap]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "NcUtCpym"
-status = "active"
-note = "大地图"
-
-[mods.appleskin]
+[mods.jei]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "EsAfCjCV"
+modrinth_id = "u6dRKJwZ"
+version_id = "XgC44Ayp"
 status = "active"
-note = "饱食度信息显示"
+note = "Just Enough Items (JEI)"
 
-[mods.modernkeybinding]
+[mods.jsonpatcher]
 layer = "L0"
-side = "client"
+side = "both"
 source = "modrinth"
-modrinth_id = "rQszQPD2"
+modrinth_id = "qlXnlZLG"
+version_id = "U1Q4YW9z"
 status = "active"
-note = "按键冲突与组合键优化"
+note = "JsonPatcher"
+
+[mods.krysztal-language-scala]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "Ptd0Ha1s"
+version_id = "TtrSP7tW"
+status = "active"
+note = "Krysztal's Language Scala"
+
+[mods.ldlib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "B1CBVXHX"
+version_id = "PH4Bbtlr"
+status = "active"
+note = "LDLib"
+
+[mods.lib39]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "BMsWWSPQ"
+version_id = "Y96ThKg6"
+status = "active"
+note = "Lib39"
+
+[mods.lootr]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "EltpO5cN"
+version_id = "nj1zDLc6"
+status = "active"
+note = "Lootr"
+
+[mods.mapsyncer-for-xaeroworldmap]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "AW5A8Q2T"
+version_id = "aTUUAdUg"
+status = "active"
+note = "MapSyncer-for-XaeroWorldmap"
+
+[mods.mclogs]
+layer = "L0"
+side = "server"
+source = "modrinth"
+modrinth_id = "6DdCzpTL"
+version_id = "11Br0QcY"
+status = "active"
+note = "mclo.gs"
+
+[mods.mezzconfig]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "7tEfOcA7"
+version_id = "tFSiMNBj"
+status = "active"
+note = "MezzConfig"
+
+[mods.mighty-mail]
+layer = "L0"
+side = "both"
+source = "local"
+title = "Mighty Mail"
+version = "1.1.4"
+filename = "mighty_mail-fabric-1.20.1-1.1.4.jar"
+sha256 = "6db5f9b43247e384b7f176f2e87c47cbbe0bd7cf5a3297c5f3355daff8f331b7"
+size = 199115
+status = "active"
+note = "MrCrayfish 邮筒模组（本地静态托管）"
 
 [mods.modmenu]
 layer = "L0"
 side = "client"
 source = "modrinth"
 modrinth_id = "mOgUt4GM"
+version_id = "lEkperf6"
 status = "active"
-note = "模组配置菜单"
+note = "Mod Menu"
 
-[mods.customskinloader]
-layer = "L0"
-side = "client"
-source = "modrinth"
-modrinth_id = "idMHQ4n2"
-status = "active"
-note = "自定义皮肤加载"
-
-[mods.sophisticatedcore]
+[mods.moonlight]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "9jxwkYQL"
+modrinth_id = "twkfQtEc"
+version_id = "AHGZEddk"
 status = "active"
-note = "精妙核心前置"
+note = "Moonlight Lib"
 
-[mods.sophisticatedbackpacks]
+[mods.mouse-tweaks]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "aC3cM3Vq"
+version_id = "mjuG4AYd"
+status = "active"
+note = "Mouse Tweaks"
+
+[mods.moves-the-mind]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "zKp2hKIx"
+version_id = "4jyqi29b"
+status = "active"
+note = "Moves the Mind"
+
+[mods.multiplayer-server-pause]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "RPXnAvtA"
+version_id = "QKfhDZTX"
+status = "active"
+note = "Multiplayer Server Pause"
+
+[mods.no-chat-restrictions]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "z440MEwJ"
+version_id = "vkSDsmSD"
+status = "active"
+note = "No Chat Restrictions"
+
+[mods.observable]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "VYRu7qmG"
+version_id = "MprPnUls"
+status = "active"
+note = "Observable"
+
+[mods.packet-fixer]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "c7m1mi73"
+version_id = "9F4NGhGR"
+status = "active"
+note = "Packet Fixer"
+
+[mods.patchouli]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "nU0bVIaL"
+version_id = "nm6fiGRx"
+status = "active"
+note = "Patchouli"
+
+[mods.paucal]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "TZo2wHFe"
+version_id = "dabyDTwJ"
+status = "active"
+note = "PAUCAL"
+
+[mods.phonos]
+layer = "L0"
+side = "both"
+source = "local"
+title = "Phonos"
+version = "1.0.0-beta.41+fabric-1.20.1-build.6"
+filename = "phonos-1.0.0-beta.41+fabric-1.20.1-build.6.jar"
+sha256 = "79662e4f99a75621f019139c27302861c75ed77892ab4c52b310b58128306d50"
+size = 874068
+status = "active"
+note = "Phonos 音频模组（内嵌 jsonem，本地静态托管）"
+
+[mods.photon-editor]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "gzevkJbM"
+version_id = "Fh02Gr1l"
+status = "active"
+note = "Photon Editor"
+
+[mods.placeholder-api]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "eXts2L7r"
+version_id = "DaV2ycYi"
+status = "active"
+note = "Text Placeholder API"
+
+[mods.playeranimator]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "gedNE4y2"
+version_id = "yDqYTUaf"
+status = "active"
+note = "playerAnimator"
+
+[mods.polymorph]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "tagwiZkJ"
+version_id = "YGcahGOD"
+status = "active"
+note = "Polymorph"
+
+[mods.porting-lib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "tEJPA4Ty"
+version_id = "DruV5hjF"
+status = "active"
+note = "Porting Lib"
+
+[mods.puzzles-lib]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "QAGBst4M"
+version_id = "QSW0oJPl"
+status = "active"
+note = "Puzzles Lib"
+
+[mods.raknetify]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "5IovSY3u"
+version_id = "4kUkTS6R"
+status = "active"
+note = "Raknetify"
+
+[mods.scribble]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "yXAvIk0x"
+version_id = "JfU9T1bG"
+status = "active"
+note = "Scribble"
+
+[mods.searchables]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "fuuu3xnx"
+version_id = "eh4IBlu2"
+status = "active"
+note = "Searchables"
+
+[mods.show-me-your-skin]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "bD7YqcA3"
+version_id = "acq6mVBP"
+status = "active"
+note = "Show Me Your Skin!"
+
+[mods.slate-works]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "3DnSSjl3"
+version_id = "HGLZd9MI"
+status = "active"
+note = "Slate Works"
+
+[mods.sodium]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "AANobbMI"
+version_id = "OihdIimA"
+status = "active"
+note = "Sodium"
+
+[mods.sophisticated-backpacks-unoffical-fabric-port]
 layer = "L0"
 side = "both"
 source = "modrinth"
 modrinth_id = "ouNrBQtq"
+version_id = "Jk6o7s4h"
 status = "active"
-requires = ["sophisticatedcore"]
-note = "精妙背包（轻量便携仓储）"
+note = "Sophisticated Backpacks (Unoffical Fabric port)"
 
-[mods.storagedrawers]
+[mods.sophisticated-core-unofficial-fabric-port]
 layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "guitPqEi"
+modrinth_id = "9jxwkYQL"
+version_id = "BP3CQI2v"
 status = "active"
-note = "储物抽屉（轻量基础存储）"
+note = "Sophisticated Core (Unofficial Fabric port)"
 
-[mods.backpackdisplay]
+[mods.spark]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "l6YH9Als"
+version_id = "XGW2fviP"
+status = "active"
+note = "spark"
+
+[mods.spuds-shops]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "sHFbDnFN"
+version_id = "f91KA8pP"
+status = "active"
+note = "Spud's shops"
+
+[mods.supplementaries]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "fFEIiSDQ"
+version_id = "EyaXbzzW"
+status = "active"
+note = "Supplementaries"
+
+[mods.switchy]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "ss0QuCRx"
+version_id = "LtiOTgYV"
+status = "active"
+note = "Switchy"
+
+[mods.tooltipfix]
 layer = "L0"
 side = "client"
 source = "modrinth"
-modrinth_id = "ElIX3DJO"
+modrinth_id = "2RKFTmiB"
+version_id = "B2L4LeMV"
 status = "active"
-note = "背包物品悬浮预览"
+note = "ToolTipFix"
 
-# ============================================================================
-# L1: 写咒工作流、引导与表现力层
-# ============================================================================
-
-[mods.abandoned-greatwork]
-layer = "L1"
+[mods.vmp-fabric]
+layer = "L0"
 side = "both"
 source = "modrinth"
-modrinth_id = "MXVnzTVl"
-first_party = true
+modrinth_id = "wnEe9KBa"
+version_id = "sV8lIBhJ"
 status = "active"
-requires = ["mielib"]
-note = "Abandoned Greatwork：问天教程、真理水晶、玩家笔记与法阵工程核心"
+note = "Very Many Players (Fabric)"
+
+[mods.void-cubes]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "g3kbmxGH"
+version_id = "kFGvegsR"
+status = "active"
+note = "Void Cubes"
+
+[mods.xaeros-minimap]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "1bokaNcj"
+version_id = "PTqhBV8t"
+status = "active"
+note = "Xaero's Minimap"
+
+[mods.xaeros-world-map]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "NcUtCpym"
+version_id = "rjV8OOdS"
+status = "active"
+note = "Xaero's World Map"
+
+[mods.yacl]
+layer = "L0"
+side = "both"
+source = "modrinth"
+modrinth_id = "1eAoo2KR"
+version_id = "dvS5DjUA"
+status = "active"
+note = "YetAnotherConfigLib (YACL)"
+
+# ============================================================================
+# L1: 写咒工作流、引导与修复层 (9)
+# ============================================================================
 
 [mods.almightly-staff]
 layer = "L1"
 side = "both"
 source = "modrinth"
 modrinth_id = "cNfc18lF"
+version_id = "pY8Qt2so"
 first_party = true
 status = "active"
-requires = ["mielib"]
-note = "万法之杖：内置法术库 IDE 与 Parse 双向工作流"
+note = "Almightly Staff"
 
-[mods.hexanime]
+[mods.greatspellfix]
 layer = "L1"
-side = "client"
-source = "modrinth"
-first_party = true
-status = "pending-publish"
-requires = ["playeranimator"]
-note = "待上架 Modrinth；施法动画与状态反馈"
+side = "both"
+source = "local"
+title = "Greatspell Fix"
+version = "0.1.0"
+filename = "greatspellfix-0.1.0.jar"
+sha256 = "c3c092d7337099ffde3ef64c668e1475ff53a6503ff42d9899c8d5e1acb39b75"
+size = 13444
+status = "active"
+note = "从原 greatspellfix.toml 固化（原 Modrinth 项目 3MxJu8SR API 已 404，防止 CDN 失效）"
 
-[mods.playeranimator]
-layer = "L1"
-side = "client"
-source = "modrinth"
-modrinth_id = "gedNE4y2"
-status = "pending-publish"
-note = "HexAnime 前置，待 HexAnime 上架后一并改为 active"
-
-[mods.hexparse]
+[mods.hexbackport]
 layer = "L1"
 side = "both"
 source = "modrinth"
-modrinth_id = "WjFyIzFj"
+modrinth_id = "WUgj5ND7"
+version_id = "yXS6GulT"
 status = "active"
-note = "HexParse 文本写咒与剪贴板互转"
+note = "HexBackport"
 
-[mods.hexdebug]
+[mods.hexboard]
 layer = "L1"
 side = "both"
 source = "modrinth"
-modrinth_id = "A2pscGC5"
+modrinth_id = "gcEUAPye"
+version_id = "l0o2W0dn"
 status = "active"
-note = "HexDebug 咒法断点调试"
+note = "HexBoard"
 
 [mods.hexcessible]
 layer = "L1"
 side = "client"
 source = "modrinth"
 modrinth_id = "CrGP9qh8"
+version_id = "sSIvtX4x"
 status = "active"
-note = "Hexcessible 施法交互与手册增强"
+note = "Hexcessible"
+
+[mods.hexdebug]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "A2pscGC5"
+version_id = "SM2AkVBx"
+status = "active"
+note = "HexDebug"
+
+[mods.hexparse]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "WjFyIzFj"
+version_id = "fTgvmsTb"
+status = "active"
+note = "HexParse"
+
+[mods.hexpats]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "dmOz7d0b"
+version_id = "4wId0HQw"
+status = "active"
+note = "Hexpats"
+
+[mods.patternmasters-fix]
+layer = "L1"
+side = "both"
+source = "modrinth"
+modrinth_id = "TefOf4b4"
+version_id = "HrOAQB5t"
+status = "active"
+note = "Patternmaster's Fix"
 
 # ============================================================================
-# L2: 正式内容与轻量便利/美观扩展层
+# L2: 正式内容与咒法附属扩展层 (27)
 # ============================================================================
 
-[mods.miehex]
+[mods.caduceus]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "pzEVNdoK"
-first_party = true
+modrinth_id = "Q6Hj9z4p"
+version_id = "AuLxYA4q"
 status = "active"
-requires = ["mielib"]
-note = "MieHex 自研主力附属"
+note = "Caduceus"
 
-[mods.miehexrevolution]
+[mods.complexhex]
 layer = "L2"
 side = "both"
-source = "modrinth"
-modrinth_id = "vmlwjgbu"
-first_party = true
+source = "local"
+title = "Complex Hex"
+version = "0.1.6-beta"
+filename = "complexhex-fabric-1.20.1-0.1.6-beta-d433a18.jar"
+sha256 = "bb9299781f1d12148f3836646bfb0a9f5477f57d24e611ee6323ddd0ddfa204d"
+size = 19934675
 status = "active"
-requires = ["mielib"]
-note = "MieHex:Revolution 自研主力附属"
+note = "ComplexHex（19.01 MiB，低于 CF 25 MiB 限制）"
 
-[mods.hexmob]
+[mods.efhexs]
 layer = "L2"
 side = "both"
-source = "modrinth"
-first_party = true
-status = "pending-publish"
-requires = ["terrablender"]
-note = "待上架 Modrinth（同时更新 HexMob 依赖至 Hex Casting 0.11.4）"
-
-[mods.terrablender]
-layer = "L2"
-side = "both"
-source = "modrinth"
-modrinth_id = "kkmrDlKT"
-status = "pending-publish"
-note = "HexMob 群系生成前置，待 HexMob 上架后一并改为 active"
-
-[mods.moreiotas]
-layer = "L2"
-side = "both"
-source = "modrinth"
-modrinth_id = "Jmt7p37B"
+source = "local"
+title = "Special Efhexs"
+version = "1.0.0"
+filename = "efhexs-1.0.0-20dbe0d.jar"
+sha256 = "bdbea2df3c466eff733377685a4a199516f7ac7b67c82dd32e0521d37f386bce"
+size = 79593
 status = "active"
-note = "MoreIotas 核心 iota 类型扩展"
+note = "Special Efhexs（本地静态托管）"
 
-[mods.ioticblocks]
+[mods.ephemera]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "u3PPsXzt"
+modrinth_id = "yMW33ga1"
+version_id = "d4xVSBKN"
 status = "active"
-note = "IoticBlocks 方块 iota 交互扩展"
+note = "Ephemera"
+
+[mods.hexal]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "aBVJ6Q36"
+version_id = "VfuFYJJp"
+status = "active"
+note = "Hexal"
+
+[mods.hexautomata]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "7IlfT3Vo"
+version_id = "9pdYkfb5"
+status = "active"
+note = "HexAutomata"
+
+[mods.hexcassettes]
+layer = "L2"
+side = "both"
+source = "local"
+title = "Hexcassettes"
+version = "2.0.0-d8db411"
+filename = "hexcassettes-2.0.0-d8db411.jar"
+sha256 = "8c576f46cf2e8dbf7b61a1faacef7ca080130a6491a0508019ae1b8abe56a0f6"
+size = 117021
+status = "active"
+note = "Hexcassettes 2.0.0-d8db411（本地静态托管）"
+
+[mods.hexcellular]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "mN6t9Bt4"
+version_id = "W2wVSuD5"
+status = "active"
+note = "Hexcellular"
+
+[mods.hexchanting]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "UlOmzEJF"
+version_id = "Bv9VLS8I"
+status = "active"
+note = "Hexchanting"
 
 [mods.hexflow]
 layer = "L2"
 side = "both"
 source = "modrinth"
 modrinth_id = "MRC1BQpK"
+version_id = "b6xlBiM7"
 status = "active"
-note = "HexFlow 控制流/施法流增强（指定常驻 L2）"
+note = "HexFlow"
+
+[mods.hexical]
+layer = "L2"
+side = "both"
+source = "local"
+title = "Hexical"
+version = "2.0.0"
+filename = "hexical-2.0.0-e0d7ef9.jar"
+sha256 = "1fc2f62878be4f6fa4765e20d186986f4948670e1a04aaabbf8844a4d03b4080"
+size = 1802522
+status = "active"
+note = "Hexical 2.0.0-e0d7ef9（本地静态托管）"
 
 [mods.hexpigmentplus]
 layer = "L2"
 side = "both"
 source = "modrinth"
 modrinth_id = "QzVOvj6k"
+version_id = "hRQ30Jjy"
 status = "active"
-note = "HexPigmentPlus 颜料美化小附属（直接进 L2）"
+note = "Hex Pigment Plus"
 
-[mods.hex-spellwheel]
+[mods.hexportation]
 layer = "L2"
-side = "client"
+side = "both"
 source = "modrinth"
-modrinth_id = "wrrWnqYi"
+modrinth_id = "AsqM28gQ"
+version_id = "P9Zb0V9l"
 status = "active"
-note = "Hex Spellwheel 快捷法术轮盘小功能（直接进 L2，客户端环境）"
+note = "Hexportation"
 
 [mods.hexpose]
 layer = "L2"
 side = "both"
 source = "modrinth"
 modrinth_id = "VWvaiZqR"
+version_id = "o34yY7Me"
 status = "active"
-note = "轻量信息纯化扩展（待复核去留）"
+note = "Hexpose"
 
 [mods.hexthings]
 layer = "L2"
 side = "both"
 source = "modrinth"
 modrinth_id = "uRBPvIjK"
+version_id = "uITeUl6U"
 status = "active"
-note = "实用咒法小物件扩展（待复核去留）"
+note = "HexThings"
 
-[mods.hextended]
+[mods.hierophantics]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "mvESKiJR"
+modrinth_id = "ybwf7iLN"
+version_id = "hpDoUUVf"
 status = "active"
-note = "拓展法杖造型与储魔道具（待复核去留）"
+note = "Hierophantics"
 
-[mods.hexal]
+[mods.infinite-hyperdye]
+layer = "L2"
+side = "both"
+source = "local"
+title = "Infinite Hyperdye"
+version = "0.1.0"
+filename = "infinite_hyperdye-0.1.0.jar"
+sha256 = "e0104d528370dc70f9d6377c6afffa9d383ebc719d35bb7820ac5a1f48a061e2"
+size = 94134
+status = "active"
+note = "Infinite Hyperdye（本地静态托管）"
+
+[mods.ioticblocks]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "hexal"
-status = "pending-author"
-note = "待与作者沟通确认 0.11.4 官方兼容版，不再保留旧私改 jar"
+modrinth_id = "u3PPsXzt"
+version_id = "SJMDeeZs"
+status = "active"
+note = "IoticBlocks"
 
-[mods.hexical]
+[mods.miehex]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "hexical"
-status = "pending-author"
-note = "旧包为私发 2.0.0，待与作者沟通 0.11.4 官方发布源"
+modrinth_id = "pzEVNdoK"
+version_id = "zhH5yz5G"
+first_party = true
+status = "active"
+note = "MieHex"
 
-[mods.hexcassettes]
+[mods.miehexrevolution]
 layer = "L2"
 side = "both"
 source = "modrinth"
-modrinth_id = "hexcassettes"
-status = "pending-author"
-note = "旧包为私发 2.0.0，待与作者沟通 0.11.4 官方发布源"
+modrinth_id = "vmlwjgbu"
+version_id = "Sp2FDtOr"
+first_party = true
+status = "active"
+note = "MieHex:Revolution"
+
+[mods.moreiotas]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "Jmt7p37B"
+version_id = "ibSppm0K"
+status = "active"
+note = "MoreIotas"
 
 [mods.oneironaut]
 layer = "L2"
 side = "both"
+source = "local"
+title = "Oneironaut"
+version = "0.5.0"
+filename = "oneironaut-fabric-1.20.1-0.5.0.jar"
+sha256 = "69f760622b7b66762e37c9280c269bf1859bd7d6308eefd75ed1a9e42c7de54c"
+size = 1510928
+status = "active"
+note = "Oneironaut 0.5.0（本地静态托管）"
+
+[mods.overevaluate]
+layer = "L2"
+side = "both"
+source = "local"
+title = "Overevaluate"
+version = "1.0.0"
+filename = "overevaluate-1.0.0.jar"
+sha256 = "9ab9a59f8bd0bd745e4971d64ebffab3845990930c2a2395cbd4003713df00ab"
+size = 152818
+status = "active"
+note = "Overevaluate 1.0.0（已移除旧重复快照 b220e5e）"
+
+[mods.phlexiful]
+layer = "L2"
+side = "both"
 source = "modrinth"
-modrinth_id = "oneironaut"
-status = "pending-author"
-note = "Modrinth 暂无 1.20.1 Fabric 版，待与作者沟通"
+modrinth_id = "wZmv2tbP"
+version_id = "W2Tx6aRM"
+status = "active"
+note = "Phlexiful"
+
+[mods.phlib]
+layer = "L2"
+side = "both"
+source = "local"
+title = "PhLib"
+version = "0.2.0+5ac6b0f"
+filename = "phlib-0.2.0+5ac6b0f.jar"
+sha256 = "edf0d4ceef05ef570c5ad98f301cb5ac4ce0a960a5cb66c667284577f0e21b3e"
+size = 9743847
+status = "active"
+note = "PhLib 0.2.0+5ac6b0f（本地静态托管）"
+
+[mods.scryglass]
+layer = "L2"
+side = "both"
+source = "local"
+title = "Scryglass"
+version = "1.0.0"
+filename = "scryglass-1.0.0-6c096fb.jar"
+sha256 = "9885b852bbb9d706f5a183597b701ae2ff9350cb0d6dcd24c83c7c5cb82104dc"
+size = 67783
+status = "active"
+note = "Scryglass 1.0.0-6c096fb（本地静态托管）"
+
+[mods.yaha]
+layer = "L2"
+side = "both"
+source = "modrinth"
+modrinth_id = "Bqci4HwY"
+version_id = "Y3drbKYA"
+status = "active"
+note = "Yet Another Hex Addon"
 
 # ============================================================================
-# L3: 高强度 / 超模平衡敏感层
+# L3: 高强度 / 超模平衡敏感层 (1)
 # ============================================================================
 
 [mods.hexoverpowered]
@@ -509,25 +1274,28 @@ layer = "L3"
 side = "both"
 source = "modrinth"
 modrinth_id = "PkhtCPsD"
+version_id = "kCyKa1vj"
 status = "active"
-note = "高强度/超模咒法扩展，隔离于 L3"
-
-[mods.lapisworks]
-layer = "L3"
-side = "both"
-source = "modrinth"
-modrinth_id = "YPwDELmO"
-status = "active"
-note = "高强度强化与仪式扩展，隔离于 L3"
+note = "HexOverpowered"
 
 # ============================================================================
-# L4: 胶水与全局调优层
+# L4: 胶水与汉化资源层 (KubeJS assets 汉化覆盖) (2)
 # ============================================================================
 
-[mods.globalpacks]
+[mods.kubejs]
 layer = "L4"
 side = "both"
 source = "modrinth"
-modrinth_id = "NRLPy2mk"
+modrinth_id = "umyGl7zF"
+version_id = "Pu0Ygbq6"
 status = "active"
-note = "自动注入 overrides/global_packs/required_data 与 required_resources"
+note = "KubeJS"
+
+[mods.rhino]
+layer = "L4"
+side = "both"
+source = "modrinth"
+modrinth_id = "sk9knFPE"
+version_id = "MLIu0Tct"
+status = "active"
+note = "Rhino"

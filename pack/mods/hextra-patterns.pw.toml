@@ -1,0 +1,13 @@
+name = "Hextra Patterns"
+filename = "hextrapats-1.10.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WMchsbC8/versions/RNm0EG5M/hextrapats-1.10.2%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "06e4ed7b1eeccf9768b3f85c01d26cb3ceb07bc0db632623ed4307c7615524bc0ac5e7dfafead72612e778790d9891f5b0050b661a0cac797158bfd5721b784f"
+
+[update]
+[update.modrinth]
+mod-id = "WMchsbC8"
+version = "RNm0EG5M"

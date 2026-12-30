@@ -1,0 +1,16 @@
+{
+  "hexbackport.book.patterns.backports": "反向移植图案",
+  "hexbackport.page.backports.info": "因果倒置了？ 这些图案似乎来自未来，但无论如何，现在我已经能使用这些图案。",
+  "hexbackport.page.backports.for_each.1": "一系列会移除一个可执行Iota、一个列表Iota的图案，以及额外选取和移除一定数量的栈内Iota,这个数量由图案的“折叠层数”决定。之后，对于所给列表的每一个元素，在包含所选的Iota们的栈内，执行那个可执行Iota",
+  "hexbackport.page.backports.for_each.2": "按图中来说，就是从左上角开始，按顺时针方向开始计数，这几个例子选取的Iota数量分别是0, 1,和 2。$(br2)对于所给列表中的每一个元素, 它会:$(li)创建一个新栈，其中含有所选取的所有Iota$(li)压入那个元素$(li)执行那个可执行的Iota$(li)每次执行，都把新栈中的所有元素填入一个列表中$(br2)最后，复原原栈，将那个列表返回",
+  "hexbackport.page.backports.for_each.3": "比如说, 栈内有数字5, 列表[1, 2, 3], 和一个 $(l:patterns/math#hexcasting:add)$(action)加法之馏化/$的$(l:patterns/patterns_as_iotas)$(thing)图案Iota/$, 这时，使用$(l:patterns/meta#hexcasting:for_each)$(action)托特之策略 +：1/$ 将会返回[6, 7, 8]，栈内别无他物。$(br2)这确实不易理解，但也许值得一学。我已经能想到这些图案的多种应用场景了。",
+  "hexcasting.action.hexbackport:backport_foreach": "托特之策略 +",
+  "hexcasting.special.hexbackport:backport_foreach": "托特之策略 +: %s",
+  "text.autoconfig.hexbackport.title": "HexBackport 设置",
+  "text.autoconfig.hexbackport.category.client": "客户端",
+  "text.autoconfig.hexbackport.category.server": "服务端",
+  "text.autoconfig.hexbackport.option.client.dummyClientConfigOption": "Dummy Client Config Option",
+  "text.autoconfig.hexbackport.option.client.dummyClientConfigOption.@Tooltip": "This is an example of a client-side config option that accepts a boolean.",
+  "text.autoconfig.hexbackport.option.server.dummyServerConfigOption": "Dummy Server Config Option",
+  "text.autoconfig.hexbackport.option.server.dummyServerConfigOption.@Tooltip": "This is an example of a server-side config option that accepts an integer."
+}

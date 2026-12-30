@@ -1,0 +1,13 @@
+name = "Heartxxy"
+filename = "pregxxy-fabric-0.5.0+1.20.1-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lVNwdGbL/versions/iBcjaQ2F/pregxxy-fabric-0.5.0%2B1.20.1-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "e43600801755b583f01958fc58837bd877e6f34d660a4d8ec77527b5de5fa7f80dd60fdfcad69f4200b861623621a513638a3b8449049de8fda49adb2e476dfb"
+
+[update]
+[update.modrinth]
+mod-id = "lVNwdGbL"
+version = "iBcjaQ2F"

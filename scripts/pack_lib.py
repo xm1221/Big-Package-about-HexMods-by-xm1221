@@ -1,4 +1,4 @@
-"""Shared helpers for Hex BigPack v2 manifest, lockfile, and packwiz index."""
+"""Shared helpers for Hex BigPack manifest, lockfile, and packwiz index."""
 
 from __future__ import annotations
 
@@ -19,48 +19,81 @@ LOCK_PATH = MANIFEST_DIR / "lock.json"
 PACK_TOML_PATH = PACK_DIR / "pack.toml"
 INDEX_TOML_PATH = PACK_DIR / "index.toml"
 CACHE_DIR = REPO_ROOT / ".cache"
+DIST_DIR = REPO_ROOT / "dist"
 
 VALID_LAYERS = ("L0", "L1", "L2", "L3", "L4")
 VALID_SIDES = ("both", "client", "server")
-VALID_SOURCES = ("modrinth", "github", "override-temp")
+VALID_SOURCES = ("modrinth", "github", "local", "override-temp")
 VALID_STATUSES = ("active", "pending-publish", "pending-author", "watch")
 
+# Cloudflare Pages / Workers Static Assets Free hard per-file and total-file limits
+MAX_STATIC_FILE_BYTES = 25 * 1024 * 1024
+MAX_STATIC_FILE_COUNT = 20_000
+
+# Verified official unsup v1.3.0 release artifact (Modrinth Rqwcr9qN / repo.sleeping.town diy.y2k:unsup:1.3.0)
+UNSUP_VERSION = "1.3.0"
+UNSUP_UID = "diy.y2k.unsup"
+UNSUP_GROUP = "diy.y2k"
+UNSUP_URL = "https://cdn.modrinth.com/data/Rqwcr9qN/versions/ln9kxlnE/unsup-1.3.0.jar"
+UNSUP_FALLBACK_URL = "https://repo.sleeping.town/diy/y2k/unsup/1.3.0/unsup-1.3.0.jar"
+UNSUP_SHA512 = (
+    "dab309c05244f71f54c147e200f49776f456d999454cdeb8b6252f317e8a5076"
+    "5172e20467639d565eebefa0971496328859c9c30c3569ecbaf9e35b3a938acd"
+)
+
 CLIENT_ONLY_MOD_IDS = frozenset({
-    "sodium",
+    "auth-me",
+    "backpackdisplay",
+    "chat-heads",
+    "controlling",
+    "customskinloader",
+    "dimension-leak-fix",
+    "eating-animation",
+    "emitrades",
+    "entityculling",
+    "fps-reducer",
+    "hex-spellwheel",
+    "hexanime",
+    "hexcessible",
+    "indium",
     "iris",
+    "jecharacters",
+    "modernkeybinding",
+    "modmenu",
+    "mouse-tweaks",
+    "no-chat-restrictions",
     "reeses-sodium-options",
+    "scribble",
+    "searchables",
+    "sodium",
     "sodium-extra",
     "sodiumdynamiclights",
     "sodiumoptionsapi",
-    "entityculling",
-    "jecharacters",
+    "tooltipfix",
+    "xaeros-minimap",
+    "xaeros-world-map",
     "xaerominimap",
     "xaeroworldmap",
-    "modernkeybinding",
-    "modmenu",
-    "customskinloader",
-    "backpackdisplay",
-    "hex-spellwheel",
-    "hexcessible",
-    "hexanime",
-    "playeranimator",
-    "mcwifipnp",
 })
 
+# Personal, launcher-specific, or stale backup paths that must never be shipped in overrides/
 BANNED_OVERRIDE_TOKENS = (
-    "aether",
-    "minecells",
-    "connector",
-    "embeddium",
-    "minihud",
-    "pcl",
-    "ftbquests",
-    "kubejs",
-    "worldreloader",
+    "pcl/",
     "options.txt",
+    "almightly_staff/ide/",
+    "usernamecache.json",
+    "sodium-fingerprint.json",
+    "xaeropatreon.txt",
+    ".toml.bak",
+    "overevaluate-1.0.0-b220e5e.jar",
+    "greatspellfix.toml",
 )
 
 USER_AGENT = "xm1221-hex-bigpack/2.0 (https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221)"
+
+
+def sha1_bytes(data: bytes) -> str:
+    return hashlib.sha1(data).hexdigest()
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -73,6 +106,10 @@ def sha512_bytes(data: bytes) -> str:
 
 def sha256_file(path: pathlib.Path) -> str:
     return sha256_bytes(path.read_bytes())
+
+
+def sha512_file(path: pathlib.Path) -> str:
+    return sha512_bytes(path.read_bytes())
 
 
 def http_get_json(url: str, timeout: int = 30) -> Any:
@@ -144,14 +181,14 @@ def render_pw_toml(
     return "\n".join(lines) + "\n"
 
 
-def compute_pack_index_entries() -> list[dict[str, Any]]:
-    excluded = {"pack.toml", "index.toml", ".packwizignore"}
+def compute_index_entries(root_dir: pathlib.Path, excluded: set[str] | None = None) -> list[dict[str, Any]]:
+    skip = excluded if excluded is not None else {"pack.toml", "index.toml", ".packwizignore", "unsup.sig"}
     entries: list[dict[str, Any]] = []
-    for path in sorted(PACK_DIR.rglob("*")):
+    for path in sorted(root_dir.rglob("*")):
         if not path.is_file():
             continue
-        rel = path.relative_to(PACK_DIR).as_posix()
-        if rel in excluded:
+        rel = path.relative_to(root_dir).as_posix()
+        if rel in skip:
             continue
         if rel.endswith(".local.jar"):
             continue
@@ -164,6 +201,10 @@ def compute_pack_index_entries() -> list[dict[str, Any]]:
         entries.append(entry)
     entries.sort(key=lambda e: e["file"])
     return entries
+
+
+def compute_pack_index_entries() -> list[dict[str, Any]]:
+    return compute_index_entries(PACK_DIR)
 
 
 def render_index_toml(entries: list[dict[str, Any]]) -> str:
@@ -197,14 +238,18 @@ def render_pack_toml(meta: dict[str, Any], index_hash: str) -> str:
     return "\n".join(lines) + "\n"
 
 
-def refresh_packwiz_index(meta: dict[str, Any]) -> str:
-    entries = compute_pack_index_entries()
-    index_text = render_index_toml(entries)
-    INDEX_TOML_PATH.write_text(index_text, encoding="utf-8", newline="\n")
-    index_hash = sha256_bytes(INDEX_TOML_PATH.read_bytes())
-    pack_text = render_pack_toml(meta, index_hash)
-    PACK_TOML_PATH.write_text(pack_text, encoding="utf-8", newline="\n")
+def write_packwiz_index(root_dir: pathlib.Path, meta: dict[str, Any]) -> str:
+    entries = compute_index_entries(root_dir)
+    index_path = root_dir / "index.toml"
+    pack_path = root_dir / "pack.toml"
+    index_path.write_text(render_index_toml(entries), encoding="utf-8", newline="\n")
+    index_hash = sha256_bytes(index_path.read_bytes())
+    pack_path.write_text(render_pack_toml(meta, index_hash), encoding="utf-8", newline="\n")
     return index_hash
+
+
+def refresh_packwiz_index(meta: dict[str, Any]) -> str:
+    return write_packwiz_index(PACK_DIR, meta)
 
 
 def resolve_blocked_mods(mods: dict[str, dict[str, Any]]) -> dict[str, list[str]]:

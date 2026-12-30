@@ -135,10 +135,17 @@ def main() -> int:
                     proc.stdin.flush()
                 except OSError:
                     pass
+            stop_deadline = time.monotonic() + 60
+            while proc.poll() is None and time.monotonic() < stop_deadline:
+                tail = proc.stdout.readline()
+                if tail:
+                    sys.stdout.write(tail)
+                else:
+                    time.sleep(0.05)
             break
 
     try:
-        rc = proc.wait(timeout=45)
+        rc = proc.wait(timeout=15)
     except subprocess.TimeoutExpired:
         proc.kill()
         print("[SMOKE] Server did not exit cleanly after stop", file=sys.stderr)

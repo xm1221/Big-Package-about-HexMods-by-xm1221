@@ -1,0 +1,13 @@
+name = "Dimension Leak Fix"
+filename = "dimension-leak-fix-mc1.20.1-fabric-1.0.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nT8BgIrU/versions/zwGmHmyC/dimension-leak-fix-mc1.20.1-fabric-1.0.4.jar"
+hash-format = "sha512"
+hash = "165d91718ed260b52f6c2697efdfd81fd1117a900acb815e673095210417696a6c8a99f76fe9d3a762fc0022fd987cd39a16561d6ccf597eecfc27aae1a2375b"
+
+[update]
+[update.modrinth]
+mod-id = "nT8BgIrU"
+version = "zwGmHmyC"

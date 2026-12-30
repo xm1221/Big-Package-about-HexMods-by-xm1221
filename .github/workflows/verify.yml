@@ -27,6 +27,9 @@ jobs:
       - name: Validate layered manifest and packwiz index
         run: python scripts/validate.py
 
+      - name: Build dist/ static site and verify 25 MiB gate
+        run: python scripts/build_site.py
+
       - name: Build client .mrpack and server manifest
         run: python scripts/build.py --client --server --skip-blocked
 

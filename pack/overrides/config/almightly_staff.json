@@ -1,0 +1,6 @@
+{
+  "mediaRegenEnabled": true,
+  "mediaRegenIntervalTicks": 260,
+  "mediaRegenAmountDust": 20,
+  "useIdeScreen": true
+}

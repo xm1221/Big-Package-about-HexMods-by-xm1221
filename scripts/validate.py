@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Hex BigPack v2 layered manifest, packwiz files, side tags, and overrides hygiene."""
+"""Validate Hex BigPack layered manifest, packwiz files, side tags, sizes, and overrides hygiene."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ from pack_lib import (
     BANNED_OVERRIDE_TOKENS,
     CLIENT_ONLY_MOD_IDS,
     INDEX_TOML_PATH,
+    MAX_STATIC_FILE_BYTES,
     MODS_DIR,
     OVERRIDES_DIR,
     PACK_TOML_PATH,
@@ -22,6 +23,7 @@ from pack_lib import (
     load_lock,
     resolve_blocked_mods,
     sha256_bytes,
+    sha256_file,
 )
 
 
@@ -32,12 +34,21 @@ def main() -> int:
     meta, mods = load_layers()
     lock = load_lock().get("mods", {})
 
-    for key in ("mc", "fabric_loader", "hexcasting", "java", "pack_name", "pack_version", "author"):
+    for key in (
+        "mc",
+        "fabric_loader",
+        "hexcasting",
+        "java",
+        "pack_name",
+        "pack_version",
+        "author",
+        "pack_domain",
+    ):
         if key not in meta:
             errors.append(f"manifest/layers.toml [meta] missing required key '{key}'")
 
     active_pw_ids: set[str] = set()
-    override_temp_ids: set[str] = set()
+    local_jar_entries: dict[str, dict[str, object]] = {}
 
     for mid, entry in sorted(mods.items()):
         layer = entry.get("layer")
@@ -64,18 +75,22 @@ def main() -> int:
                 active_pw_ids.add(mid)
             elif source == "github":
                 active_pw_ids.add(mid)
-            elif source == "override-temp":
-                override_temp_ids.add(mid)
+            elif source in ("local", "override-temp"):
+                fname = entry.get("filename")
+                if not fname:
+                    errors.append(f"[{mid}] active {source} mod missing filename")
+                else:
+                    local_jar_entries[fname] = {"id": mid, **entry}
                 if not entry.get("note"):
-                    errors.append(f"[{mid}] override-temp mod must provide a non-empty note")
-        elif source == "override-temp":
-            override_temp_ids.add(mid)
+                    errors.append(f"[{mid}] {source} mod must provide a non-empty note")
+        elif source in ("local", "override-temp") and entry.get("filename"):
+            local_jar_entries[entry["filename"]] = {"id": mid, **entry}
 
         for req in entry.get("requires", []):
             if req not in mods:
                 errors.append(f"[{mid}] requires unknown mod '{req}'")
 
-    # Check pack/mods/*.pw.toml <-> active manifest entries
+    # Check pack/mods/*.pw.toml <-> active remote manifest entries
     pw_files = (
         {p.name[: -len(".pw.toml")]: p for p in MODS_DIR.glob("*.pw.toml")}
         if MODS_DIR.exists()
@@ -91,31 +106,65 @@ def main() -> int:
         expected_side = mods.get(mid, {}).get("side")
         if expected_side and pw_data.get("side") != expected_side:
             errors.append(f"pack/mods/{mid}.pw.toml side={pw_data.get('side')!r} != layers.toml {expected_side!r}")
+        dl = pw_data.get("download", {})
+        if dl.get("hash-format") != "sha512":
+            errors.append(f"pack/mods/{mid}.pw.toml must use sha512 hash-format for unsup compatibility")
+        fname = pw_data.get("filename", "")
+        if any(ch in fname for ch in ("[", "]", " ")) or not fname.isascii():
+            warnings.append(f"pack/mods/{mid}.pw.toml filename contains non-ASCII/special chars: {fname!r}")
         lentry = lock.get(mid)
         if not lentry:
             errors.append(f"manifest/lock.json missing active mod '{mid}'")
         else:
-            pw_hash = pw_data.get("download", {}).get("hash")
-            if pw_hash != lentry.get("sha512"):
+            if dl.get("hash") != lentry.get("sha512"):
                 errors.append(f"manifest/lock.json sha512 mismatch for '{mid}'")
 
-    # Check overrides/mods/*.jar hygiene
+    # Check pack/overrides/mods/*.jar <-> local/override-temp entries
     override_mods_dir = OVERRIDES_DIR / "mods"
+    disk_jars: dict[str, object] = {}
     if override_mods_dir.exists():
-        jars = [p for p in override_mods_dir.glob("*.jar") if not p.name.endswith(".local.jar")]
-        if jars and not override_temp_ids:
-            errors.append(f"Found untracked jar(s) in pack/overrides/mods/: {[j.name for j in jars]}")
-        for j in jars:
-            if not any(j.stem.lower().startswith(oid.lower()) for oid in override_temp_ids):
-                errors.append(f"Untracked overrides/mods jar '{j.name}' (no matching override-temp entry)")
+        for p in sorted(override_mods_dir.iterdir()):
+            if not p.is_file() or p.name.endswith(".local.jar"):
+                continue
+            if not p.name.endswith(".jar"):
+                errors.append(f"Unexpected non-jar file in pack/overrides/mods/: {p.name}")
+                continue
+            disk_jars[p.name] = p
 
-    # Check banned legacy/personal files under pack/overrides
+    for fname in sorted(set(local_jar_entries) - set(disk_jars)):
+        errors.append(f"Missing local jar pack/overrides/mods/{fname} (declared by {local_jar_entries[fname]['id']})")
+    for fname in sorted(set(disk_jars) - set(local_jar_entries)):
+        errors.append(f"Untracked local jar pack/overrides/mods/{fname} (not declared in manifest/layers.toml)")
+
+    for fname, p in sorted(disk_jars.items()):
+        entry = local_jar_entries.get(fname)
+        if not entry:
+            continue
+        size = p.stat().st_size  # type: ignore[union-attr]
+        if size >= MAX_STATIC_FILE_BYTES:
+            errors.append(
+                f"Local jar {fname} exceeds Cloudflare 25 MiB limit ({size / 1024 / 1024:.2f} MiB)"
+            )
+        expected_sha256 = entry.get("sha256")
+        if expected_sha256:
+            actual_sha256 = sha256_file(p)  # type: ignore[arg-type]
+            if actual_sha256 != expected_sha256:
+                errors.append(f"Local jar {fname} sha256 mismatch: {actual_sha256} != {expected_sha256}")
+
+    # Check banned personal/launcher/legacy files and 25 MiB gate across pack/overrides
     if OVERRIDES_DIR.exists():
         for p in OVERRIDES_DIR.rglob("*"):
+            if not p.is_file():
+                continue
             rel_lower = p.relative_to(OVERRIDES_DIR).as_posix().lower()
             for token in BANNED_OVERRIDE_TOKENS:
                 if token in rel_lower:
-                    errors.append(f"Banned legacy/personal override path detected: pack/overrides/{rel_lower}")
+                    errors.append(f"Banned personal/legacy override path detected: pack/overrides/{rel_lower}")
+            if p.stat().st_size >= MAX_STATIC_FILE_BYTES:
+                errors.append(
+                    f"Override file exceeds 25 MiB limit: pack/overrides/{rel_lower} "
+                    f"({p.stat().st_size / 1024 / 1024:.2f} MiB)"
+                )
 
     # Check index.toml and pack.toml consistency
     if not INDEX_TOML_PATH.exists():
@@ -171,7 +220,13 @@ def main() -> int:
             print(f"  ERROR: {err}")
         return 1
 
-    print(f"\nValidation passed: {len(active_pw_ids)} active mods across L0-L4, 0 errors.")
+    total_active = len(active_pw_ids) + sum(
+        1 for e in mods.values() if e.get("status") == "active" and e.get("source") in ("local", "override-temp")
+    )
+    print(
+        f"\nValidation passed: {total_active} active mods "
+        f"({len(active_pw_ids)} Modrinth + {len(local_jar_entries)} local jars) across L0-L4, 0 errors."
+    )
     return 0
 
 

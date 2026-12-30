@@ -1,0 +1,13 @@
+name = "Hierophantics"
+filename = "hierophantics-fabric-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ybwf7iLN/versions/hpDoUUVf/hierophantics-fabric-1.4.1.jar"
+hash-format = "sha512"
+hash = "79944c994a2c1a41469a2bcc2443d4e5ee70058d207dc542762b014c4cdf3741842f8d1feaa75ee9f499a53a37e8978aa504b4a23413a5510c516ab4f43c529d"
+
+[update]
+[update.modrinth]
+mod-id = "ybwf7iLN"
+version = "hpDoUUVf"

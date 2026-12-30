@@ -1,0 +1,13 @@
+name = "Farmer's Delight Refabricated"
+filename = "FarmersDelight-1.20.1-2.5.8+refabricated.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7vxePowz/versions/wz7CT6s9/FarmersDelight-1.20.1-2.5.8%2Brefabricated.jar"
+hash-format = "sha512"
+hash = "671f2d625869e88ad3ff1ae53ad1368b3fc819d61dd06cb790a712bb6a148af9d67a2eddfad8eaf5a8bba7b39dbc0522bb638afcc4ef6c1640fea5bf0fda567c"
+
+[update]
+[update.modrinth]
+mod-id = "7vxePowz"
+version = "wz7CT6s9"

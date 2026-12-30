@@ -1,0 +1,13 @@
+name = "CC: Tweaked"
+filename = "cc-tweaked-1.20.1-fabric-1.123.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/DCpeBuaj/cc-tweaked-1.20.1-fabric-1.123.0.jar"
+hash-format = "sha512"
+hash = "809d452be9a5591c2a866afb03cefc96f48f4b9aef93795dea93188ab3769500aa80126c388ca1899c8eeb6e12a445b80ce8ca325229579283387b36fcfb3d08"
+
+[update]
+[update.modrinth]
+mod-id = "gu7yAYhd"
+version = "DCpeBuaj"

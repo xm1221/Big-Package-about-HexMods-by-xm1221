@@ -1,0 +1,13 @@
+name = "HexAutomata"
+filename = "HexAutomata-fabric-1.20.1-0.3.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7IlfT3Vo/versions/9pdYkfb5/HexAutomata-fabric-1.20.1-0.3.5.3.jar"
+hash-format = "sha512"
+hash = "90efe54e4045fb15ec6c36d7881b5e68154e1f5d1b48dfbb406a1d7309d71209d80743f62428590b9a32ce9c656dda22a89149909aba436e05debf56b255a75c"
+
+[update]
+[update.modrinth]
+mod-id = "7IlfT3Vo"
+version = "9pdYkfb5"

@@ -1,0 +1,13 @@
+name = "EMI Loot"
+filename = "emi_loot-0.7.10+1.20.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qbbO7Jns/versions/ReMcDZZO/emi_loot-0.7.10%2B1.20.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "0364485a98bd4999a33147026485ed7295726add69fd3c7fdc1d9eabb6c64dec4391846cf65abb3ec045c6048cf3992c3c1378b6851e21627b67a3417644b3f2"
+
+[update]
+[update.modrinth]
+mod-id = "qbbO7Jns"
+version = "ReMcDZZO"
