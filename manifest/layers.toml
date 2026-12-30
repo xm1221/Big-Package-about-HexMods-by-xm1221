@@ -9,13 +9,13 @@ fabric_loader = "0.20.1"
 hexcasting = "0.11.4"
 java = 17
 pack_name = "小咩的咒法学大包"
-pack_version = "2.0.0-bp.1"
+pack_version = "2.0.0-bp.1.1"
 author = "xm1221"
 pack_domain = "pack.xm1221.cn"
 unsup_version = "1.3.0"
 
 # ============================================================================
-# L0: 底座层 (运行时 / Hex Casting 0.11.4 / 性能与 QoL / 功能与装饰) (97)
+# L0: 底座层 (运行时 / Hex Casting 0.11.4 / 性能与 QoL / 功能与装饰) (98)
 # ============================================================================
 
 [mods.accessories]
@@ -206,6 +206,15 @@ modrinth_id = "Nn8Wasaq"
 version_id = "hNb7qBWi"
 status = "active"
 note = "CraterLib"
+
+[mods.customskinloader]
+layer = "L0"
+side = "client"
+source = "modrinth"
+modrinth_id = "idMHQ4n2"
+version_id = "MIqTJrm5"
+status = "active"
+note = "CustomSkinLoader"
 
 [mods.curios-media-holder]
 layer = "L0"
@@ -1185,7 +1194,7 @@ layer = "L2"
 side = "both"
 source = "modrinth"
 modrinth_id = "vmlwjgbu"
-version_id = "Sp2FDtOr"
+version_id = "rfoCHmgE"
 first_party = true
 status = "active"
 note = "MieHex:Revolution"

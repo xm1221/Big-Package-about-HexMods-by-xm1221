@@ -1,9 +1,9 @@
-# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.1)
+# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.1.1)
 
 - Minecraft: `1.20.1` · Fabric Loader: `0.20.1` · Hex Casting: `0.11.4` · Java: `17`
 - 自动更新源: `https://pack.xm1221.cn/pack/pack.toml`
 
-## L0 底座层（运行时 / Hex Casting / 性能与 QoL / 功能与装饰） (97)
+## L0 底座层（运行时 / Hex Casting / 性能与 QoL / 功能与装饰） (98)
 
 | ID | 名称 | 来源 | 端侧 | 版本 | 说明 |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | `controlling` | Controlling | `modrinth` | `client` | `12.0.2` | Controlling |
 | `craterlib` | CraterLib | `modrinth` | `both` | `1.20-3.1.3` | CraterLib |
 | `curios-media-holder` | Curios/Trinkets Media Holder | `modrinth` | `both` | `1.20.1-1.0` | Curios/Trinkets Media Holder |
+| `customskinloader` | CustomSkinLoader | `modrinth` | `client` | `15.2-Universal` | CustomSkinLoader |
 | `dimension-leak-fix` | Dimension Leak Fix | `modrinth` | `client` | `1.0.4+1.20.1` | Dimension Leak Fix |
 | `ducky-periphs` | Ducky Peripherals | `modrinth` | `both` | `1.20.1-1.3.1-fabric` | Ducky Peripherals |
 | `easy-shulker-boxes` | Easy Shulker Boxes | `modrinth` | `both` | `v8.0.2-1.20.1-Fabric` | Easy Shulker Boxes |
@@ -142,7 +143,7 @@
 | `infinite-hyperdye` | Infinite Hyperdye | `local` | `both` | `0.1.0` | Infinite Hyperdye（本地静态托管） |
 | `ioticblocks` | IoticBlocks | `modrinth` | `both` | `1.0.2+1.20.1` | IoticBlocks |
 | `miehex` | MieHex | `modrinth` | `both` | `1.0.2.3+0.11.4+1.20.1-SNAPSHOT` | MieHex |
-| `miehexrevolution` | MieHex:Revolution | `modrinth` | `both` | `1.0.3.7+0.11.4` | MieHex:Revolution |
+| `miehexrevolution` | MieHex:Revolution | `modrinth` | `both` | `1.0.3.8+0.11.4` | MieHex:Revolution |
 | `moreiotas` | MoreIotas | `modrinth` | `both` | `0.1.2` | MoreIotas |
 | `oneironaut` | Oneironaut | `local` | `both` | `0.5.0` | Oneironaut 0.5.0（本地静态托管） |
 | `overevaluate` | Overevaluate | `local` | `both` | `1.0.0` | Overevaluate 1.0.0（已移除旧重复快照 b220e5e） |

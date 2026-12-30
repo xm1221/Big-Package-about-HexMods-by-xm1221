@@ -1,0 +1,13 @@
+name = "CustomSkinLoader"
+filename = "CustomSkinLoader_Universal-15.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar"
+hash-format = "sha512"
+hash = "4b542f088a8b2ffc94c1e890895c344afd46fe94f089c46884007c02e4e4444906334b6c65e29412939e299fcd00b8b28b0166803a6269019bec20b6c0b53ca3"
+
+[update]
+[update.modrinth]
+mod-id = "idMHQ4n2"
+version = "MIqTJrm5"

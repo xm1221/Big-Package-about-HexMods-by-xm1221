@@ -121,6 +121,11 @@ hash = "c9e3c6cb57edae1732fa7de736c08034bf6fd47d765c12ce31047115e2b21393"
 metafile = true
 
 [[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
+metafile = true
+
+[[files]]
 file = "mods/dimension-leak-fix.pw.toml"
 hash = "709a6c1cce458b0e52791699fa37618db1eb0f8faa626a6373d80038a05a296f"
 metafile = true
@@ -417,7 +422,7 @@ metafile = true
 
 [[files]]
 file = "mods/miehexrevolution.pw.toml"
-hash = "07fe8d937f92a3cda03e29669bdc1ccec86b96aae690ba159696da1f12d12f39"
+hash = "c0add3ed05fab410393954d8eddd3db8a457729b60e70e17a377de1b2f4db615"
 metafile = true
 
 [[files]]
@@ -614,6 +619,10 @@ metafile = true
 file = "mods/yaha.pw.toml"
 hash = "fec41ee7239ccd6fb31403503e67e5d8ce4ac2af732999956aff512a6bf5722e"
 metafile = true
+
+[[files]]
+file = "overrides/CustomSkinLoader/CustomSkinLoader.json"
+hash = "813cd650cfb0e125f05ac65793a9f6e9c1dfac2ffb095931b70cda85dd351b9e"
 
 [[files]]
 file = "overrides/config/HexAutomata.json5"

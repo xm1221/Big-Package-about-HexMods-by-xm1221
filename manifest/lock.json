@@ -436,6 +436,22 @@
         "nTW3yKrm"
       ]
     },
+    "customskinloader": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "idMHQ4n2",
+      "slug": "customskinloader",
+      "title": "CustomSkinLoader",
+      "version_id": "MIqTJrm5",
+      "version_number": "15.2-Universal",
+      "version_type": "release",
+      "filename": "CustomSkinLoader_Universal-15.2.jar",
+      "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/MIqTJrm5/CustomSkinLoader_Universal-15.2.jar",
+      "sha1": "3f9da8a0969866b264eab3519638e4a31c1e6c6f",
+      "sha512": "4b542f088a8b2ffc94c1e890895c344afd46fe94f089c46884007c02e4e4444906334b6c65e29412939e299fcd00b8b28b0166803a6269019bec20b6c0b53ca3",
+      "size": 224975,
+      "required_deps": []
+    },
     "dimension-leak-fix": {
       "layer": "L0",
       "side": "client",
@@ -1536,20 +1552,20 @@
       "project_id": "vmlwjgbu",
       "slug": "miehexrevolution",
       "title": "MieHex:Revolution",
-      "version_id": "Sp2FDtOr",
-      "version_number": "1.0.3.7+0.11.4",
+      "version_id": "rfoCHmgE",
+      "version_number": "1.0.3.8+0.11.4",
       "version_type": "release",
-      "filename": "miehex_revolution-fabric-1.0.3.7+0.11.4.jar",
-      "url": "https://cdn.modrinth.com/data/vmlwjgbu/versions/Sp2FDtOr/miehex_revolution-fabric-1.0.3.7%2B0.11.4.jar",
-      "sha1": "9d03a6c6d85b5e3748b12adb3c943dec8032d2a5",
-      "sha512": "8e0f54b1e1f37638b4827a3b3eb3d6567c76b6e3a52bb700564296c6e45fe8e80df78fddc87259cb75b940ce75717c04e01124102e0c34cd715023afa0476d39",
-      "size": 2571498,
+      "filename": "miehex_revolution-fabric-1.0.3.8+0.11.4.jar",
+      "url": "https://cdn.modrinth.com/data/vmlwjgbu/versions/rfoCHmgE/miehex_revolution-fabric-1.0.3.8%2B0.11.4.jar",
+      "sha1": "719f5acd39154884fbb677f5ad7c0dc906c4004b",
+      "sha512": "549f8bffdc519035f414ff5f9d776f8b15093e74d3cab81c1a489b8b9519d05e0e76de604d8f630e45948e6a5ef73ade25835d8ba614f6b9b8524f3d0019c6b2",
+      "size": 4087388,
       "required_deps": [
-        "lhGA9TYQ",
-        "P7dR8mSH",
+        "nTW3yKrm",
         "Ha28R6CL",
+        "lhGA9TYQ",
         "9s6osm5g",
-        "nTW3yKrm"
+        "P7dR8mSH"
       ]
     },
     "modmenu": {

@@ -1,13 +1,13 @@
 name = "MieHex:Revolution"
-filename = "miehex_revolution-fabric-1.0.3.7+0.11.4.jar"
+filename = "miehex_revolution-fabric-1.0.3.8+0.11.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vmlwjgbu/versions/Sp2FDtOr/miehex_revolution-fabric-1.0.3.7%2B0.11.4.jar"
+url = "https://cdn.modrinth.com/data/vmlwjgbu/versions/rfoCHmgE/miehex_revolution-fabric-1.0.3.8%2B0.11.4.jar"
 hash-format = "sha512"
-hash = "8e0f54b1e1f37638b4827a3b3eb3d6567c76b6e3a52bb700564296c6e45fe8e80df78fddc87259cb75b940ce75717c04e01124102e0c34cd715023afa0476d39"
+hash = "549f8bffdc519035f414ff5f9d776f8b15093e74d3cab81c1a489b8b9519d05e0e76de604d8f630e45948e6a5ef73ade25835d8ba614f6b9b8524f3d0019c6b2"
 
 [update]
 [update.modrinth]
 mod-id = "vmlwjgbu"
-version = "Sp2FDtOr"
+version = "rfoCHmgE"

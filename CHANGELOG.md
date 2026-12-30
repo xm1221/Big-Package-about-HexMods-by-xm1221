@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.0-bp.1.1] - 2026-12-30
+
+### Added
+- CustomSkinLoader `15.2` 及精简皮肤源配置。
+
+### Changed
+- MieHex:Revolution 升级至 `1.0.3.8+0.11.4`。
+
 ## [2.0.0-bp.1] - 2026-12-30
 
 ### Changed
