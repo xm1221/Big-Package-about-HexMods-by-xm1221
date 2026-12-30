@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import argparse
-import datetime as dt
 import html
 import json
 import pathlib
@@ -70,18 +69,18 @@ def render_unsup_ini(meta: dict[str, object]) -> str:
         f"modpack_name={pack_name}",
         "",
         "[colors]",
-        "background=140F1E",
-        "title=F2EEFB",
-        "subtitle=B6A8CF",
-        "progress=A855F7",
-        "progress_track=2D243F",
-        "dialog=F2EEFB",
-        "button=7E22CE",
-        "button_text=FAF5FF",
-        "question=C084FC",
-        "info=60A5FA",
-        "warning=FBBF24",
-        "error=F87171",
+        "background=141218",
+        "title=E6E0E9",
+        "subtitle=CAC4D0",
+        "progress=D0BCFF",
+        "progress_track=49454F",
+        "dialog=E6E0E9",
+        "button=D0BCFF",
+        "button_text=381E72",
+        "question=D0BCFF",
+        "info=CCC2DC",
+        "warning=EFB8C8",
+        "error=F2B8B5",
         "",
     ])
 
@@ -215,28 +214,11 @@ def build_prism_zip(
         zout.writestr(".minecraft/unsup.ini", unsup_ini.encode("utf-8"))
 
 
-def render_index_html(
-    meta: dict[str, object],
-    *,
-    total_mods: int,
-    modrinth_count: int,
-    local_count: int,
-    client_only_count: int,
-    server_only_count: int,
-    updated_at: str,
-) -> str:
-    # Constraint brief (Refactoring UI):
-    # - Tokens: obsidian-violet canvas (#0f0c16), surface (#181322), inset (#0b0910),
-    #   amethyst CTA (#7e22ce, text #faf5ff, contrast > 6.5:1), text ramp (#f2eefb / #b6a8cf / #9b8cb8).
-    # - Weights: 400 and 600 only. Measure <= 65ch. One primary CTA (mrpack bootstrap).
-    # - Zero external CDN dependencies for reliable China loading.
+def render_index_html(meta: dict[str, object]) -> str:
+    # Material 3 baseline dark scheme (seed #6750A4), M3 type scale and shape tokens.
     name = html.escape(str(meta["pack_name"]))
     version = html.escape(str(meta["pack_version"]))
     mc = html.escape(str(meta["mc"]))
-    loader = html.escape(str(meta["fabric_loader"]))
-    hex_ver = html.escape(str(meta["hexcasting"]))
-    domain = html.escape(str(meta["pack_domain"]))
-    pack_url = f"https://{domain}/pack/pack.toml"
     jvm_arg = "-javaagent:unsup.jar"
 
     return f"""<!doctype html>
@@ -244,366 +226,196 @@ def render_index_html(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{name} · 自动更新引导</title>
+  <meta name="color-scheme" content="dark">
+  <title>{name}</title>
   <style>
     :root {{
-      --bg: #0f0c16;
-      --surface: #181322;
-      --inset: #0b0910;
-      --border: #2d243f;
-      --border-strong: #433560;
-      --text: #f2eefb;
-      --text-2: #b6a8cf;
-      --text-3: #9b8cb8;
-      --primary: #7e22ce;
-      --primary-hover: #9333ea;
-      --primary-text: #faf5ff;
-      --accent: #c084fc;
-      --accent-soft: rgba(168, 85, 247, 0.14);
-      --ok: #4ade80;
-      --warn-bg: rgba(251, 191, 36, 0.08);
-      --warn-border: rgba(251, 191, 36, 0.35);
-      --warn-text: #fde68a;
-      --radius: 10px;
-      --font-sans: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-      --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+      --md-sys-color-primary: #D0BCFF;
+      --md-sys-color-on-primary: #381E72;
+      --md-sys-color-secondary-container: #4A4458;
+      --md-sys-color-on-secondary-container: #E8DEF8;
+      --md-sys-color-surface: #141218;
+      --md-sys-color-surface-container: #211F26;
+      --md-sys-color-surface-container-highest: #36343B;
+      --md-sys-color-on-surface: #E6E0E9;
+      --md-sys-color-on-surface-variant: #CAC4D0;
+      --md-sys-color-outline-variant: #49454F;
+      --md-sys-shape-corner-medium: 12px;
+      --md-sys-shape-corner-small: 8px;
+      --md-sys-shape-corner-full: 9999px;
+      --font: Roboto, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --font-mono: "Roboto Mono", ui-monospace, Consolas, monospace;
     }}
     * {{ box-sizing: border-box; }}
-    html, body {{
+    body {{
       margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 16px;
-      line-height: 1.6;
+      background: var(--md-sys-color-surface);
+      color: var(--md-sys-color-on-surface);
+      font-family: var(--font);
       -webkit-font-smoothing: antialiased;
     }}
-    .wrap {{
-      max-width: 820px;
+    main {{
+      max-width: 600px;
       margin: 0 auto;
-      padding: 48px 20px 72px;
+      padding: 64px 24px;
     }}
-    .badge {{
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border-strong);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }}
+    /* Headline Large */
     h1 {{
-      margin: 16px 0 12px;
+      margin: 0;
       font-size: 32px;
-      line-height: 1.2;
-      font-weight: 600;
-      letter-spacing: -0.02em;
+      line-height: 40px;
+      font-weight: 400;
     }}
-    .lead {{
-      margin: 0 0 28px;
-      color: var(--text-2);
-      max-width: 60ch;
+    /* Body Medium */
+    .supporting {{
+      margin: 8px 0 32px;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0.25px;
+      color: var(--md-sys-color-on-surface-variant);
     }}
     .actions {{
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 16px;
+      gap: 8px;
     }}
+    /* M3 common buttons: 40dp height, full corner, Label Large */
     .btn {{
+      position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 0 18px;
-      border-radius: 8px;
-      border: 1px solid transparent;
+      height: 40px;
+      padding: 0 24px;
+      border: none;
+      border-radius: var(--md-sys-shape-corner-full);
       font-family: inherit;
-      font-size: 15px;
-      font-weight: 600;
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      letter-spacing: 0.1px;
       text-decoration: none;
       cursor: pointer;
-      transition: background 0.15s ease, border-color 0.15s ease;
+      overflow: hidden;
     }}
+    .btn::before {{
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: currentColor;
+      opacity: 0;
+      transition: opacity 150ms;
+    }}
+    .btn:hover::before {{ opacity: 0.08; }}
+    .btn:active::before {{ opacity: 0.10; }}
     .btn:focus-visible {{
-      outline: 2px solid var(--accent);
+      outline: 3px solid var(--md-sys-color-primary);
       outline-offset: 2px;
     }}
-    .btn-primary {{
-      background: var(--primary);
-      color: var(--primary-text);
-      box-shadow: 0 1px 0 rgba(255,255,255,0.12) inset, 0 6px 16px rgba(0,0,0,0.35);
+    .btn-filled {{
+      background: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary);
     }}
-    .btn-primary:hover {{
-      background: var(--primary-hover);
-    }}
-    .btn-secondary {{
-      background: var(--surface);
-      color: var(--text);
-      border-color: var(--border-strong);
-    }}
-    .btn-secondary:hover {{
-      background: #211a30;
-    }}
-    .sublinks {{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 36px;
-      font-size: 14px;
-      color: var(--text-3);
-    }}
-    .sublinks a {{
-      color: var(--text-2);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }}
-    .sublinks a:hover {{
-      color: var(--text);
-    }}
-    .stats {{
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 12px;
-      margin-bottom: 40px;
-    }}
-    .stat {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-    }}
-    .stat-label {{
-      font-size: 12px;
-      color: var(--text-3);
-      margin-bottom: 4px;
-    }}
-    .stat-value {{
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--text);
-      font-variant-numeric: tabular-nums;
-    }}
-    h2 {{
-      margin: 36px 0 12px;
-      font-size: 20px;
-      font-weight: 600;
-      line-height: 1.3;
+    .btn-tonal {{
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
     }}
     .card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px 22px;
-      margin-bottom: 16px;
+      margin-top: 40px;
+      padding: 16px;
+      background: var(--md-sys-color-surface-container);
+      border-radius: var(--md-sys-shape-corner-medium);
     }}
-    .card h3 {{
-      margin: 0 0 10px;
+    /* Title Medium */
+    h2 {{
+      margin: 0 0 8px;
       font-size: 16px;
-      font-weight: 600;
+      line-height: 24px;
+      font-weight: 500;
+      letter-spacing: 0.15px;
     }}
-    .card ol {{
-      margin: 0;
-      padding-left: 20px;
-      color: var(--text-2);
-    }}
-    .card li {{
-      margin-bottom: 8px;
-    }}
-    .card li:last-child {{
-      margin-bottom: 0;
-    }}
-    .copy-row {{
-      display: flex;
-      flex-wrap: wrap;
-      align-items: stretch;
-      gap: 8px;
-      margin: 12px 0 6px;
-    }}
-    code.block, pre.block {{
-      margin: 0;
-      background: var(--inset);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-family: var(--font-mono);
+    /* Body Medium */
+    .card p {{
+      margin: 0 0 12px;
       font-size: 14px;
-      color: var(--text);
-      overflow-x: auto;
+      line-height: 20px;
+      letter-spacing: 0.25px;
+      color: var(--md-sys-color-on-surface-variant);
     }}
-    code.block {{
-      flex: 1;
-      min-width: 220px;
+    .card p:last-child {{ margin-bottom: 0; }}
+    .field {{
       display: flex;
       align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 4px 4px 4px 16px;
+      background: var(--md-sys-color-surface-container-highest);
+      border-radius: var(--md-sys-shape-corner-small);
     }}
-    code.inline {{
-      background: var(--inset);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1px 6px;
+    .field code {{
+      flex: 1;
       font-family: var(--font-mono);
-      font-size: 0.9em;
-      color: var(--text);
-    }}
-    .copy-btn {{
-      min-height: 40px;
-      padding: 0 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      background: #211a30;
-      color: var(--text);
-      font-family: inherit;
       font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
+      color: var(--md-sys-color-on-surface);
+      overflow-x: auto;
+      white-space: nowrap;
     }}
-    .copy-btn:hover {{ background: #2b223e; }}
-    .copy-btn[data-copied="true"] {{
-      border-color: var(--ok);
-      color: var(--ok);
+    .btn-text {{
+      background: transparent;
+      color: var(--md-sys-color-primary);
+      padding: 0 12px;
     }}
-    .callout {{
-      background: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      color: var(--warn-text);
-      font-size: 14px;
-      margin-top: 16px;
-    }}
-    .callout strong {{ color: #fef3c7; }}
     footer {{
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--text-3);
-      font-size: 13px;
+      margin-top: 24px;
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: 0.4px;
+      color: var(--md-sys-color-on-surface-variant);
     }}
-    footer a {{
-      color: var(--text-2);
-    }}
-    @media (max-width: 520px) {{
-      .wrap {{ padding: 32px 16px 56px; }}
-      h1 {{ font-size: 26px; }}
-      .actions .btn {{ width: 100%; }}
-    }}
+    footer a {{ color: var(--md-sys-color-primary); }}
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">v{version} · 自动同步版</span>
+  <main>
     <h1>{name}</h1>
-    <p class="lead">
-      基于 <strong>packwiz + unsup {UNSUP_VERSION}</strong> 的增量更新分发包。首次仅需导入几百 KB 的空壳引导包，后续启动游戏时自动对齐最新模组与默认配置，不覆盖个人 <code class="inline">options.txt</code>。
-    </p>
+    <p class="supporting">Minecraft {mc} · Fabric · v{version}</p>
 
     <div class="actions">
-      <a class="btn btn-primary" href="/downloads/bigpack-bootstrap.mrpack" download>下载通用空壳包 (.mrpack)</a>
-      <a class="btn btn-secondary" href="/downloads/bigpack-prism.zip" download>下载 Prism 专用包 (.zip)</a>
-    </div>
-    <div class="sublinks">
-      <span>PCL2 / HMCL / Modrinth App 选通用包</span>
-      <a href="/downloads/unsup.jar" download>单独下载 unsup.jar</a>
-      <a href="/downloads/unsup.ini" download>单独下载 unsup.ini</a>
-      <a href="/pack/pack.toml">查看 pack.toml</a>
+      <a class="btn btn-filled" href="/downloads/bigpack.mrpack" download>下载 .mrpack</a>
+      <a class="btn btn-tonal" href="/downloads/bigpack.zip" download>下载 .zip</a>
     </div>
 
-    <section class="stats" aria-label="整合包信息">
-      <div class="stat">
-        <div class="stat-label">游戏与加载器</div>
-        <div class="stat-value">{mc} · Fabric {loader}</div>
+    <section class="card">
+      <h2>安装</h2>
+      <p>导入启动器并开启版本隔离，然后在 JVM 参数中添加：</p>
+      <div class="field">
+        <code>{jvm_arg}</code>
+        <button class="btn btn-text" type="button" data-copy="{jvm_arg}">复制</button>
       </div>
-      <div class="stat">
-        <div class="stat-label">咒法学核心</div>
-        <div class="stat-value">Hex Casting {hex_ver}</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">模组总数</div>
-        <div class="stat-value">{total_mods}（{modrinth_count} 远程 + {local_count} 托管）</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">清单更新时间</div>
-        <div class="stat-value">{updated_at}</div>
-      </div>
+      <p>.zip 导入 Prism Launcher 时无需添加此参数。之后启动游戏会自动更新。</p>
     </section>
 
-    <h2>客户端安装步骤</h2>
-
-    <div class="card">
-      <h3>PCL2 / HMCL / Modrinth App</h3>
-      <ol>
-        <li>点击上方按钮下载 <code class="inline">bigpack-bootstrap.mrpack</code>，拖入启动器安装并确认已开启<strong>版本隔离</strong>。</li>
-        <li>打开该版本的「版本设置 → JVM 参数」，粘贴下方参数（注意前面有空格与现有参数隔开）：</li>
-      </ol>
-      <div class="copy-row">
-        <code class="block" id="jvm-arg">{jvm_arg}</code>
-        <button class="copy-btn" type="button" data-copy="{jvm_arg}">复制 JVM 参数</button>
-      </div>
-      <ol start="3">
-        <li>正常启动游戏，等待 unsup 自动下载全部模组与配置即可进服；以后更新只需重启游戏。</li>
-      </ol>
-    </div>
-
-    <div class="card">
-      <h3>Prism Launcher</h3>
-      <ol>
-        <li>下载 <code class="inline">bigpack-prism.zip</code>，直接拖入 Prism 导入。</li>
-        <li>已内置 <code class="inline">diy.y2k.unsup.json</code> 组件与自托管源，无需手动添加 JVM 参数，启动即可自动同步。</li>
-      </ol>
-    </div>
-
-    <div class="callout">
-      <strong>排错提示：找不到 unsup.jar？</strong><br>
-      最常见原因是 PCL2 / HMCL 未开启<strong>版本隔离</strong>，导致启动器工作目录仍在 <code class="inline">.minecraft/</code>，而空壳包文件被放到了 <code class="inline">.minecraft/versions/&lt;版本名&gt;/</code>。请开启版本隔离（或确认 <code class="inline">unsup.jar</code> 与 <code class="inline">unsup.ini</code> 位于当前实例的启动目录）。
-    </div>
-
-    <h2>服务端接入</h2>
-    <div class="card">
-      <h3>使用同一份 pack.toml 对齐双端</h3>
-      <p style="margin:0 0 10px;color:var(--text-2);font-size:14px;">
-        清单已区分端侧（当前含 {client_only_count} 个纯客户端模组与 {server_only_count} 个纯服务端模组），<code class="inline">preset=minecraft</code> 会在服务端自动跳过客户端模组并识别 <code class="inline">nogui</code>。
-      </p>
-      <pre class="block">java -javaagent:unsup.jar -jar fabric-server-launch.jar nogui</pre>
-      <div class="copy-row" style="margin-top:10px;">
-        <code class="block">{pack_url}</code>
-        <button class="copy-btn" type="button" data-copy="{pack_url}">复制清单地址</button>
-      </div>
-    </div>
-
     <footer>
-      更新源由 GitHub Actions 自动校验并发布至 <code class="inline">{domain}</code>（单文件门禁 &lt; 25 MiB）。
-      如遇模组冲突或拉取失败，请在 <a href="https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/issues">GitHub Issues</a> 反馈。
+      找不到 unsup.jar？请开启版本隔离后重试。·
+      <a href="https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/issues">反馈问题</a>
     </footer>
   </main>
-
   <script>
     for (const btn of document.querySelectorAll('[data-copy]')) {{
       btn.addEventListener('click', async () => {{
-        const text = btn.getAttribute('data-copy');
-        const original = btn.textContent;
+        const text = btn.dataset.copy;
         try {{
           await navigator.clipboard.writeText(text);
         }} catch {{
           const ta = document.createElement('textarea');
           ta.value = text;
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
           document.body.appendChild(ta);
           ta.select();
           document.execCommand('copy');
-          document.body.removeChild(ta);
+          ta.remove();
         }}
         btn.textContent = '已复制';
-        btn.dataset.copied = 'true';
-        setTimeout(() => {{
-          btn.textContent = original;
-          delete btn.dataset.copied;
-        }}, 1600);
+        setTimeout(() => {{ btn.textContent = '复制'; }}, 1500);
       }});
     }}
   </script>
@@ -691,8 +503,8 @@ def main() -> int:
     (maven_dir / f"{jar_name}.sha512").write_text(UNSUP_SHA512, encoding="ascii")
 
     # 3. Build bootstrap packs
-    build_bootstrap_mrpack(meta, unsup_jar, unsup_ini, downloads_dir / "bigpack-bootstrap.mrpack")
-    build_prism_zip(meta, unsup_ini, downloads_dir / "bigpack-prism.zip")
+    build_bootstrap_mrpack(meta, unsup_jar, unsup_ini, downloads_dir / "bigpack.mrpack")
+    build_prism_zip(meta, unsup_ini, downloads_dir / "bigpack.zip")
 
     # 4. Write _headers and landing page index.html
     (out_dir / "_headers").write_text(render_headers(), encoding="utf-8", newline="\n")
@@ -704,26 +516,7 @@ def main() -> int:
         newline="\n",
     )
 
-    active = [e for e in mods.values() if e.get("status") == "active"]
-    modrinth_count = sum(1 for e in active if e.get("source") == "modrinth")
-    local_count = sum(1 for e in active if e.get("source") in ("local", "override-temp"))
-    client_only_count = sum(1 for e in active if e.get("side") == "client")
-    server_only_count = sum(1 for e in active if e.get("side") == "server")
-    updated_at = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
-
-    (out_dir / "index.html").write_text(
-        render_index_html(
-            meta,
-            total_mods=len(active),
-            modrinth_count=modrinth_count,
-            local_count=local_count,
-            client_only_count=client_only_count,
-            server_only_count=server_only_count,
-            updated_at=updated_at,
-        ),
-        encoding="utf-8",
-        newline="\n",
-    )
+    (out_dir / "index.html").write_text(render_index_html(meta), encoding="utf-8", newline="\n")
 
     # 5. Enforce Cloudflare 25 MiB / 20,000 file gates
     file_count, total_bytes, (largest_rel, largest_sz) = enforce_static_limits(out_dir)

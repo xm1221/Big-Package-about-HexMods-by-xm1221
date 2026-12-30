@@ -2,34 +2,27 @@ name: Deploy Pack to Cloudflare
 
 on:
   push:
-    branches: [main]
-    paths:
-      - "pack/**"
-      - "manifest/**"
-      - "scripts/**"
-      - "wrangler.jsonc"
-      - ".github/workflows/deploy-pack.yml"
-  workflow_dispatch:
+    tags:
+      - "v*"
+      - "!*-legacy"
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Validate manifest, side tags, and overrides hygiene
+      - name: Validate
         run: python scripts/validate.py
 
-      - name: Build dist/ static site and check 25 MiB / 20k file gates
+      - name: Build dist/
         run: python scripts/build_site.py
 
-      - name: Deploy static assets to Cloudflare Workers
+      - name: Deploy
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
