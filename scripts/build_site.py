@@ -69,18 +69,18 @@ def render_unsup_ini(meta: dict[str, object]) -> str:
         f"modpack_name={pack_name}",
         "",
         "[colors]",
-        "background=141218",
-        "title=E6E0E9",
-        "subtitle=CAC4D0",
-        "progress=D0BCFF",
-        "progress_track=49454F",
-        "dialog=E6E0E9",
-        "button=D0BCFF",
-        "button_text=381E72",
-        "question=D0BCFF",
-        "info=CCC2DC",
-        "warning=EFB8C8",
-        "error=F2B8B5",
+        "background=FFFFFF",
+        "title=1D1B20",
+        "subtitle=49454F",
+        "progress=0EA5E9",
+        "progress_track=E0F2FE",
+        "dialog=1D1B20",
+        "button=0077CC",
+        "button_text=FFFFFF",
+        "question=7C3AED",
+        "info=0EA5E9",
+        "warning=B45309",
+        "error=B3261E",
         "",
     ])
 
@@ -226,20 +226,22 @@ def render_index_html(meta: dict[str, object]) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <title>{name}</title>
   <style>
     :root {{
-      --md-sys-color-primary: #D0BCFF;
-      --md-sys-color-on-primary: #381E72;
-      --md-sys-color-secondary-container: #4A4458;
-      --md-sys-color-on-secondary-container: #E8DEF8;
-      --md-sys-color-surface: #141218;
-      --md-sys-color-surface-container: #211F26;
-      --md-sys-color-surface-container-highest: #36343B;
-      --md-sys-color-on-surface: #E6E0E9;
-      --md-sys-color-on-surface-variant: #CAC4D0;
-      --md-sys-color-outline-variant: #49454F;
+      --md-sys-color-primary: #0077CC;
+      --md-sys-color-on-primary: #FFFFFF;
+      --md-sys-color-secondary-container: #E0F2FE;
+      --md-sys-color-on-secondary-container: #0C4A6E;
+      --md-sys-color-surface: #FFFFFF;
+      --md-sys-color-surface-container: rgba(246, 250, 255, 0.9);
+      --md-sys-color-surface-container-highest: #EAF2FA;
+      --md-sys-color-on-surface: #1A1D24;
+      --md-sys-color-on-surface-variant: #475569;
+      --md-sys-color-outline-variant: #D6E4F2;
+      --gradient-title: linear-gradient(125deg, #7C3AED 0%, #0284C7 55%, #0EA5E9 100%);
+      --gradient-accent: linear-gradient(135deg, #7C3AED 0%, #0077CC 70%, #0284C7 100%);
       --md-sys-shape-corner-medium: 12px;
       --md-sys-shape-corner-small: 8px;
       --md-sys-shape-corner-full: 9999px;
@@ -247,9 +249,17 @@ def render_index_html(meta: dict[str, object]) -> str:
       --font-mono: "Roboto Mono", ui-monospace, Consolas, monospace;
     }}
     * {{ box-sizing: border-box; }}
+    html {{
+      min-height: 100%;
+      background:
+        radial-gradient(720px 420px at 14% 0%, rgba(124, 58, 237, 0.11), transparent 68%),
+        radial-gradient(760px 440px at 88% 4%, rgba(56, 189, 248, 0.22), transparent 68%),
+        radial-gradient(560px 360px at 65% 96%, rgba(34, 211, 238, 0.10), transparent 70%),
+        var(--md-sys-color-surface);
+    }}
     body {{
       margin: 0;
-      background: var(--md-sys-color-surface);
+      background: transparent;
       color: var(--md-sys-color-on-surface);
       font-family: var(--font);
       -webkit-font-smoothing: antialiased;
@@ -264,7 +274,12 @@ def render_index_html(meta: dict[str, object]) -> str:
       margin: 0;
       font-size: 32px;
       line-height: 40px;
-      font-weight: 400;
+      font-weight: 600;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
     }}
     /* Body Medium */
     .supporting {{
@@ -307,14 +322,15 @@ def render_index_html(meta: dict[str, object]) -> str:
       transition: opacity 150ms;
     }}
     .btn:hover::before {{ opacity: 0.08; }}
-    .btn:active::before {{ opacity: 0.10; }}
+    .btn:active::before {{ opacity: 0.12; }}
     .btn:focus-visible {{
       outline: 3px solid var(--md-sys-color-primary);
       outline-offset: 2px;
     }}
     .btn-filled {{
-      background: var(--md-sys-color-primary);
+      background: var(--gradient-accent);
       color: var(--md-sys-color-on-primary);
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.28);
     }}
     .btn-tonal {{
       background: var(--md-sys-color-secondary-container);
@@ -324,6 +340,7 @@ def render_index_html(meta: dict[str, object]) -> str:
       margin-top: 40px;
       padding: 16px;
       background: var(--md-sys-color-surface-container);
+      border: 1px solid var(--md-sys-color-outline-variant);
       border-radius: var(--md-sys-shape-corner-medium);
     }}
     /* Title Medium */
@@ -510,8 +527,8 @@ def main() -> int:
     (out_dir / "_headers").write_text(render_headers(), encoding="utf-8", newline="\n")
     (out_dir / "404.html").write_text(
         "<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>404</title>"
-        "<body style='background:#0f0c16;color:#f2eefb;font-family:system-ui;padding:48px'>"
-        "<h1>404 · 页面不存在</h1><p><a style='color:#c084fc' href='/'>返回下载引导页</a></p></body></html>\n",
+        "<body style='background:#FFFFFF;color:#1A1D24;font-family:system-ui;padding:48px'>"
+        "<h1>404 · 页面不存在</h1><p><a style='color:#0077CC' href='/'>返回下载页</a></p></body></html>\n",
         encoding="utf-8",
         newline="\n",
     )

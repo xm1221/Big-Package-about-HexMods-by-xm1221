@@ -12,7 +12,7 @@
 
 ## 首次部署配置
 
-1. GitHub 仓库 Secrets：`CLOUDFLARE_API_TOKEN`（Workers Scripts: Edit）、`CLOUDFLARE_ACCOUNT_ID`。
+1. GitHub 仓库 Secret：`CLOUDFLARE_API_TOKEN`（Workers Scripts: Edit + Account Settings: Read）。
 2. 首次部署后，在 Cloudflare 的 `hex-bigpack` Worker 上绑定自定义域名 `pack.xm1221.cn`。
 
 ## dist/ 结构

@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [2.0.0-rc.1] - 2026-12-30
+## [2.0.0-bp.1] - 2026-12-30
 
 ### Changed
 - 模组列表改为 1230 版整合包，共 136 个模组。

@@ -1,4 +1,4 @@
-# 小咩的咒法学大包 — 分层模组清单 (2.0.0-rc.1)
+# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.1)
 
 - Minecraft: `1.20.1` · Fabric Loader: `0.20.1` · Hex Casting: `0.11.4` · Java: `17`
 - 自动更新源: `https://pack.xm1221.cn/pack/pack.toml`

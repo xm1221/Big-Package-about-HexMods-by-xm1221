@@ -1,6 +1,6 @@
 name = "小咩的咒法学大包"
 author = "xm1221"
-version = "2.0.0-rc.1"
+version = "2.0.0-bp.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
