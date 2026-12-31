@@ -19,7 +19,7 @@
 
 **找不到 unsup.jar**：开启版本隔离后重试。
 
-**自动更新仍失败**：前往 [GitHub Releases](https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest) 下载完整版 `*-client.mrpack` 手动导入。
+**自动更新仍失败**：前往 [GitHub Releases](https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest) 下载完整包。不带 `auto-update` 的版本无需添加 `-javaagent:unsup.jar`；带 `auto-update` 的版本仍含全部模组，额外内置 unsup，加上上方参数即可自动更新。
 
 **其他问题**：到 [Issues](https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/issues) 反馈，附上 `logs/latest.log`。
 
@@ -31,7 +31,7 @@
 java -javaagent:unsup.jar -jar fabric-server-launch.jar nogui
 ```
 
-也可以直接从 [GitHub Releases](https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest) 下载完整版 `*-server.zip`。
+也可以直接从 [GitHub Releases](https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest) 下载完整版 `*-server.zip`（不自动更新）或 `*-server-auto-update.zip`（内置 unsup）。
 
 ## 链接
 

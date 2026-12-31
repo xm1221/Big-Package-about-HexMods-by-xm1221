@@ -15,9 +15,11 @@ from pack_lib import (
     OVERRIDES_DIR,
     REPO_ROOT,
     VALID_LAYERS,
+    fetch_unsup_jar,
     http_download,
     load_layers,
     load_lock,
+    render_unsup_ini,
     resolve_blocked_mods,
     sha512_bytes,
 )
@@ -48,6 +50,9 @@ def build_client_mrpack(
     lock_mods: dict[str, Any],
     out_path: pathlib.Path,
     include_global_packs: bool,
+    *,
+    unsup_jar: pathlib.Path | None = None,
+    unsup_ini: str | None = None,
 ) -> pathlib.Path:
     allowed_local_jars = {
         entry["filename"]
@@ -74,11 +79,12 @@ def build_client_mrpack(
             "fileSize": lentry["size"],
         })
 
+    auto_update = unsup_jar is not None and unsup_ini is not None
     index_obj = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": meta["pack_version"],
-        "name": meta["pack_name"],
+        "versionId": f"{meta['pack_version']}-auto-update" if auto_update else meta["pack_version"],
+        "name": f"{meta['pack_name']}（自动更新）" if auto_update else meta["pack_name"],
         "summary": f"Hex Casting {meta['hexcasting']} Pack ({meta['mc']} Fabric {meta['fabric_loader']})",
         "dependencies": {
             "minecraft": meta["mc"],
@@ -100,8 +106,15 @@ def build_client_mrpack(
                 if not include_global_packs and (rel.startswith("global_packs/") or rel.startswith("kubejs/")):
                     continue
                 zout.write(p, f"overrides/{rel}")
+        if auto_update:
+            assert unsup_jar is not None and unsup_ini is not None
+            zout.write(unsup_jar, "overrides/unsup.jar")
+            zout.writestr("overrides/unsup.ini", unsup_ini.encode("utf-8"))
 
-    print(f"[CLIENT] Built {out_path} ({len(files)} Modrinth + {len(allowed_local_jars)} local mods)")
+    print(
+        f"[CLIENT] Built {out_path} ({len(files)} Modrinth + {len(allowed_local_jars)} local mods, "
+        f"auto_update={auto_update})"
+    )
     return out_path
 
 
@@ -125,6 +138,9 @@ def build_server_zip(
     out_path: pathlib.Path,
     download_jars: bool,
     include_global_packs: bool,
+    *,
+    unsup_jar: pathlib.Path | None = None,
+    unsup_ini: str | None = None,
 ) -> pathlib.Path:
     server_mods = [(mid, entry) for mid, entry in selected if entry["side"] in ("both", "server")]
     excluded_client = [mid for mid, entry in selected if entry["side"] == "client"]
@@ -185,10 +201,16 @@ def build_server_zip(
                 jar_path = download_cached_jar(lentry)
                 zout.write(jar_path, f"mods/{lentry['filename']}")
 
+        auto_update = unsup_jar is not None and unsup_ini is not None
+        if auto_update:
+            assert unsup_jar is not None and unsup_ini is not None
+            zout.write(unsup_jar, "unsup.jar")
+            zout.writestr("unsup.ini", unsup_ini.encode("utf-8"))
+
     print(
         f"[SERVER] Built {out_path} "
         f"({len(server_mods)} server mods incl. {len(server_local_jars)} local jars, "
-        f"{len(excluded_client)} client-only excluded, jars={download_jars})"
+        f"{len(excluded_client)} client-only excluded, jars={download_jars}, auto_update={auto_update})"
     )
     return out_path
 
@@ -257,6 +279,11 @@ def main() -> int:
     parser.add_argument("--client", action="store_true", help="Build client .mrpack")
     parser.add_argument("--server", action="store_true", help="Build server .zip")
     parser.add_argument("--download-server-jars", action="store_true", help="Embed downloaded jars into server zip")
+    parser.add_argument(
+        "--with-auto-update",
+        action="store_true",
+        help="Also emit full client/server packs bundled with unsup.jar and unsup.ini",
+    )
     parser.add_argument("--layers", help="Comma-separated layer subset (e.g., L0,L1,L2)")
     parser.add_argument("--skip-blocked", action="store_true", help="Skip mods blocked by pending dependencies")
     parser.add_argument("--write-modlist", action="store_true", help="Generate MODLIST.md")
@@ -282,8 +309,24 @@ def main() -> int:
     out_dir = REPO_ROOT / args.out_dir
     base_name = f"hex-bigpack-{meta['pack_version']}{suffix}"
 
+    unsup_jar: pathlib.Path | None = None
+    unsup_ini: str | None = None
+    if args.with_auto_update and (args.client or args.server):
+        unsup_jar = fetch_unsup_jar()
+        unsup_ini = render_unsup_ini(meta, pack_path="pack")
+
     if args.client:
         build_client_mrpack(meta, selected, lock_mods, out_dir / f"{base_name}-client.mrpack", include_global_packs)
+        if unsup_jar is not None and unsup_ini is not None:
+            build_client_mrpack(
+                meta,
+                selected,
+                lock_mods,
+                out_dir / f"{base_name}-client-auto-update.mrpack",
+                include_global_packs,
+                unsup_jar=unsup_jar,
+                unsup_ini=unsup_ini,
+            )
     if args.server:
         build_server_zip(
             meta,
@@ -293,6 +336,17 @@ def main() -> int:
             args.download_server_jars,
             include_global_packs,
         )
+        if unsup_jar is not None and unsup_ini is not None:
+            build_server_zip(
+                meta,
+                selected,
+                lock_mods,
+                out_dir / f"{base_name}-server-auto-update.zip",
+                args.download_server_jars,
+                include_global_packs,
+                unsup_jar=unsup_jar,
+                unsup_ini=unsup_ini,
+            )
     if args.write_modlist:
         write_modlist_md(meta, mods, lock_mods, REPO_ROOT / "MODLIST.md")
 

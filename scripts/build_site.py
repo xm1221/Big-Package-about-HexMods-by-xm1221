@@ -17,22 +17,20 @@ import urllib.parse
 import zipfile
 
 from pack_lib import (
-    CACHE_DIR,
     DIST_DIR,
     MAX_STATIC_FILE_BYTES,
     MAX_STATIC_FILE_COUNT,
     MODS_DIR,
     OVERRIDES_DIR,
-    UNSUP_FALLBACK_URL,
     UNSUP_GROUP,
     UNSUP_SHA512,
     UNSUP_UID,
-    UNSUP_URL,
     UNSUP_VERSION,
-    http_download,
+    fetch_unsup_jar,
     load_layers,
     load_lock,
     render_pw_toml,
+    render_unsup_ini,
     sha1_bytes,
     sha256_bytes,
     sha512_bytes,
@@ -42,58 +40,6 @@ from pack_lib import (
 GITHUB_RELEASES_URL = "https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest"
 MODRINTH_CDN_PREFIX = "https://cdn.modrinth.com/"
 MCIM_CDN_PREFIX = "https://mod.mcimirror.top/"
-
-
-def fetch_unsup_jar() -> pathlib.Path:
-    """Download and verify official unsup jar (cached under .cache/)."""
-    cached = CACHE_DIR / f"unsup-{UNSUP_VERSION}.jar"
-    if cached.exists() and sha512_bytes(cached.read_bytes()) == UNSUP_SHA512:
-        return cached
-
-    last_err: Exception | None = None
-    for url in (UNSUP_URL, UNSUP_FALLBACK_URL):
-        try:
-            print(f"[UNSUP] Downloading {url} ...")
-            data = http_download(url, cached, timeout=60)
-            actual = sha512_bytes(data)
-            if actual != UNSUP_SHA512:
-                cached.unlink(missing_ok=True)
-                raise RuntimeError(f"SHA-512 mismatch for {url}: {actual}")
-            return cached
-        except Exception as exc:
-            last_err = exc
-            print(f"[UNSUP] Failed {url}: {exc}", file=sys.stderr)
-    raise RuntimeError(f"Could not download verified unsup-{UNSUP_VERSION}.jar: {last_err}")
-
-
-def render_unsup_ini(meta: dict[str, object], *, pack_path: str = "pack", label: str = "") -> str:
-    domain = str(meta["pack_domain"])
-    pack_name = str(meta["pack_name"]) + (f"（{label}）" if label else "")
-    return "\n".join([
-        "version=1",
-        "preset=minecraft",
-        "behavior=semi",
-        "source_format=packwiz",
-        f"source=https://{domain}/{pack_path}/pack.toml",
-        "",
-        "[branding]",
-        f"modpack_name={pack_name}",
-        "",
-        "[colors]",
-        "background=FFFFFF",
-        "title=1D1B20",
-        "subtitle=49454F",
-        "progress=0EA5E9",
-        "progress_track=E0F2FE",
-        "dialog=1D1B20",
-        "button=0077CC",
-        "button_text=FFFFFF",
-        "question=7C3AED",
-        "info=0EA5E9",
-        "warning=B45309",
-        "error=B3261E",
-        "",
-    ])
 
 
 def render_headers() -> str:
@@ -549,7 +495,7 @@ def render_index_html(meta: dict[str, object]) -> str:
 
     <section class="card">
       <h2>下载完整包</h2>
-      <p>自动更新仍然失败时，可前往 <a href="{GITHUB_RELEASES_URL}">GitHub Releases</a> 直接下载完整版客户端 <code>*-client.mrpack</code> 或服务端 <code>*-server.zip</code> 手动导入。</p>
+      <p>可前往 <a href="{GITHUB_RELEASES_URL}">GitHub Releases</a> 下载完整包体（含全部模组）：不带 <code>auto-update</code> 的版本无需添加 <code>-javaagent:unsup.jar</code>；带 <code>auto-update</code> 的版本额外内置 unsup，按上方参数配置即可自动更新。</p>
     </section>
 
     <footer>

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import pathlib
+import sys
 import tomllib
 import urllib.request
 from typing import Any
@@ -250,6 +251,58 @@ def write_packwiz_index(root_dir: pathlib.Path, meta: dict[str, Any]) -> str:
 
 def refresh_packwiz_index(meta: dict[str, Any]) -> str:
     return write_packwiz_index(PACK_DIR, meta)
+
+
+def fetch_unsup_jar() -> pathlib.Path:
+    """Download and verify official unsup jar (cached under .cache/)."""
+    cached = CACHE_DIR / f"unsup-{UNSUP_VERSION}.jar"
+    if cached.exists() and sha512_bytes(cached.read_bytes()) == UNSUP_SHA512:
+        return cached
+
+    last_err: Exception | None = None
+    for url in (UNSUP_URL, UNSUP_FALLBACK_URL):
+        try:
+            print(f"[UNSUP] Downloading {url} ...")
+            data = http_download(url, cached, timeout=60)
+            actual = sha512_bytes(data)
+            if actual != UNSUP_SHA512:
+                cached.unlink(missing_ok=True)
+                raise RuntimeError(f"SHA-512 mismatch for {url}: {actual}")
+            return cached
+        except Exception as exc:
+            last_err = exc
+            print(f"[UNSUP] Failed {url}: {exc}", file=sys.stderr)
+    raise RuntimeError(f"Could not download verified unsup-{UNSUP_VERSION}.jar: {last_err}")
+
+
+def render_unsup_ini(meta: dict[str, Any], *, pack_path: str = "pack", label: str = "") -> str:
+    domain = str(meta["pack_domain"])
+    pack_name = str(meta["pack_name"]) + (f"（{label}）" if label else "")
+    return "\n".join([
+        "version=1",
+        "preset=minecraft",
+        "behavior=semi",
+        "source_format=packwiz",
+        f"source=https://{domain}/{pack_path}/pack.toml",
+        "",
+        "[branding]",
+        f"modpack_name={pack_name}",
+        "",
+        "[colors]",
+        "background=FFFFFF",
+        "title=1D1B20",
+        "subtitle=49454F",
+        "progress=0EA5E9",
+        "progress_track=E0F2FE",
+        "dialog=1D1B20",
+        "button=0077CC",
+        "button_text=FFFFFF",
+        "question=7C3AED",
+        "info=0EA5E9",
+        "warning=B45309",
+        "error=B3261E",
+        "",
+    ])
 
 
 def resolve_blocked_mods(mods: dict[str, dict[str, Any]]) -> dict[str, list[str]]:

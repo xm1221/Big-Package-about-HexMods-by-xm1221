@@ -31,7 +31,7 @@ jobs:
         run: python scripts/validate.py
 
       - name: Build release artifacts
-        run: python scripts/build.py --client --server --download-server-jars --write-modlist
+        run: python scripts/build.py --client --server --download-server-jars --with-auto-update --write-modlist
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
@@ -39,5 +39,5 @@ jobs:
           generate_release_notes: true
           files: |
             dist/*.mrpack
-            dist/*-server.zip
+            dist/*-server*.zip
             MODLIST.md
