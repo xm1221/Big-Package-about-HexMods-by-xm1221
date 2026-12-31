@@ -1,4 +1,4 @@
-# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.2.1)
+# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.3)
 
 - Minecraft: `1.20.1` · Fabric Loader: `0.20.1` · Hex Casting: `0.11.4` · Java: `17`
 - 自动更新源: `https://pack.xm1221.cn/pack/pack.toml`
@@ -106,12 +106,14 @@
 | `xaeros-world-map` | Xaero's World Map | `modrinth` | `client` | `fabric-1.20.1-1.47.0` | Xaero's World Map |
 | `yacl` | YetAnotherConfigLib (YACL) | `modrinth` | `both` | `3.6.6+1.20.1-fabric` | YetAnotherConfigLib (YACL) |
 
-## L1 写咒工作流、引导与修复层 (9)
+## L1 写咒工作流、引导与修复层 (11)
 
 | ID | 名称 | 来源 | 端侧 | 版本 | 说明 |
 |---|---|---|---|---|---|
+| `abandoned-greatwork` | Abandoned Greatwork | `github` | `both` | `0.0.3` | Abandoned Greatwork（GitHub Releases） |
 | `almightly-staff` | Almightly Staff | `modrinth` | `both` | `0.0.6.13` | Almightly Staff |
 | `greatspellfix` | Greatspell Fix | `local` | `both` | `0.1.0` | 从原 greatspellfix.toml 固化（原 Modrinth 项目 3MxJu8SR API 已 404，防止 CDN 失效） |
+| `hexanime` | HexAnime | `github` | `both` | `0.1.0+1.20.1` | HexAnime（GitHub Releases） |
 | `hexbackport` | HexBackport | `modrinth` | `both` | `1.0.0` | HexBackport |
 | `hexboard` | HexBoard | `modrinth` | `both` | `0.1.1-fabric` | HexBoard |
 | `hexcessible` | Hexcessible | `modrinth` | `client` | `0.3.1` | Hexcessible |

@@ -149,8 +149,10 @@ def main() -> int:
     # Dependency audit across active lock entries
     known_project_ids: dict[str, str] = {}
     for mid, lentry in lock_mods.items():
-        known_project_ids[lentry["project_id"]] = mid
-        known_project_ids[lentry["slug"]] = mid
+        if lentry.get("project_id"):
+            known_project_ids[lentry["project_id"]] = mid
+        if lentry.get("slug"):
+            known_project_ids[lentry["slug"]] = mid
     for mid, entry in mods.items():
         if entry.get("modrinth_id"):
             known_project_ids.setdefault(entry["modrinth_id"], mid)

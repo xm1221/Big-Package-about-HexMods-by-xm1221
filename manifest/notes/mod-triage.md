@@ -9,9 +9,9 @@
 | 模组 | 层级 | 当前状态 | 说明 |
 |---|---|---|---|
 | `MieLib` | `L0` | `pending-publish` | 统一 `CastingVMHook` / `IotaDisplayHook` 底层库；**已上架的 4 款自研模组均硬依赖 `mielib >= 0.0.3`**，需先上架 Modrinth |
-| `Abandoned Greatwork` (`abandoned-greatwork`) | `L1` | `active` (`MXVnzTVl`) | 问天 (`hex_ponder`) + 真理水晶 + 笔记 + 法阵工程；承接主引导线（`HexGuide` 已放弃） |
+| `Abandoned Greatwork` (`abandoned-greatwork`) | `L1` | `active` (GitHub `0.0.3`) | 问天 (`hex_ponder`) + 真理水晶 + 笔记 + 法阵工程；承接主引导线（`HexGuide` 已放弃） |
 | `Almightly Staff` (`almightly-staff`) | `L1` | `active` (`cNfc18lF`) | 万法之杖法术库 IDE |
-| `HexAnime` (`hexanime`) | `L1` | `pending-publish` | 施法动作与玩家反馈（依赖 `playeranimator`） |
+| `HexAnime` (`hexanime`) | `L1` | `active` (GitHub `0.1.0+1.20.1`) | 施法动作与玩家反馈（双端，依赖 `playeranimator`） |
 | `MieHex` (`miehex`) | `L2` | `active` (`pzEVNdoK`) | 替代旧版 `overrides/mods/miehex-1.0.0.jar` |
 | `MieHex:Revolution` (`miehexrevolution`) | `L2` | `active` (`vmlwjgbu`) | 核心自研法术、理念方块与 Sigils 语法 |
 | `HexMob` (`hexmob`) | `L2` | `pending-publish` | 结晶之地 / 晶洞生灵 / 大环 Boss（需同步更新 Hex 0.11.4 并上架 Modrinth；依赖 `terrablender`） |

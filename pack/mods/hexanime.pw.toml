@@ -1,0 +1,8 @@
+name = "HexAnime"
+filename = "hexanime-fabric-0.1.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/xm1221/HexAnime/releases/download/0.1.0%2B1.20.1/hexanime-fabric-0.1.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "ccd3972b2e48d322c8682cbd59d72b624916f51bb2b41d064328d6dab558a055b1e51c338f8cb68366859d15e2fb669687b84f6d1d4398867c920885410aa499"

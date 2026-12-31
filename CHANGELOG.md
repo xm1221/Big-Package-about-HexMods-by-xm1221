@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.0-bp.3] - 2026-12-31
+
+### Added
+- `Abandoned Greatwork` `0.0.3`（GitHub Releases）。
+- `HexAnime` `0.1.0+1.20.1`（GitHub Releases）。
+- 下载站支持 MCIM 国内镜像源（`pack-cn/`）；GitHub Release 同时提供普通完整包与内置 unsup 的 `auto-update` 完整包。
+
+### Fixed
+- 补齐构建脚本对 `source = "github"` 模组的支持（`build_site.py`、`build.py`、`sync_mods.py`），并将 `hexanime` 端侧标记修正为双端（`both`）。
+
 ## [2.0.0-bp.2.1] - 2026-12-30
 
 ### Added

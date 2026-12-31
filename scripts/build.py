@@ -61,7 +61,7 @@ def build_client_mrpack(
     }
     files: list[dict[str, Any]] = []
     for mid, entry in selected:
-        if entry.get("source") != "modrinth":
+        if entry.get("source") not in ("modrinth", "github"):
             continue
         lentry = lock_mods[mid]
         side = entry["side"]
@@ -112,7 +112,7 @@ def build_client_mrpack(
             zout.writestr("overrides/unsup.ini", unsup_ini.encode("utf-8"))
 
     print(
-        f"[CLIENT] Built {out_path} ({len(files)} Modrinth + {len(allowed_local_jars)} local mods, "
+        f"[CLIENT] Built {out_path} ({len(files)} remote + {len(allowed_local_jars)} local mods, "
         f"auto_update={auto_update})"
     )
     return out_path
@@ -166,7 +166,7 @@ def build_server_zip(
                 "sha512": lock_mods[mid]["sha512"],
             }
             for mid, entry in server_mods
-            if entry.get("source") == "modrinth"
+            if entry.get("source") in ("modrinth", "github")
         ],
         "local_server_jars": sorted(server_local_jars),
         "excluded_client_only": excluded_client,
@@ -195,7 +195,7 @@ def build_server_zip(
 
         if download_jars:
             for mid, entry in server_mods:
-                if entry.get("source") != "modrinth":
+                if entry.get("source") not in ("modrinth", "github"):
                     continue
                 lentry = lock_mods[mid]
                 jar_path = download_cached_jar(lentry)
@@ -247,11 +247,11 @@ def write_modlist_md(
         lines.append("| ID | 名称 | 来源 | 端侧 | 版本 | 说明 |")
         lines.append("|---|---|---|---|---|---|")
         for mid, entry in active_in_layer:
-            if entry["source"] == "modrinth":
+            if entry["source"] in ("modrinth", "github"):
                 lentry = lock_mods.get(mid, {})
                 title = lentry.get("title", mid)
                 ver = lentry.get("version_number", "-")
-                src = "modrinth"
+                src = entry["source"]
             else:
                 title = entry.get("title", mid)
                 ver = entry.get("version", "-")

@@ -236,6 +236,17 @@ def assemble_mcim_pack(
             (dist_pack_cn / "mods" / f"{mid}.pw.toml").write_text(pw_text, encoding="utf-8", newline="\n")
             rewritten += 1
 
+        elif source == "github":
+            lentry = lock_mods[mid]
+            pw_text = render_pw_toml(
+                name=str(lentry.get("title", mid)),
+                filename=str(lentry["filename"]),
+                side=side,
+                url=str(lentry["url"]),
+                sha512=str(lentry["sha512"]),
+            )
+            (dist_pack_cn / "mods" / f"{mid}.pw.toml").write_text(pw_text, encoding="utf-8", newline="\n")
+
         elif source in ("local", "override-temp"):
             filename = str(entry["filename"])
             local_jar = OVERRIDES_DIR / "mods" / filename

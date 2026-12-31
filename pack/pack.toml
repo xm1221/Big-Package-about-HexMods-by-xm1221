@@ -1,12 +1,12 @@
 name = "小咩的咒法学大包"
 author = "xm1221"
-version = "2.0.0-bp.2.1"
+version = "2.0.0-bp.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "98f7ceb1f1c9c2062b94e34130451523f6e7c4c4a233374c77baff801f953324"
+hash = "fb4a83163aea19d53dcf562ac654b339dcf5b3152dcf1ce5ec3f771dd0a8af30"
 
 [versions]
 fabric = "0.20.1"

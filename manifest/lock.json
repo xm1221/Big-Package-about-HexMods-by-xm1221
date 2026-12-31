@@ -1,5 +1,22 @@
 {
   "mods": {
+    "abandoned-greatwork": {
+      "layer": "L1",
+      "side": "both",
+      "source": "github",
+      "repo": "xm1221/AbadonedGreatwork",
+      "tag": "0.0.3",
+      "slug": "abandoned-greatwork",
+      "title": "Abandoned Greatwork",
+      "version_number": "0.0.3",
+      "version_type": "release",
+      "filename": "abadoned_greatwork-fabric-0.0.3.jar",
+      "url": "https://github.com/xm1221/AbadonedGreatwork/releases/download/0.0.3/abadoned_greatwork-fabric-0.0.3.jar",
+      "sha1": "cda413a019c3b1a0b32800882fa3a6a270832a21",
+      "sha512": "b07458f349de48f4c4069c324506e441b1e7e3702a952f12190ee4a47292e6e77b7197b63f5dbabdbd066105624507da8211b006061a5b987b1deb161a967d98",
+      "size": 3297730,
+      "required_deps": []
+    },
     "accessories": {
       "layer": "L0",
       "side": "both",
@@ -859,6 +876,23 @@
         "P7dR8mSH",
         "9s6osm5g"
       ]
+    },
+    "hexanime": {
+      "layer": "L1",
+      "side": "both",
+      "source": "github",
+      "repo": "xm1221/HexAnime",
+      "tag": "0.1.0+1.20.1",
+      "slug": "hexanime",
+      "title": "HexAnime",
+      "version_number": "0.1.0+1.20.1",
+      "version_type": "release",
+      "filename": "hexanime-fabric-0.1.0+1.20.1.jar",
+      "url": "https://github.com/xm1221/HexAnime/releases/download/0.1.0%2B1.20.1/hexanime-fabric-0.1.0%2B1.20.1.jar",
+      "sha1": "3eecda8d6c96b63f47f8479c6a403563a4a10486",
+      "sha512": "ccd3972b2e48d322c8682cbd59d72b624916f51bb2b41d064328d6dab558a055b1e51c338f8cb68366859d15e2fb669687b84f6d1d4398867c920885410aa499",
+      "size": 1975635,
+      "required_deps": []
     },
     "hexautomata": {
       "layer": "L2",

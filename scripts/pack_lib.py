@@ -54,7 +54,6 @@ CLIENT_ONLY_MOD_IDS = frozenset({
     "entityculling",
     "fps-reducer",
     "hex-spellwheel",
-    "hexanime",
     "hexcessible",
     "indium",
     "iris",

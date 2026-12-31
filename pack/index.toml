@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/abandoned-greatwork.pw.toml"
+hash = "ca051888904bc25c64b288e00974fb873a029a0fd2fb6066b8d39bfe31a03276"
+metafile = true
+
+[[files]]
 file = "mods/accessories-tc-layer.pw.toml"
 hash = "448122a913a9588559026b8974a9d1cf75996fbf637c716ab2535b8ccf461cb5"
 metafile = true
@@ -233,6 +238,11 @@ metafile = true
 [[files]]
 file = "mods/hexal.pw.toml"
 hash = "3e51d9ad93efb292181f8960816a58707ae28841c310b77c28721ac7039931d1"
+metafile = true
+
+[[files]]
+file = "mods/hexanime.pw.toml"
+hash = "c06bbb6e771b77341f0750ff3b8288c8d2807e91dac19f6fd7b3ff7b4032d96c"
 metafile = true
 
 [[files]]
