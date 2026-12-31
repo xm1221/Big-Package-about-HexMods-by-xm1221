@@ -5,6 +5,7 @@ on:
     tags:
       - "v*"
       - "!*-legacy"
+  workflow_dispatch:
 
 jobs:
   deploy:

@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build Cloudflare static distribution site (dist/) for Hex BigPack + unsup v1.3.0."""
+"""Build Cloudflare static distribution site (dist/) for Hex BigPack + unsup v1.3.0.
+
+Compatible with both Cloudflare Workers Static Assets (`wrangler deploy`) and
+Cloudflare Pages (`wrangler pages deploy dist --project-name=hex-bigpack`).
+"""
 
 from __future__ import annotations
 
@@ -9,6 +13,7 @@ import json
 import pathlib
 import shutil
 import sys
+import urllib.parse
 import zipfile
 
 from pack_lib import (
@@ -26,11 +31,17 @@ from pack_lib import (
     UNSUP_VERSION,
     http_download,
     load_layers,
+    load_lock,
+    render_pw_toml,
     sha1_bytes,
     sha256_bytes,
     sha512_bytes,
     write_packwiz_index,
 )
+
+GITHUB_RELEASES_URL = "https://github.com/xm1221/Big-Package-about-HexMods-by-xm1221/releases/latest"
+MODRINTH_CDN_PREFIX = "https://cdn.modrinth.com/"
+MCIM_CDN_PREFIX = "https://mod.mcimirror.top/"
 
 
 def fetch_unsup_jar() -> pathlib.Path:
@@ -55,15 +66,15 @@ def fetch_unsup_jar() -> pathlib.Path:
     raise RuntimeError(f"Could not download verified unsup-{UNSUP_VERSION}.jar: {last_err}")
 
 
-def render_unsup_ini(meta: dict[str, object]) -> str:
+def render_unsup_ini(meta: dict[str, object], *, pack_path: str = "pack", label: str = "") -> str:
     domain = str(meta["pack_domain"])
-    pack_name = str(meta["pack_name"])
+    pack_name = str(meta["pack_name"]) + (f"（{label}）" if label else "")
     return "\n".join([
         "version=1",
         "preset=minecraft",
         "behavior=semi",
         "source_format=packwiz",
-        f"source=https://{domain}/pack/pack.toml",
+        f"source=https://{domain}/{pack_path}/pack.toml",
         "",
         "[branding]",
         f"modpack_name={pack_name}",
@@ -97,10 +108,19 @@ def render_headers() -> str:
         "  Cache-Control: no-cache, no-store, must-revalidate",
         "",
         "/pack/mods/*.pw.toml",
-        "  Cache-Control: public, max-age=300",
+        "  Cache-Control: no-cache, no-store, must-revalidate",
         "",
         "/pack/mods/*.jar",
         "  Cache-Control: public, max-age=86400, immutable",
+        "",
+        "/pack-cn/pack.toml",
+        "  Cache-Control: no-cache, no-store, must-revalidate",
+        "",
+        "/pack-cn/index.toml",
+        "  Cache-Control: no-cache, no-store, must-revalidate",
+        "",
+        "/pack-cn/mods/*.pw.toml",
+        "  Cache-Control: no-cache, no-store, must-revalidate",
         "",
         "/downloads/*",
         "  Cache-Control: public, max-age=3600",
@@ -172,12 +192,15 @@ def build_bootstrap_mrpack(
     unsup_jar: pathlib.Path,
     unsup_ini: str,
     out_path: pathlib.Path,
+    *,
+    label: str = "",
 ) -> None:
+    suffix = f"（{label}）" if label else ""
     index_obj = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": f"{meta['pack_version']}-bootstrap",
-        "name": f"{meta['pack_name']}（空壳引导包）",
+        "versionId": f"{meta['pack_version']}-{'cn' if label else 'bootstrap'}",
+        "name": f"{meta['pack_name']}{suffix}",
         "summary": f"通过 unsup {UNSUP_VERSION} 自动同步（MC {meta['mc']} / Fabric {meta['fabric_loader']}）",
         "dependencies": {
             "minecraft": str(meta["mc"]),
@@ -196,13 +219,16 @@ def build_prism_zip(
     meta: dict[str, object],
     unsup_ini: str,
     out_path: pathlib.Path,
+    *,
+    label: str = "",
 ) -> None:
     domain = str(meta["pack_domain"])
+    suffix = f" ({label})" if label else ""
     instance_cfg = "\n".join([
         "[General]",
         "ConfigVersion=1.2",
         "InstanceType=OneSix",
-        f"name={meta['pack_name']} {meta['pack_version']}",
+        f"name={meta['pack_name']} {meta['pack_version']}{suffix}",
         "iconKey=default",
         "",
     ])
@@ -214,8 +240,79 @@ def build_prism_zip(
         zout.writestr(".minecraft/unsup.ini", unsup_ini.encode("utf-8"))
 
 
+def copy_overrides_into(target_dir: pathlib.Path, *, skip_local_jars: bool = False) -> None:
+    if not OVERRIDES_DIR.exists():
+        return
+    for p in sorted(OVERRIDES_DIR.rglob("*")):
+        if not p.is_file() or p.name.endswith(".local.jar"):
+            continue
+        rel = p.relative_to(OVERRIDES_DIR)
+        if skip_local_jars and rel.parts and rel.parts[0] == "mods" and p.suffix == ".jar":
+            continue
+        dest = target_dir / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p, dest)
+
+
+def assemble_mcim_pack(
+    out_dir: pathlib.Path,
+    meta: dict[str, object],
+    mods: dict[str, dict[str, object]],
+    lock_mods: dict[str, dict[str, object]],
+) -> int:
+    """Assemble dist/pack-cn/ rewriting Modrinth CDN URLs to MCIM (mod.mcimirror.top)."""
+    domain = str(meta["pack_domain"])
+    dist_pack_cn = out_dir / "pack-cn"
+    (dist_pack_cn / "mods").mkdir(parents=True, exist_ok=True)
+
+    rewritten = 0
+    for mid, entry in sorted(mods.items()):
+        if entry.get("status") != "active":
+            continue
+        source = entry.get("source")
+        side = str(entry["side"])
+
+        if source == "modrinth":
+            lentry = lock_mods[mid]
+            filename = str(lentry["filename"])
+            sha512 = str(lentry["sha512"])
+            raw_url = str(lentry["url"])
+            if not raw_url.startswith(MODRINTH_CDN_PREFIX):
+                raise RuntimeError(f"Unexpected non-Modrinth CDN URL for {mid}: {raw_url}")
+            mirror_url = MCIM_CDN_PREFIX + raw_url[len(MODRINTH_CDN_PREFIX):]
+            pw_text = render_pw_toml(
+                name=str(lentry.get("title", mid)),
+                filename=filename,
+                side=side,
+                url=mirror_url,
+                sha512=sha512,
+            )
+            (dist_pack_cn / "mods" / f"{mid}.pw.toml").write_text(pw_text, encoding="utf-8", newline="\n")
+            rewritten += 1
+
+        elif source in ("local", "override-temp"):
+            filename = str(entry["filename"])
+            local_jar = OVERRIDES_DIR / "mods" / filename
+            sha512 = sha512_bytes(local_jar.read_bytes())
+            encoded = urllib.parse.quote(filename, safe="")
+            # Reuse the single copy already placed in dist/pack/mods/
+            pw_text = render_pw_toml(
+                name=str(entry.get("title", mid)),
+                filename=filename,
+                side=side,
+                url=f"https://{domain}/pack/mods/{encoded}",
+                sha512=sha512,
+            )
+            (dist_pack_cn / "mods" / f"{mid}.pw.toml").write_text(pw_text, encoding="utf-8", newline="\n")
+
+    copy_overrides_into(dist_pack_cn, skip_local_jars=True)
+    idx_hash = write_packwiz_index(dist_pack_cn, meta)
+    print(f"[SITE] Assembled dist/pack-cn/ (index sha256={idx_hash[:12]}..., {rewritten} MCIM URLs)")
+    return rewritten
+
+
 def render_index_html(meta: dict[str, object]) -> str:
-    # Material 3 baseline dark scheme (seed #6750A4), M3 type scale and shape tokens.
+    # Material 3 light scheme with bright Allay cyan-blue + purple gradient.
     name = html.escape(str(meta["pack_name"]))
     version = html.escape(str(meta["pack_version"]))
     mc = html.escape(str(meta["mc"]))
@@ -289,6 +386,17 @@ def render_index_html(meta: dict[str, object]) -> str:
       letter-spacing: 0.25px;
       color: var(--md-sys-color-on-surface-variant);
     }}
+    .download-group {{
+      margin-bottom: 16px;
+    }}
+    .group-label {{
+      margin: 0 0 8px;
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      color: var(--md-sys-color-on-surface-variant);
+    }}
     .actions {{
       display: flex;
       flex-wrap: wrap;
@@ -336,8 +444,13 @@ def render_index_html(meta: dict[str, object]) -> str:
       background: var(--md-sys-color-secondary-container);
       color: var(--md-sys-color-on-secondary-container);
     }}
+    .btn-outlined {{
+      background: transparent;
+      color: var(--md-sys-color-primary);
+      border: 1px solid var(--md-sys-color-outline-variant);
+    }}
     .card {{
-      margin-top: 40px;
+      margin-top: 24px;
       padding: 16px;
       background: var(--md-sys-color-surface-container);
       border: 1px solid var(--md-sys-color-outline-variant);
@@ -360,6 +473,10 @@ def render_index_html(meta: dict[str, object]) -> str:
       color: var(--md-sys-color-on-surface-variant);
     }}
     .card p:last-child {{ margin-bottom: 0; }}
+    .card a {{
+      color: var(--md-sys-color-primary);
+      font-weight: 500;
+    }}
     .field {{
       display: flex;
       align-items: center;
@@ -382,6 +499,12 @@ def render_index_html(meta: dict[str, object]) -> str:
       color: var(--md-sys-color-primary);
       padding: 0 12px;
     }}
+    .hint {{
+      margin: 8px 0 0;
+      font-size: 12px;
+      line-height: 18px;
+      color: var(--md-sys-color-on-surface-variant);
+    }}
     footer {{
       margin-top: 24px;
       font-size: 12px;
@@ -397,9 +520,21 @@ def render_index_html(meta: dict[str, object]) -> str:
     <h1>{name}</h1>
     <p class="supporting">Minecraft {mc} · Fabric · v{version}</p>
 
-    <div class="actions">
-      <a class="btn btn-filled" href="/downloads/bigpack.mrpack" download>下载 .mrpack</a>
-      <a class="btn btn-tonal" href="/downloads/bigpack.zip" download>下载 .zip</a>
+    <div class="download-group">
+      <p class="group-label">默认源（Modrinth 官方 CDN）</p>
+      <div class="actions">
+        <a class="btn btn-filled" href="/downloads/bigpack.mrpack" download>下载 .mrpack</a>
+        <a class="btn btn-tonal" href="/downloads/bigpack.zip" download>下载 .zip</a>
+      </div>
+    </div>
+
+    <div class="download-group">
+      <p class="group-label">国内镜像源（MCIM：mod.mcimirror.top）</p>
+      <div class="actions">
+        <a class="btn btn-outlined" href="/downloads/bigpack-cn.mrpack" download>镜像 .mrpack</a>
+        <a class="btn btn-outlined" href="/downloads/bigpack-cn.zip" download>镜像 .zip</a>
+      </div>
+      <p class="hint">国内直连拉不动时换用镜像源；网络通畅时优先用默认源，可计入模组作者的 Modrinth 下载量。</p>
     </div>
 
     <section class="card">
@@ -410,6 +545,11 @@ def render_index_html(meta: dict[str, object]) -> str:
         <button class="btn btn-text" type="button" data-copy="{jvm_arg}">复制</button>
       </div>
       <p>.zip 导入 Prism Launcher 时无需添加此参数。之后启动游戏会自动更新。</p>
+    </section>
+
+    <section class="card">
+      <h2>下载完整包</h2>
+      <p>自动更新仍然失败时，可前往 <a href="{GITHUB_RELEASES_URL}">GitHub Releases</a> 直接下载完整版客户端 <code>*-client.mrpack</code> 或服务端 <code>*-server.zip</code> 手动导入。</p>
     </section>
 
     <footer>
@@ -475,6 +615,7 @@ def main() -> int:
     args = parser.parse_args()
 
     meta, mods = load_layers()
+    lock_mods = load_lock().get("mods", {})
     domain = str(meta["pack_domain"])
     out_dir = pathlib.Path(args.out_dir).resolve()
 
@@ -482,34 +623,29 @@ def main() -> int:
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Assemble flattened packwiz root at dist/pack/
+    # 1. Assemble flattened packwiz root at dist/pack/ (official Modrinth CDN)
     dist_pack = out_dir / "pack"
     (dist_pack / "mods").mkdir(parents=True, exist_ok=True)
-
     for pw in sorted(MODS_DIR.glob("*.pw.toml")):
         shutil.copy2(pw, dist_pack / "mods" / pw.name)
-
-    if OVERRIDES_DIR.exists():
-        for p in sorted(OVERRIDES_DIR.rglob("*")):
-            if not p.is_file() or p.name.endswith(".local.jar"):
-                continue
-            rel = p.relative_to(OVERRIDES_DIR)
-            dest = dist_pack / rel
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(p, dest)
-
+    copy_overrides_into(dist_pack)
     idx_hash = write_packwiz_index(dist_pack, meta)
     print(f"[SITE] Assembled dist/pack/ (index sha256={idx_hash[:12]}...)")
 
-    # 2. Fetch verified unsup.jar & populate self-hosted downloads + Maven mirror
+    # 2. Assemble China mirror pack at dist/pack-cn/ using MCIM (mod.mcimirror.top)
+    assemble_mcim_pack(out_dir, meta, mods, lock_mods)
+
+    # 3. Fetch verified unsup.jar & populate self-hosted downloads + Maven mirror
     unsup_jar = fetch_unsup_jar()
     unsup_bytes = unsup_jar.read_bytes()
-    unsup_ini = render_unsup_ini(meta)
+    unsup_ini = render_unsup_ini(meta, pack_path="pack")
+    unsup_cn_ini = render_unsup_ini(meta, pack_path="pack-cn", label="MCIM 镜像")
 
     downloads_dir = out_dir / "downloads"
     downloads_dir.mkdir(parents=True, exist_ok=True)
     shutil.copy2(unsup_jar, downloads_dir / "unsup.jar")
     (downloads_dir / "unsup.ini").write_text(unsup_ini, encoding="utf-8", newline="\n")
+    (downloads_dir / "unsup-cn.ini").write_text(unsup_cn_ini, encoding="utf-8", newline="\n")
 
     maven_dir = out_dir / "maven" / Path_from_group(UNSUP_GROUP) / "unsup" / UNSUP_VERSION
     maven_dir.mkdir(parents=True, exist_ok=True)
@@ -519,11 +655,13 @@ def main() -> int:
     (maven_dir / f"{jar_name}.sha256").write_text(sha256_bytes(unsup_bytes), encoding="ascii")
     (maven_dir / f"{jar_name}.sha512").write_text(UNSUP_SHA512, encoding="ascii")
 
-    # 3. Build bootstrap packs
+    # 4. Build bootstrap packs (official + MCIM mirror)
     build_bootstrap_mrpack(meta, unsup_jar, unsup_ini, downloads_dir / "bigpack.mrpack")
     build_prism_zip(meta, unsup_ini, downloads_dir / "bigpack.zip")
+    build_bootstrap_mrpack(meta, unsup_jar, unsup_cn_ini, downloads_dir / "bigpack-cn.mrpack", label="MCIM 镜像")
+    build_prism_zip(meta, unsup_cn_ini, downloads_dir / "bigpack-cn.zip", label="MCIM 镜像")
 
-    # 4. Write _headers and landing page index.html
+    # 5. Write _headers, 404.html, and landing page index.html
     (out_dir / "_headers").write_text(render_headers(), encoding="utf-8", newline="\n")
     (out_dir / "404.html").write_text(
         "<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>404</title>"
@@ -532,10 +670,9 @@ def main() -> int:
         encoding="utf-8",
         newline="\n",
     )
-
     (out_dir / "index.html").write_text(render_index_html(meta), encoding="utf-8", newline="\n")
 
-    # 5. Enforce Cloudflare 25 MiB / 20,000 file gates
+    # 6. Enforce Cloudflare 25 MiB / 20,000 file gates
     file_count, total_bytes, (largest_rel, largest_sz) = enforce_static_limits(out_dir)
     print(
         f"[GATE OK] {file_count} files, {total_bytes / 1024 / 1024:.2f} MiB total, "
