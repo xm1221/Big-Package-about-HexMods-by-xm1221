@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/abandoned-greatwork.pw.toml"
-hash = "ca051888904bc25c64b288e00974fb873a029a0fd2fb6066b8d39bfe31a03276"
+hash = "21b63aba576cb2638d29ad89a728a254182255e055d1b5b1ff612d29ef040001"
 metafile = true
 
 [[files]]
@@ -43,6 +43,11 @@ metafile = true
 [[files]]
 file = "mods/auth-me.pw.toml"
 hash = "6a2a015e93678892c69d5f0893e7e658090c9ac7e843a3373f8ad8f62fee741a"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "6de5ca2a3627fddc0da83f0793a8c0c1c88112436b32cae964fa6a1ef8d2d420"
 metafile = true
 
 [[files]]
@@ -128,6 +133,11 @@ metafile = true
 [[files]]
 file = "mods/customskinloader.pw.toml"
 hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "f373d061b212b65b3e4ec314862f1fbc8639c7662c37724bdca943308d9afaaf"
 metafile = true
 
 [[files]]
@@ -735,6 +745,10 @@ file = "overrides/config/computercraft-client.toml"
 hash = "4ff118c3bf2614ef4e86187f1c0b05551324507a136f8932153ca65537fb95a6"
 
 [[files]]
+file = "overrides/config/defaultoptions/keybindings.txt"
+hash = "cc2d85ed64f53dc84e0b682c2ff7dc2fc8253bc70d237c361d4e90757822a82a"
+
+[[files]]
 file = "overrides/config/emi.css"
 hash = "1b149cd175b2bd85417ae3bf162c4f5169505129c4a811387c4c02ae90bec4cb"
 
@@ -1029,6 +1043,10 @@ hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
 [[files]]
 file = "overrides/config/mielib/server.toml"
 hash = "3194196aba06b685a9674b83502f9ee0db7d08a1ab6f4e2740730d55b5dcc968"
+
+[[files]]
+file = "overrides/config/mielib_pattern_overrides.json"
+hash = "87d889b90e4e726c9df64534e3da039db18c9b9600e8ca8d27d2130579b67178"
 
 [[files]]
 file = "overrides/config/mighty_mail.server.toml"

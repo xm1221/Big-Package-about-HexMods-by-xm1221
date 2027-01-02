@@ -1,9 +1,9 @@
-# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.2.2)
+# 小咩的咒法学大包 — 分层模组清单 (2.0.0-bp.2.3)
 
 - Minecraft: `1.20.1` · Fabric Loader: `0.20.1` · Hex Casting: `0.11.4` · Java: `17`
 - 自动更新源: `https://pack.xm1221.cn/pack/pack.toml`
 
-## L0 底座层（运行时 / Hex Casting / 性能与 QoL / 功能与装饰） (98)
+## L0 底座层（运行时 / Hex Casting / 性能与 QoL / 功能与装饰） (100)
 
 | ID | 名称 | 来源 | 端侧 | 版本 | 说明 |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `architectury-api` | Architectury API | `modrinth` | `both` | `9.2.14+fabric` | Architectury API |
 | `artifacts` | Artifacts | `modrinth` | `both` | `9.5.17` | Artifacts |
 | `auth-me` | Auth Me | `modrinth` | `client` | `7.0.2+1.20` | Auth Me |
+| `balm` | Balm | `modrinth` | `client` | `7.3.44+fabric-1.20.1` | Balm（Default Options 前置，仅客户端使用） |
 | `better-combat` | Better Combat | `modrinth` | `both` | `1.9.0+1.20.1-fabric` | Better Combat |
 | `blaha-replushed` | Blahaj - Replushed | `modrinth` | `both` | `0.3.2` | Blahaj - Replushed |
 | `bulletin-board` | Bulletin Board | `modrinth` | `both` | `1.2.1` | Bulletin Board |
@@ -30,6 +31,7 @@
 | `craterlib` | CraterLib | `modrinth` | `both` | `1.20-3.1.3` | CraterLib |
 | `curios-media-holder` | Curios/Trinkets Media Holder | `modrinth` | `both` | `1.20.1-1.0` | Curios/Trinkets Media Holder |
 | `customskinloader` | CustomSkinLoader | `modrinth` | `client` | `15.2-Universal` | CustomSkinLoader |
+| `default-options` | Default Options | `modrinth` | `client` | `18.0.6+fabric-1.20.1` | Default Options（通过 config/defaultoptions/keybindings.txt 下发默认键位，不覆盖老玩家配置） |
 | `dimension-leak-fix` | Dimension Leak Fix | `modrinth` | `client` | `1.0.4+1.20.1` | Dimension Leak Fix |
 | `ducky-periphs` | Ducky Peripherals | `modrinth` | `both` | `1.20.1-1.3.1-fabric` | Ducky Peripherals |
 | `easy-shulker-boxes` | Easy Shulker Boxes | `modrinth` | `both` | `v8.0.2-1.20.1-Fabric` | Easy Shulker Boxes |
@@ -110,7 +112,7 @@
 
 | ID | 名称 | 来源 | 端侧 | 版本 | 说明 |
 |---|---|---|---|---|---|
-| `abandoned-greatwork` | Abandoned Greatwork | `github` | `both` | `0.0.3` | Abandoned Greatwork（GitHub Releases） |
+| `abandoned-greatwork` | Abandoned Greatwork | `github` | `both` | `0.0.4` | Abandoned Greatwork（GitHub Releases，内嵌 MieLib 0.0.5+1.20.1） |
 | `almightly-staff` | Almightly Staff | `modrinth` | `both` | `0.0.6.13` | Almightly Staff |
 | `greatspellfix` | Greatspell Fix | `local` | `both` | `0.1.0` | 从原 greatspellfix.toml 固化（原 Modrinth 项目 3MxJu8SR API 已 404，防止 CDN 失效） |
 | `hexanime` | HexAnime | `github` | `both` | `0.1.0+1.20.1` | HexAnime（GitHub Releases） |

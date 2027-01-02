@@ -1,0 +1,34 @@
+{
+  "_readme": "MieLib 图案笔顺冲突治理配置（服务端权威，玩家进服自动同步）。先启动一次服务端查看 logs/mielib-pattern-conflicts.json 或运行 /mielib patterns conflicts 获取全包撞车列表，再用 remap 为其中一方分配新笔顺实现双活，或用 priority 强指定胜出者。",
+  "writeConflictReport": true,
+  "fixPerWorldCollisions": true,
+  "modPriority": [
+    "hexcasting",
+    "hexal",
+    "moreiotas",
+    "hexical",
+    "hexcassettes",
+    "hexparse",
+    "miehex",
+    "miehex_revolution",
+    "abadoned_greatwork",
+    "hexdebug",
+    "hexpose",
+    "hexflow",
+    "oneironaut",
+    "complexhex"
+  ],
+  "priority": {
+    "dde": "hexcasting:get_media"
+  },
+  "remap": {
+    "hextrapats:swap_vec_list": {
+      "startDir": "NORTH_EAST",
+      "signature": "eqqqqqdeeeq"
+    },
+    "hextrapats:round/exact": {
+      "startDir": "EAST",
+      "signature": "qwaawq"
+    }
+  }
+}

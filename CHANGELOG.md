@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.0-bp.2.3] - 2027-01-02
+
+### Added
+- 客户端新增 `Default Options`（`18.0.6+fabric-1.20.1`）与 `Balm`（`7.3.44+fabric-1.20.1`），通过 `config/defaultoptions/keybindings.txt` 随 `unsup` 下发大包默认键位（不覆盖老玩家已有键位与画质/语言设置，服务端构建自动排除）。
+- 新增 `config/mielib_pattern_overrides.json`（配合 `MieLib 0.0.5+1.20.1`）：自动扫描并消解图案笔顺冲突、确定性锁定原版 `hexcasting:get_media`（`dde`）优先，并将 `hextrapats:swap_vec_list` 重映射为 `NORTH_EAST / eqqqqqdeeeq`、`hextrapats:round/exact` 重映射为 `EAST / qwaawq`，实现冲突图案双活并自动防大法术撞车。
+
+### Changed
+- `Abandoned Greatwork` 升级至 `0.0.4`（GitHub Releases，内嵌 `MieLib 0.0.5+1.20.1`）：探古之眼与探古寻迹全面改为异步群系搜索 + 跨 tick 分帧结构搜索 + 空间缓存与冷却/并发防卡服保护，新增原地盘旋探寻态。
+
 ## [2.0.0-bp.2.2] - 2026-12-31
 
 ### Added

@@ -181,6 +181,8 @@ def build_server_zip(
                     continue
                 rel = p.relative_to(OVERRIDES_DIR).as_posix()
                 if rel.startswith("config/"):
+                    if rel.startswith("config/defaultoptions/"):
+                        continue
                     zout.write(p, rel)
                 elif rel.startswith("mods/") and p.name in server_local_jars:
                     zout.write(p, rel)

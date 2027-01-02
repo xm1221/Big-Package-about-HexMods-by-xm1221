@@ -5,16 +5,16 @@
       "side": "both",
       "source": "github",
       "repo": "xm1221/AbadonedGreatwork",
-      "tag": "0.0.3",
+      "tag": "0.0.4",
       "slug": "abandoned-greatwork",
       "title": "Abandoned Greatwork",
-      "version_number": "0.0.3",
+      "version_number": "0.0.4",
       "version_type": "release",
-      "filename": "abadoned_greatwork-fabric-0.0.3.jar",
-      "url": "https://github.com/xm1221/AbadonedGreatwork/releases/download/0.0.3/abadoned_greatwork-fabric-0.0.3.jar",
-      "sha1": "cda413a019c3b1a0b32800882fa3a6a270832a21",
-      "sha512": "b07458f349de48f4c4069c324506e441b1e7e3702a952f12190ee4a47292e6e77b7197b63f5dbabdbd066105624507da8211b006061a5b987b1deb161a967d98",
-      "size": 3297730,
+      "filename": "abadoned_greatwork-fabric-0.0.4.jar",
+      "url": "https://github.com/xm1221/AbadonedGreatwork/releases/download/0.0.4/abadoned_greatwork-fabric-0.0.4.jar",
+      "sha1": "822fe370093c5525fdc3c18557f9b30b37396e63",
+      "sha512": "a6e3e7a9c494bf7107c6634214df952b70febb58b11bf4b83dfcefb0a02c490133f6dc8d4fb51106e4c77bb89227e910874bfec0d336ed43b87f456662083199",
+      "size": 3588480,
       "required_deps": []
     },
     "accessories": {
@@ -165,6 +165,24 @@
       "sha1": "5e430805cf3dfd79fc5f0995f97604edac1491cd",
       "sha512": "ddc38925b31596b6dc80acdfeb65a5d0353f2bc1bb5f5fbe368fd39a9d91b77ac3a85d7f16cb54692048160ff53fa64b9d6b47ee0e0bbca1a0789751f4838061",
       "size": 1250699,
+      "required_deps": [
+        "P7dR8mSH"
+      ]
+    },
+    "balm": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "MBAkmtvl",
+      "slug": "balm",
+      "title": "Balm",
+      "version_id": "R0jLIYXC",
+      "version_number": "7.3.44+fabric-1.20.1",
+      "version_type": "release",
+      "filename": "balm-fabric-1.20.1-7.3.44.jar",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/R0jLIYXC/balm-fabric-1.20.1-7.3.44.jar",
+      "sha1": "a35c3b59dd0fe3251fb2d9d618e85e6aa3787bc5",
+      "sha512": "8c7e8056d470fcfcd37fe5116e643a7eab84c2dd4ebf476e8bd3ca101a6508e6905c1b4eabb2516d0a0e83114ae97930bd9556dd95e752e5ed57eda5b71f962b",
+      "size": 576169,
       "required_deps": [
         "P7dR8mSH"
       ]
@@ -468,6 +486,24 @@
       "sha512": "4b542f088a8b2ffc94c1e890895c344afd46fe94f089c46884007c02e4e4444906334b6c65e29412939e299fcd00b8b28b0166803a6269019bec20b6c0b53ca3",
       "size": 224975,
       "required_deps": []
+    },
+    "default-options": {
+      "layer": "L0",
+      "side": "client",
+      "project_id": "WEg59z5b",
+      "slug": "default-options",
+      "title": "Default Options",
+      "version_id": "1nZGLni7",
+      "version_number": "18.0.6+fabric-1.20.1",
+      "version_type": "release",
+      "filename": "defaultoptions-fabric-1.20.1-18.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1nZGLni7/defaultoptions-fabric-1.20.1-18.0.6.jar",
+      "sha1": "a13a6d75155ac233f20e58209b5f68a290845725",
+      "sha512": "43767e00bcc6bf3abf90e2036f7a97b5b9fa37671ddc78b60e28a375e46c7a5e96de6765ec3af1cd556553cad40264ad395881ea98f1b458cd7fbe1a7b92c5c9",
+      "size": 102627,
+      "required_deps": [
+        "MBAkmtvl"
+      ]
     },
     "dimension-leak-fix": {
       "layer": "L0",

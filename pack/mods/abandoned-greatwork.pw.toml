@@ -1,8 +1,8 @@
 name = "Abandoned Greatwork"
-filename = "abadoned_greatwork-fabric-0.0.3.jar"
+filename = "abadoned_greatwork-fabric-0.0.4.jar"
 side = "both"
 
 [download]
-url = "https://github.com/xm1221/AbadonedGreatwork/releases/download/0.0.3/abadoned_greatwork-fabric-0.0.3.jar"
+url = "https://github.com/xm1221/AbadonedGreatwork/releases/download/0.0.4/abadoned_greatwork-fabric-0.0.4.jar"
 hash-format = "sha512"
-hash = "b07458f349de48f4c4069c324506e441b1e7e3702a952f12190ee4a47292e6e77b7197b63f5dbabdbd066105624507da8211b006061a5b987b1deb161a967d98"
+hash = "a6e3e7a9c494bf7107c6634214df952b70febb58b11bf4b83dfcefb0a02c490133f6dc8d4fb51106e4c77bb89227e910874bfec0d336ed43b87f456662083199"

@@ -48,6 +48,7 @@ CLIENT_ONLY_MOD_IDS = frozenset({
     "chat-heads",
     "controlling",
     "customskinloader",
+    "default-options",
     "dimension-leak-fix",
     "eating-animation",
     "emitrades",

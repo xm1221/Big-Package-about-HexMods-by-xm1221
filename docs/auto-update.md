@@ -33,3 +33,16 @@ npx wrangler pages deploy dist --project-name=hex-bigpack
 | `maven/` | Prism 组件的 unsup 镜像 |
 
 单文件需小于 25 MiB、总文件数小于 20,000，`build_site.py` 会强制检查。
+
+## 默认键位下发（不覆盖老玩家配置）
+
+大包通过客户端模组 `Default Options`（`WEg59z5b` + `Balm`）配合 `unsup` 下发默认键位，**严禁直接将根目录 `options.txt` 放入 `pack/overrides/`**（`unsup 1.3.0` 不支持 Packwiz `preserve = true`，直接下发会触发冲突弹窗或重置玩家画质/语言设置）。
+
+- 模板路径：`pack/overrides/config/defaultoptions/keybindings.txt`（服务端打包自动排除）。
+- 更新方法：在干净客户端调好键位后，于游戏内执行 `/defaultoptions saveKeys`，将生成的 `config/defaultoptions/keybindings.txt` 覆盖回 `pack/overrides/config/defaultoptions/keybindings.txt`，再执行索引刷新与校验：
+  ```bash
+  python scripts/sync_mods.py --only default-options
+  python scripts/validate.py
+  python scripts/build_site.py
+  ```
+- 对老玩家影响：`Default Options` 仅对未在玩家 `options.txt` 中自定义过的键位生效，同时自动将控制界面的「重置按键」默认值更新为大包推荐键位，且不会修改视频/音频/语言选项。
